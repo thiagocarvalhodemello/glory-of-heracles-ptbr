@@ -810,45 +810,128 @@ def patch_bui_ui_graphics(
         write_tile_grid(s107, [[tid]], g)
     repls[107] = bytes(s107)
 
-    # --- BUI[110]: Yes (light/dark), No (light/dark), Equipment (light/dark) ---
+    # --- BUI[110]: Battle/Menu Yes (L/D), No (L/D), Equipment (L/D) — full 24px 3-row redraw with s98 unsharing! ---
     s110 = bytearray(bui_entries[110][2])
-    b110_specs = [
-        ("Sim", [6, 7, 8, 9, 10, 11], 0x6, 0xF, 6),
-        ("Sim", [23, 24, 25, 26, 27, 28], 0x6, 0xE, 23),
-        ("Não", [39, 40, 41, 42, 43], 0x6, 0xE, 39),
-        ("Não", [50, 51, 52, 53, 54], 0x6, 0xE, 50),
-        ("Equipar", [64, 65, 66, 67, 68, 69], 0x6, 0xF, 6),
-        ("Equipar", [82, 83, 84, 85, 86, 87], 0x6, 0xE, 23),
-    ]
-    for label, mid_t, fi, oi, bg_t in b110_specs:
-        bg_c = read_tile_grid(s110, [[bg_t]])[4][4]
-        bef = read_tile_grid(s110, [mid_t])
-        aft = [[bg_c] * (len(mid_t) * 8) for _ in range(8)]
-        draw_text_on_grid(aft, label, fill_idx=fi, outline_idx=oi, x0=0, x1=len(mid_t) * 8, y0=0, y1=8, max_font_sz=9)
-        write_tile_grid(s110, [mid_t], aft)
-        pairs_bui1.append((f"BUI110 {label}", bef, aft))
-    # Clear overhang strokes in BUI[110] top/bot cap tiles
-    for tid in [2, 3, 12, 13, 18, 19, 20, 29, 30, 55, 56, 57, 58, 71, 72, 73, 74, 89, 90, 91, 92]:
-        g = read_tile_grid(s110, [[tid]])
-        for y in (0, 1, 6, 7):
-            for x in range(8):
-                if g[y][x] in (0x6, 0xE, 0xF) and y in (0, 7):
-                    g[y][x] = g[3][x]
-        write_tile_grid(s110, [[tid]], g)
+
+    def _pill3_col(buf: bytearray, top_t: int, mid_t: int) -> list[int]:
+        tg = read_tile_grid(buf, [[top_t]])
+        mg = read_tile_grid(buf, [[mid_t]])
+        return [tg[y][4] for y in range(8)] + [mg[y][4] for y in range(8)] + [tg[7 - y][4] for y in range(8)]
+
+    col110_yl = _pill3_col(s110, 4, 5)    # Yellow light pill (Yes L, Equip L)
+    col110_dk = _pill3_col(s110, 21, 22)  # Dark pill (Yes D, No D, Equip D)
+    col110_pk = _pill3_col(s110, 35, 38)  # Pink light pill (No L)
+
+    # Clear col-1 blank mid tiles (6=yellow, 23/50=dark, 39=pink) so (A)/(B) icons sit on pure clean pill fill!
+    for tid, pcol in [(6, col110_yl), (23, col110_dk), (39, col110_pk), (50, col110_dk)]:
+        write_tile_grid(s110, [[tid]], [[pcol[8 + y] for _ in range(8)] for y in range(8)])
+
+    # 1) Sim (Yes L @ 0x1DD8, yellow, cols 2..6 = 40x24px clear of (A) icon at cols 0..1!)
+    yl_r0 = [1, 2, 3, _alloc_tile(s110), _alloc_tile(s110)]
+    yl_r1 = [7, 8, 9, 10, 11]
+    yl_r2 = [12, 13, 14, 15, 16]
+    set_s98_row(0x1DD8, [0x0000, 0x0004] + yl_r0 + [0x0400])
+    set_s98_row(0x1DE8, [0x0005, 0x0006] + yl_r1 + [0x0C05])
+    set_s98_row(0x1DF8, [0x0800, 0x0C04] + yl_r2 + [0x0C00])
+
+    # 2) Sim (Yes D @ 0x1E08, dark, cols 2..6 = 40x24px)
+    yd_r0 = [18, 19, 20, _alloc_tile(s110), _alloc_tile(s110)]
+    yd_r1 = [24, 25, 26, 27, 28]
+    yd_r2 = [29, 30, 31, 32, 33]
+    set_s98_row(0x1E08, [0x0011, 0x0015] + yd_r0 + [0x0411])
+    set_s98_row(0x1E18, [0x0016, 0x0017] + yd_r1 + [0x0C16])
+    set_s98_row(0x1E28, [0x0811, 0x0C15] + yd_r2 + [0x0C11])
+
+    # 3) Não (No L @ 0x1E38, pink, cols 2..6 = 40x24px clear of (B) icon at cols 0..1!)
+    nl_r0 = [36, 37, _alloc_tile(s110), _alloc_tile(s110), _alloc_tile(s110)]
+    nl_r1 = [40, 41, 42, 43, _alloc_tile(s110)]
+    nl_r2 = [44, 45, 46, 47, _alloc_tile(s110)]
+    set_s98_row(0x1E38, [0x0022, 0x0023] + nl_r0 + [0x0422])
+    set_s98_row(0x1E48, [0x0026, 0x0027] + nl_r1 + [0x0C26])
+    set_s98_row(0x1E58, [0x0822, 0x0C23] + nl_r2 + [0x0C22])
+
+    # 4) Não (No D @ 0x1E68, dark, cols 2..6 = 40x24px)
+    nd_r0 = [48, 49, _alloc_tile(s110), _alloc_tile(s110), _alloc_tile(s110)]
+    nd_r1 = [51, 52, 53, 54, _alloc_tile(s110)]
+    nd_r2 = [55, 56, 57, 58, _alloc_tile(s110)]
+    set_s98_row(0x1E68, [0x0011, 0x0015] + nd_r0 + [0x0411])
+    set_s98_row(0x1E78, [0x0016, 0x0032] + nd_r1 + [0x0C16])
+    set_s98_row(0x1E88, [0x0811, 0x0C15] + nd_r2 + [0x0C11])
+
+    # 5) Equipar (Equip L @ 0x1E98, yellow, cols 1..6 = 48x24px with clean rounded yellow outer caps!)
+    el_r0 = [59, 60, 61, 62, 70, 77]
+    el_r1 = [64, 65, 66, 67, 68, 69]
+    el_r2 = [71, 72, 73, 74, 75, 76]
+    set_s98_row(0x1E98, [0x0000] + el_r0 + [0x0400])
+    set_s98_row(0x1EA8, [0x0005] + el_r1 + [0x0C05])
+    set_s98_row(0x1EB8, [0x0800] + el_r2 + [0x0C00])
+
+    # 6) Equipar (Equip D @ 0x1EC8, dark, cols 1..6 = 48x24px with clean rounded dark outer caps!)
+    ed_r0 = [78, 79, 80, 81, 88, 95]
+    ed_r1 = [82, 83, 84, 85, 86, 87]
+    ed_r2 = [89, 90, 91, 92, 93, 94]
+    set_s98_row(0x1EC8, [0x0011] + ed_r0 + [0x0411])
+    set_s98_row(0x1ED8, [0x0016] + ed_r1 + [0x0C16])
+    set_s98_row(0x1EE8, [0x0811] + ed_r2 + [0x0C11])
+
+    for tag, label, rows, pcol, fi, oi, msz in [
+        ("Sim L", "Sim", [yl_r0, yl_r1, yl_r2], col110_yl, 0x6, 0xF, 14),
+        ("Sim D", "Sim", [yd_r0, yd_r1, yd_r2], col110_dk, 0x6, 0xE, 14),
+        ("Não L", "Não", [nl_r0, nl_r1, nl_r2], col110_pk, 0x6, 0xE, 14),
+        ("Não D", "Não", [nd_r0, nd_r1, nd_r2], col110_dk, 0x6, 0xE, 14),
+        ("Equipar L", "Equipar", [el_r0, el_r1, el_r2], col110_yl, 0x6, 0xF, 13),
+        ("Equipar D", "Equipar", [ed_r0, ed_r1, ed_r2], col110_dk, 0x6, 0xE, 13),
+    ]:
+        w = len(rows[0]) * 8
+        bef = read_tile_grid(s110, [rows[1]])
+        aft = [[pcol[y] for _ in range(w)] for y in range(24)]
+        draw_text_on_grid(aft, label, fill_idx=fi, outline_idx=oi, x0=0, x1=w, y0=5, y1=19, max_font_sz=msz)
+        write_tile_grid(s110, rows, aft)
+        pairs_bui1.append((f"BUI110 {tag}", bef, aft))
     repls[110] = bytes(s110)
 
-    # --- BUI[122]: Yes (dark), No (light), Cancel (light) ---
+    # --- BUI[122]: Yes (dark), No (light), Cancel (light) — full 24px 3-row redraw with s98 unsharing! ---
     s122 = bytearray(bui_entries[122][2])
-    for label, mid_t, fi, oi, bg_t in [
-        ("Sim", [7, 8, 9, 10, 11, 12], 0x6, 0xE, 7),
-        ("Não", [23, 24, 25, 26, 27], 0x6, 0xE, 23),
-        ("Cancelar", [35, 36, 37, 38, 39, 40], 0x6, 0xE, 35),
+    col122_dk = _pill3_col(s122, 5, 6)
+    col122_lt = _pill3_col(s122, 19, 22)
+
+    for tid, pcol in [(7, col122_dk), (23, col122_lt)]:
+        write_tile_grid(s122, [[tid]], [[pcol[8 + y] for _ in range(8)] for y in range(8)])
+
+    # 1) Sim (dark @ 0x1FA8, cols 2..6 = 40x24px)
+    c122_y0 = [2, 3, 4, _alloc_tile(s122), _alloc_tile(s122)]
+    c122_y1 = [8, 9, 10, 11, 12]
+    c122_y2 = [13, 14, 15, 16, 17]
+    set_s98_row(0x1FA8, [0x0001, 0x0005] + c122_y0 + [0x0401])
+    set_s98_row(0x1FB8, [0x0006, 0x0007] + c122_y1 + [0x0C06])
+    set_s98_row(0x1FC8, [0x0801, 0x0C05] + c122_y2 + [0x0C01])
+
+    # 2) Não (light @ 0x1FD8, cols 2..6 = 40x24px)
+    c122_n0 = [20, 21, _alloc_tile(s122), _alloc_tile(s122), _alloc_tile(s122)]
+    c122_n1 = [24, 25, 26, 27, _alloc_tile(s122)]
+    c122_n2 = [28, 29, 30, 31, _alloc_tile(s122)]
+    set_s98_row(0x1FD8, [0x0012, 0x0013] + c122_n0 + [0x0412])
+    set_s98_row(0x1FE8, [0x0016, 0x0017] + c122_n1 + [0x0C16])
+    set_s98_row(0x1FF8, [0x0812, 0x0C13] + c122_n2 + [0x0C12])
+
+    # 3) Cancelar (light @ 0x2038, cols 1..6 = 48x24px)
+    c122_c0 = [32, 33, 34, _alloc_tile(s122), _alloc_tile(s122), _alloc_tile(s122)]
+    c122_c1 = [35, 36, 37, 38, 39, 40]
+    c122_c2 = [_alloc_tile(s122), 41, 42, 43, 44, 45]
+    set_s98_row(0x2038, [0x0012] + c122_c0 + [0x0412])
+    set_s98_row(0x2048, [0x0016] + c122_c1 + [0x0C16])
+    set_s98_row(0x2058, [0x0812] + c122_c2 + [0x0C12])
+
+    for label, rows, pcol, msz in [
+        ("Sim", [c122_y0, c122_y1, c122_y2], col122_dk, 14),
+        ("Não", [c122_n0, c122_n1, c122_n2], col122_lt, 14),
+        ("Cancelar", [c122_c0, c122_c1, c122_c2], col122_lt, 13),
     ]:
-        bg_c = read_tile_grid(s122, [[bg_t]])[4][4]
-        bef = read_tile_grid(s122, [mid_t])
-        aft = [[bg_c] * (len(mid_t) * 8) for _ in range(8)]
-        draw_text_on_grid(aft, label, fill_idx=fi, outline_idx=oi, x0=0, x1=len(mid_t) * 8, y0=0, y1=8, max_font_sz=9)
-        write_tile_grid(s122, [mid_t], aft)
+        w = len(rows[0]) * 8
+        bef = read_tile_grid(s122, [rows[1]])
+        aft = [[pcol[y] for _ in range(w)] for y in range(24)]
+        draw_text_on_grid(aft, label, fill_idx=0x6, outline_idx=0xE, x0=0, x1=w, y0=5, y1=19, max_font_sz=msz)
+        write_tile_grid(s122, rows, aft)
         pairs_bui1.append((f"BUI122 {label}", bef, aft))
     repls[122] = bytes(s122)
 
@@ -1126,6 +1209,29 @@ def patch_bui_ui_graphics(
                 ("Limpar", 0x1A38, 8, 2),
                 ("Simples", 0x1A58, 8, 2),
                 ("Detalhado", 0x1A98, 8, 2),
+            ],
+        )
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI110_YesNo.png"),
+            repls[110],
+            s98_sim,
+            [
+                ("Sim (Yellow L)", 0x1DD8, 8, 3),
+                ("Sim (Dark)", 0x1E08, 8, 3),
+                ("Não (Pink L)", 0x1E38, 8, 3),
+                ("Não (Dark)", 0x1E68, 8, 3),
+                ("Equipar (Yellow L)", 0x1E98, 8, 3),
+                ("Equipar (Dark)", 0x1EC8, 8, 3),
+            ],
+        )
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI122_YesNoCancel.png"),
+            repls[122],
+            s98_sim,
+            [
+                ("Sim (Dark)", 0x1FA8, 8, 3),
+                ("Não (Light)", 0x1FD8, 8, 3),
+                ("Cancelar (Light)", 0x2038, 8, 3),
             ],
         )
 

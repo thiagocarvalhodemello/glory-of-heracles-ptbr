@@ -1,5 +1,5 @@
 ==============================================================
-  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v5.0]
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v5.1]
   Traduções: TheNobre
 ==============================================================
 
@@ -102,9 +102,9 @@
   - sub[109]: Sim, NÃO.
   - sub[112] (Sobrevivência): Salvar Recorde, Tentar Novo, Voltar ao Título.
 
-  Menus e Telas de data/bui/BUI_DATA.arc [v2.0 / REFINADO v5.0]:
-  - sub[98]: 173 entradas de tilemap descompartilhadas para eliminar
-    sobreposição de tiles espelhados/reutilizados em BUI[88/89/119/134].
+  Menus e Telas de data/bui/BUI_DATA.arc [v2.0 / REFINADO v5.0–v5.1]:
+  - sub[98]: 389 entradas de tilemap descompartilhadas para eliminar
+    sobreposição de tiles espelhados/reutilizados em BUI[88/89/110/119/122/134].
   - sub[65] (Opções): Auxílio Lig., Auxílio Desl., Zerar ao Desligar,
     Zerar Todo Turno, Zerar Toda Batalha, Longo, Normal, Curto.
   - sub[88] (Ajuste IA): Ataque, Cura, Apoio, Audaz, Cautela, Magia,
@@ -113,7 +113,9 @@
   - sub[89] (Cabeçalhos IA): Tipo IA, Papel, Estilo, Foco (claro e
     escuro, perfeitamente alinhados e sem artefatos).
   - sub[107] (Forja/Alquimia): Materiais Nec., Possui, Precisa.
-  - sub[110] e sub[122]: Sim, Não, Equipar, Cancelar (claro e escuro).
+  - sub[110] e sub[122] [REFINADO v5.1]: Sim, Não, Equipar, Cancelar
+    (claro e escuro) redesenhados em altura total 24px (3 linhas),
+    cobrindo completamente o fundo sem sobras das letras originais.
   - sub[119] (Batalha e Preparação): Voltar, Atirar, Esperar, Itens,
     Técnicas, Magia, Atacar, Fugir, Equipar, Passivas, Descartar,
     Avançar, Recuar, Afinidade, Ajuste IA, Simples, Detalhado.

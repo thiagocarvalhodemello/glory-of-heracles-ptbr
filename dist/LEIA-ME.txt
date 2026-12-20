@@ -1,6 +1,6 @@
 ==============================================================
   GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
-  Versão: 5.0 (PT-BR)
+  Versão: 5.1 (PT-BR)
   Traduções: TheNobre
 ==============================================================
 
@@ -19,8 +19,17 @@ ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
 apenas as diferenças da tradução e só funciona sobre a ROM exata
 com o CRC32/MD5 acima.
 
-2. NOVIDADES DA VERSÃO 5.0 (E v4.0 / v3.0 / v2.0)
+2. NOVIDADES DA VERSÃO 5.1 (E v5.0 / v4.0 / v3.0 / v2.0)
 --------------------------------------------------------------
+  Versão 5.1:
+  - Redesenhados em altura total (24px / 3 linhas) e descompartilhados
+    no tilemap de BUI_DATA.arc sub[98] (total 389 entradas) todos os
+    botões de confirmação de batalha e menus em BUI[110] ("(B) Não",
+    "(A) Sim" e "Equipar" nos estados claro e escuro) e BUI[122]
+    ("Sim", "Não" e "Cancelar"), eliminando 100% das sobras antigas
+    acima/abaixo do texto e deixando as letras maiores, nítidas e
+    perfeitamente centralizadas ao lado dos ícones (B) e (A).
+
   Versão 5.0:
   - Correção completa de tilemaps compartilhados e espelhados em
     BUI_DATA.arc sub[98] (173 entradas de tilemap dedicadas),
@@ -127,7 +136,7 @@ Opção C — Linha de comando (xdelta3):
 
 5. CONTEÚDO DESTE PACOTE (.ZIP)
 --------------------------------------------------------------
-  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução v5.0
+  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução v5.1
   - LEIA-ME.txt                       : este guia de aplicação
   - RELATORIO.txt                     : relatório completo da tradução
   - translations/                     : 11 tabelas TSV com todos os textos
