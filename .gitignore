@@ -14,3 +14,10 @@ __pycache__/
 dist/*.zip
 dist/*.zip.*
 dist/*.xdelta
+
+# Pastas locais de revisão/auditoria e prompt de trabalho
+Ajustes/
+Novos Ajustes/
+assets/original/ui_audit/
+assets/original/ui_inspect/
+Prompt_Traducao_PTBR.txt
