@@ -1,0 +1,237 @@
+id	context	max_bytes	original	translation
+0.1	uimess@0x948		Let each fighter do their thing\\@when you choose Auto combat.	Deixa cada lutador agir livremente\\@ao escolher combate Automático.
+0.2	uimess@0x986		Set up a role, style, and focus\\@for when you choose Auto combat.	Define papel, estilo e foco\\@para o combate Automático.
+0.3	uimess@0x9c8		Make attacks a priority and lay\\@the hurt on enemies.	Prioriza ataques para causar\\@bastante dano nos inimigos.
+0.4	uimess@0x9fe		Prioritize HP and MP recovery\\@to keep companions healthy.	Prioriza recuperar HP e MP para\\@manter os aliados saudáveis.
+0.5	uimess@0xa3a		Watch your companions' backs by\\@casting support magic.	Protege os companheiros lançando\\@magias de apoio.
+0.6	uimess@0xa72		Go in swinging; worry about\\@bleeding later.	Ataca com tudo e se preocupa\\@com os ferimentos depois.
+0.7	uimess@0xaa0		Stay on steady offense but also\\@heal when it's called for.	Mantém o ataque constante, mas\\@cura quando for necessário.
+0.8	uimess@0xadc		Heal early before the battle\\@turns sour and you get KO'd.	Cura cedo, antes que a batalha\\@piore e alguém seja nocauteado.
+0.9	uimess@0xb18		Use mostly magic. Careful: This\\@eats up MP and ether.	Usa mais magia. Cuidado: isso\\@consome bastante MP e éter.
+0.10	uimess@0xb50		Use mostly skills. Careful: This\\@will drain your MP faster.	Usa mais técnicas. Cuidado: isso\\@drena seu MP mais rápido.
+0.11	uimess@0xb8e		Use mostly standard melee\\@attacks and conserve MP.	Usa mais ataques comuns para\\@economizar MP.
+0.21	uimess@0xbc2		Not learned yet.	Ainda não aprendido.
+0.22	uimess@0xbd4		Status normal.	Status normal.
+0.26	uimess@0xbe4		Shop Name	Nome da Loja
+0.27	uimess@0xbee		Magic	Magia
+0.28	uimess@0xbf4		Abilities	Habilidades
+0.29	uimess@0xbfe		Skills	Técnicas
+0.30	uimess@0xc06		Status	Status
+0.31	uimess@0xc0e		Equipment	Equipamento
+0.36	uimess@0xc18		 Select a command.	 Selecione um comando.
+0.37	uimess@0xc2c		 Select an action.	 Selecione uma ação.
+0.38	uimess@0xc40		 Choose your target.	 Escolha o alvo.
+0.39	uimess@0xc66		 Run from this fight?	 Fugir desta batalha?
+0.40	uimess@0xc56		 Begin combat?	 Iniciar combate?
+0.41	uimess@0xc7c		 You can't do that!	 Não é possível fazer isso!
+0.42	uimess@0xc90		Insufficient ether.\\@Beware of reflux damage!	Éter insuficiente.\\@Cuidado com o dano de refluxo!
+0.43	uimess@0xcbe		Insufficient MP.	MP insuficiente.
+0.44	uimess@0xcd0		Needed weapon not equipped.	Arma necessária não equipada.
+0.45	uimess@0xcec		Can't use from the back row.	Impossível usar da retaguarda.
+0.46	uimess@0xd0a		You don't have enough to use that.	Não há o suficiente para usar isso.
+0.47	uimess@0xd2e		You can't throw that away.	Não é possível descartar isso.
+0.48	uimess@0xd4a		The selected target is not nearby.	O alvo escolhido não está próximo.
+0.49	uimess@0xd6e		Your bag is full!\\@Choose an item to throw away.	Sua mochila está cheia!\\@Escolha um item para descartar.
+0.50	uimess@0xda0		HP must be 2 or higher.	O HP precisa ser 2 ou maior.
+0.51	uimess@0xdb8		No can do: you have more party\\@members than there are enemies.	Impossível: há mais membros no\\@grupo do que inimigos.
+0.52	uimess@0xdf8		A trap is in effect.\\@Beware of reflux damage!	Há uma armadilha ativa.\\@Cuidado com o dano de refluxo!
+0.53	uimess@0xe28		\\<P_NAME> is sleeping.\\@Touch the screen to continue.	\\<P_NAME> está dormindo.\\@Toque na tela para continuar.
+0.54	uimess@0xe5e		\\<P_NAME> can't move.\\@Touch the screen to continue.	\\<P_NAME> não pode se mover.\\@Toque na tela para continuar.
+0.55	uimess@0xe94		\\<P_NAME> is confused.\\@Touch the screen to continue.	\\<P_NAME> está confuso.\\@Toque na tela para continuar.
+0.56	uimess@0xeca		The equipped weapon can't reach!	A arma equipada não alcança!
+0.57	uimess@0xeec		No magic known.	Nenhuma magia aprendida.
+0.58	uimess@0xefc		No skills known.	Nenhuma técnica aprendida.
+0.59	uimess@0xf0e		You have no items usable in combat.	Nenhum item usável em combate.
+0.60	uimess@0xf32		You can't run from this enemy!	Não dá para fugir deste inimigo!
+0.61	uimess@0xf52		Let's defeat the enemies!	Vamos derrotar os inimigos!
+0.62	uimess@0xf6c		Not enough MP!	MP insuficiente!
+0.66	uimess@0xf7c		None	Nenhum
+0.67	uimess@0xf82		View status changes above.	Veja alterações de status acima.
+0.68	uimess@0xf9e		This skill's effect is active.	O efeito desta técnica está ativo.
+0.69	uimess@0xfbe		Casting this skill on a companion.	Usando esta técnica em um aliado.
+0.70	uimess@0xfe2		The effect of a companion's skill.	Efeito da técnica de um aliado.
+0.71	uimess@0x1006		This stat is lowered.	Este atributo está reduzido.
+0.72	uimess@0x101c		This stat is raised.	Este atributo está elevado.
+0.73	uimess@0x1032		Affinity change status.	Status de mudança de afinidade.
+0.76	uimess@0x104a		Placed everything in your bag.	Tudo foi guardado na mochila.
+0.77	uimess@0x106a		Choose "OK" to gather into your bag.	Toque "OK" para guardar na mochila.
+0.78	uimess@0x1090		Items organized.	Itens organizados.
+0.79	uimess@0x10a2		Obtained the above items. Choose\\@"OK" to place them in your bag.	Obteve os itens acima. Escolha\\@"OK" para guardá-los na mochila.
+0.81	uimess@0x10e4		Nothing equipped	Nada equipado
+0.86	uimess@0x110a		All	Todas
+0.87	uimess@0x110e		Attack	Ataque
+0.88	uimess@0x1116		Recovery	Recuperação
+0.89	uimess@0x1120		Support	Apoio
+0.91	uimess@0x1128		All	Todas
+0.92	uimess@0x112c		Attack	Ataque
+0.93	uimess@0x1134		Support	Apoio
+0.94	uimess@0x113c		Special Attacks	Ataques Especiais
+0.96	uimess@0x10f6		View by category...	Ver por categoria...
+0.101	uimess@0x114c		  Use the item on this person?	  Usar o item nesta pessoa?
+0.102	uimess@0x116c		  Use the spell on this person?	  Usar a magia nesta pessoa?
+0.103	uimess@0x118c		  Equip?	  Equipar?
+0.104	uimess@0x1196		  Use this item?	  Usar este item?
+0.105	uimess@0x11a8		  Use this magic?	  Usar esta magia?
+0.106	uimess@0x11ba		Town camera control	Câmera nas cidades
+0.107	uimess@0x11ce		Battle cursor memory	Memória do cursor em batalha
+0.108	uimess@0x11e4		Battle magic effects	Efeitos de magia em batalha
+0.109	uimess@0x11fa		Change	Alterar
+0.110	uimess@0x1202		Not equipped	Não equipado
+0.111	uimess@0x1210		Choose the placement location.	Escolha o local de posicionamento.
+0.112	uimess@0x1230		Choose the placement location.	Escolha o local de posicionamento.
+0.113	uimess@0x1250		Touch square to change formation.	Toque uma casa para mudar formação.
+0.114	uimess@0x1272		Placement complete. Press OK.	Posicionamento pronto. Toque em OK.
+0.115	uimess@0x1290		Formation change complete.	Formação alterada com sucesso.
+0.116	uimess@0x12ac		Returning to field.	Voltando ao campo.
+0.120	uimess@0x12c0		 Boy	 Garoto
+0.121	uimess@0x12c6		 Shop Name	 Nome da Loja
+0.122	uimess@0x12d2		 Weapon Shop	 Loja de Armas
+0.123	uimess@0x12e0		 Armorer	 Armeiro
+0.124	uimess@0x12ea		 Item Shop	 Loja de Itens
+0.125	uimess@0x12f6		 Sorcerist	 Feiticeiro
+0.126	uimess@0x1302		 Eatery	 Restaurante
+0.127	uimess@0x130a		 Tavern	 Taverna
+0.128	uimess@0x1312		 Polisher	 Polidor
+0.129	uimess@0x131c		 Blacksmith	 Ferreiro
+0.130	uimess@0x1328		 Alchemist	 Alquimista
+0.131	uimess@0x1334		Combat Setup	Preparo de Combate
+0.132	uimess@0x1342		 Buy	 Comprar
+0.133	uimess@0x1348		 Sell	 Vender
+0.134	uimess@0x134e		 Items	 Itens
+0.135	uimess@0x1356		 Equip	 Equipar
+0.136	uimess@0x135e		 Magic	 Magia
+0.137	uimess@0x1366		 Formation	 Formação
+0.138	uimess@0x1372		 Skills	 Técnicas
+0.139	uimess@0x137a		 Abilities	 Habilidades
+0.140	uimess@0x1386		 Item Repair	 Reparo de Itens
+0.141	uimess@0x1394		 Items: All	 Itens: Todos
+0.142	uimess@0x13a0		 Items: Weapons	 Itens: Armas
+0.143	uimess@0x13b0		 Items: Armor	 Itens: Armaduras
+0.144	uimess@0x13be		 Items: Recovery	 Itens: Recuperação
+0.145	uimess@0x13d0		 Items: Other	 Itens: Outros
+0.146	uimess@0x13de		 Magic: All	 Magia: Todas
+0.147	uimess@0x13ea		 Magic: Recovery	 Magia: Recuperação
+0.148	uimess@0x13fc		Unequip	Desequipar
+0.149	uimess@0x1404		Unequip the currently equipped item.	Desequipa o item em uso no momento.
+0.150	uimess@0x142a		x00	x00
+0.151	uimess@0x142e		Unable to create the list.	Não foi possível criar a lista.
+0.152	uimess@0x144a		You have no rusted items.	Você não tem itens enferrujados.
+0.153	uimess@0x1464		You have no items that can be\\@imbued with powers.	Você não tem itens que possam\\@receber poderes.
+0.154	uimess@0x1498		No magic known.	Nenhuma magia aprendida.
+0.155	uimess@0x14a8		No abilities known.	Nenhuma habilidade aprendida.
+0.156	uimess@0x14bc		No skills known.	Nenhuma técnica aprendida.
+0.157	uimess@0x14ce		You aren't carrying any items.	Você não está carregando itens.
+0.158	uimess@0x14ee		You don't have any items of\\@this type.	Você não tem nenhum item\\@deste tipo.
+0.159	uimess@0x1516		You don't have any magic of\\@this type.	Você não tem nenhuma magia\\@deste tipo.
+0.161	uimess@0x153e		You can't select that action.	Não pode selecionar essa ação.
+0.162	uimess@0x155c		You can't select that.	Não pode selecionar isso.
+0.163	uimess@0x1574		Insufficient materials	Materiais insuficientes
+0.164	uimess@0x158c		Insufficient funds	Dinheiro insuficiente
+0.165	uimess@0x15a0		You can't sell that item.	Você não pode vender esse item.
+0.166	uimess@0x15ba		You can't throw that away.	Você não pode descartar isso.
+0.167	uimess@0x15d6		You can't equip that.	Você não pode equipar isso.
+0.168	uimess@0x15ec		You can't use that item.	Você não pode usar esse item.
+0.169	uimess@0x1606		Insufficient MP	MP insuficiente
+0.170	uimess@0x1616		You can't use that magic.	Você não pode usar essa magia.
+0.171	uimess@0x1630		Insufficient ether	Éter insuficiente
+0.172	uimess@0x1644		Not equipped	Não equipado
+0.173	uimess@0x1652		Reduce your total item count to\\@199 or lower.	Reduza o total de itens para\\@199 ou menos.
+0.174	uimess@0x1682		Currently equipped	Equipado no momento
+0.175	uimess@0x1696		Your inventory is out of space,\\@so you can't unequip that.	Sem espaço no inventário,\\@não é possível desequipar.
+0.176	uimess@0x16d2		Bought "\\<NAME>."	Comprou "\\<NAME>".
+0.177	uimess@0x16e4		Sold "\\<NAME>."	Vendeu "\\<NAME>".
+0.178	uimess@0x16f4		Threw away "\\<NAME>."	Descartou "\\<NAME>".
+0.179	uimess@0x170a		Used "\\<NAME>."	Usou "\\<NAME>".
+0.180	uimess@0x171a		Used "\\<NAME>."	Usou "\\<NAME>".
+0.181	uimess@0x172a		Performed alchemy on\\@"\\<NAME>."	Fez alquimia em\\@"\\<NAME>".
+0.182	uimess@0x174c		You can't buy this because your\\@inventory is full.	Não é possível comprar porque\\@seu inventário está cheio.
+0.183	uimess@0x1780		The rust has been scoured away!\\@	A ferrugem foi removida!\\@
+0.184	uimess@0x17a2		Obtained "\\<NAME>."	Obteve "\\<NAME>".
+0.186	uimess@0x17b6			
+0.187	uimess@0x17b8		The power "\\<NAME>" was added!	O poder "\\<NAME>" foi adicionado!
+0.188	uimess@0x17d8		Created "\\<NAME>"!	Criou "\\<NAME>"!
+0.189	uimess@0x17ec		A party member can equip this.	Um membro do grupo pode equipar.
+0.191	uimess@0x180c		 	 
+0.192	uimess@0x180e		Weapon Shop\\@	Loja de Armas\\@
+0.193	uimess@0x181c		Armorer\\@	Armeiro\\@
+0.194	uimess@0x1826		Item Shop\\@	Loja de Itens\\@
+0.195	uimess@0x1832		Sorcerist\\@	Feiticeiro\\@
+0.196	uimess@0x183e		Eatery\\@	Restaurante\\@
+0.197	uimess@0x1848		Tavern\\@	Taverna\\@
+0.198	uimess@0x1852		Polisher\\@	Polidor\\@
+0.199	uimess@0x185e		Blacksmith\\@	Ferreiro\\@
+0.200	uimess@0x186c		Alchemist\\@	Alquimista\\@
+0.201	uimess@0x1878		 	 
+0.202	uimess@0x187a		 	 
+0.203	uimess@0x187c		 	 
+0.204	uimess@0x187e		 	 
+0.205	uimess@0x1880		 	 
+0.206	uimess@0x1882		 	 
+0.207	uimess@0x1884		 	 
+0.208	uimess@0x1886		Scour rust from items here.	Remova a ferrugem de itens aqui.
+0.209	uimess@0x18a2		Forge and strengthen items here.	Forje e fortaleça itens aqui.
+0.210	uimess@0x18c4		Add new powers to items here.	Adicione poderes a itens aqui.
+0.211	uimess@0x18e2		This item's details...	Detalhes deste item...
+0.212	uimess@0x18fa		Buy this item?	Comprar este item?
+0.213	uimess@0x190a		Sell this item?	Vender este item?
+0.214	uimess@0x191a		Throw away this item?	Descartar este item?
+0.215	uimess@0x1930		Throw away all of this item?	Descartar todos deste item?
+0.216	uimess@0x194e		 	 
+0.217	uimess@0x1950		Thank you very much.	Muito obrigado.
+0.218	uimess@0x1966		In for the night or just a nap?	Vai passar a noite ou só cochilar?
+0.219	uimess@0x1986		The price will be 0000D.\\@Is that okay?	O preço será 0000D.\\@Tudo bem?
+0.220	uimess@0x19ae		 	 
+0.221	uimess@0x19b0		Insufficient funds	Dinheiro insuficiente
+0.222	uimess@0x19c4		Insufficient MP	MP insuficiente
+0.223	uimess@0x19d4		 	 
+0.224	uimess@0x19d6		 	 
+0.225	uimess@0x19d8		Remove the rust from this item?	Remover a ferrugem deste item?
+0.226	uimess@0x19f8		There's no space in your\\@inventory.	Não há espaço no seu\\@inventário.
+0.227	uimess@0x1a1e		Insufficient funds	Dinheiro insuficiente
+0.228	uimess@0x1a32		You can't sell this item.	Você não pode vender este item.
+0.229	uimess@0x1a4c		Insufficient materials	Materiais insuficientes
+0.230	uimess@0x1a64		Create this item?	Criar este item?
+0.231	uimess@0x1a76		Add power to this item?	Adicionar poder a este item?
+0.232	uimess@0x1a8e		Equip this item?	Equipar este item?
+0.236	uimess@0x1aa0		HP recovered 0000.	HP recuperado: 0000.
+0.237	uimess@0x1ab4		MP recovered 0000.	MP recuperado: 0000.
+0.238	uimess@0x1ac8		 	 
+0.239	uimess@0x1aca		There was no effect.	Não houve efeito.
+0.240	uimess@0x1ae0		All party members' HP recovered\\@to full.	O HP de todos os membros\\@foi totalmente recuperado.
+0.241	uimess@0x1b0a		HP recovered to full.	HP totalmente recuperado.
+0.242	uimess@0x1b20		MP recovered to full.	MP totalmente recuperado.
+0.243	uimess@0x1b36		Poison neutralized.	Veneno neutralizado.
+0.244	uimess@0x1b4a		Threw away the item.	Descartou o item.
+0.245	uimess@0x1b60		HP & MP recovered slightly.	HP e MP recuperados um pouco.
+0.246	uimess@0x1b7c		Bought the item.	Comprou o item.
+0.247	uimess@0x1b8e		Sold the item.	Vendeu o item.
+0.248	uimess@0x1b9e		Equipment changed.	Equipamento alterado.
+0.249	uimess@0x1bb2		Your inventory is full.	Seu inventário está cheio.
+0.250	uimess@0x1bca		No effect.	Sem efeito.
+0.251	uimess@0x1bd6		Traveled to town.	Viajou para a cidade.
+0.252	uimess@0x1be8		Exited the dungeon.	Saiu da masmorra.
+0.253	uimess@0x1bfc		You became less likely to\\@encounter enemies. Whew!	Ficou menos provável encontrar\\@inimigos. Ufa!
+0.254	uimess@0x1c30		Uh-oh... You became more likely\\@to encounter enemies.	Ops... Ficou mais provável\\@encontrar inimigos.
+0.255	uimess@0x1c68		HP increased slightly.	HP aumentou um pouco.
+0.256	uimess@0x1c80		Magic power increased slightly.	Poder mágico aumentou um pouco.
+0.257	uimess@0x1ca0		STR increased slightly.	FOR aumentou um pouco.
+0.258	uimess@0x1cb8		INT increased slightly.	INT aumentou um pouco.
+0.259	uimess@0x1cd0		DEF increased slightly.	DEF aumentou um pouco.
+0.260	uimess@0x1ce8		AGI increased slightly.	AGI aumentou um pouco.
+0.261	uimess@0x1d00		The party rested.	O grupo descansou.
+0.266	uimess@0x1d12		Number carried: 00	Quantidade: 00
+0.267	uimess@0x1d26		 (Equipped: 0)	 (Equipado: 0)
+0.268	uimess@0x1d36		Buy how many?            <B:82>O<B:82>O	Comprar quantos?         <B:82>O<B:82>O
+0.269	uimess@0x1d54		Sell how many?           <B:82>O<B:82>O	Vender quantos?          <B:82>O<B:82>O
+0.270	uimess@0x1d72		Discard how many?        <B:82>O<B:82>O	Descartar quantos?       <B:82>O<B:82>O
+0.271	uimess@0x1d90		Choose from one of the above.	Escolha uma das opções acima.
+0.272	uimess@0x1dae		Not equipped	Não equipado
+0.276	uimess@0x1dbc		All	Todos
+0.277	uimess@0x1dc0		Weapons	Armas
+0.278	uimess@0x1dc8		Armor	Armaduras
+0.279	uimess@0x1dce		Recovery	Recuperação
+0.280	uimess@0x1dd8		Other	Outros
+0.281	uimess@0x1dde		Item Collection	Coleção de Itens
+0.282	uimess@0x1dee		Collection Percentage:	Porcentagem da Coleção:
+0.283	uimess@0x1e06		Unobtained Item	Item Não Obtido
+0.286	uimess@0x1e16		A new party member has been unlocked!	Novo membro do grupo desbloqueado!

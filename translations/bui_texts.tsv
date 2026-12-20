@@ -1,0 +1,155 @@
+id	context	max_bytes	original	translation
+38.8	bui_s38@0x5f0		Just because you're immortal doesn't\\@mean you should blunder into battle.\\@Let's review the art of war.	Só porque você é imortal não quer\\@dizer que deva sair lutando à toa.\\@Vamos revisar a arte da guerra.
+38.19	bui_s38@0x65a		Here you see information for the\\@character currently choosing what\\@to do.	Aqui você vê as informações do\\@personagem que está escolhendo\\@o que fazer.
+38.30	bui_s38@0x6a8		This is the turn order. An icon\\@shows which action the selected\\@character has chosen.	Esta é a ordem dos turnos. Um ícone\\@mostra qual ação o personagem\\@selecionado escolheu.
+38.33	bui_s38@0x702		Touching this icon opens the Status\\@screen, your one-stop spot for\\@checking out everyone in the party.	Tocar neste ícone abre a tela de\\@Status, o lugar ideal para conferir\\@tudo sobre o grupo.
+38.36	bui_s38@0x76c		Why not see for yourself? Go on...\\@touch it. 	Que tal ver por conta própria?\\@Vai lá... toque nele.
+38.57	bui_s38@0x79c		This is the Status screen.	Esta é a tela de Status.
+38.64	bui_s38@0x7b8		As you'd expect, it shows you basic\\@information for each character,\\@including any status effects.	Como esperado, ela mostra dados\\@básicos de cada personagem,\\@incluindo efeitos de status.
+38.71	bui_s38@0x81e		- Skills -\\@Here you can check the skills of\\@each character.	- Habilidades -\\@Aqui você pode conferir as\\@habilidades de cada personagem.
+38.74	bui_s38@0x85e		- Skills -\\@These are special moves and\\@techniques that are handy in combat.	- Habilidades -\\@São golpes e técnicas especiais\\@muito úteis em combate.
+38.81	bui_s38@0x8ae		- Abilities -\\@This lets you see the abilities of\\@each character.	- Passivas -\\@Permite ver as habilidades passivas\\@de cada personagem.
+38.84	bui_s38@0x8f2		- Abilities -\\@These special traits and effects\\@activate automatically in combat.	- Passivas -\\@Esses traços e efeitos especiais\\@ativam sozinhos em combate.
+38.91	bui_s38@0x946		- Magic -\\@This lets you see the magic spells\\@each character can use.	- Magia -\\@Permite ver as magias que cada\\@personagem pode conjurar.
+38.98	bui_s38@0x98e		- Equipment -\\@Here, you can see what items are\\@equipped on each character.	- Equipamento -\\@Aqui você vê quais itens estão\\@equipados em cada personagem.
+38.105	bui_s38@0xb14		- Back -\\@This closes the Status screen,\\@returning you to the previous one.	- Voltar -\\@Fecha a tela de Status e retorna\\@à tela anterior.
+38.112	bui_s38@0xb62		- AI Setup -\\@Here, you can choose from three\\@different types of actions...	- Ajuste IA -\\@Aqui você pode escolher entre três\\@tipos diferentes de ações...
+38.115	bui_s38@0xbb0		- AI Setup -\\@These actions are for when you\\@pick "Auto" from the Battle menu.	- Ajuste IA -\\@Essas ações valem quando você\\@escolhe "Auto" no menu de Batalha.
+38.122	bui_s38@0x9dc		- Status -\\@This shows which party members\\@are supporting your character.	- Status -\\@Mostra quais membros do grupo\\@estão apoiando seu personagem.
+38.125	bui_s38@0xa28		- Status -\\@It also lets you see any current\\@status changes you might have.	- Status -\\@Também mostra quaisquer alterações\\@de status ativas no momento.
+38.132	bui_s38@0xa76		- Affinity -\\@Tap here to eyeball your\\@characters' elemental affinities.	- Afinidade -\\@Toque aqui para dar uma olhada nas\\@afinidades elementais do grupo.
+38.135	bui_s38@0xac2		- Affinity -\\@It shows you elemental attributes\\@for the enemy, as well. Handy!	- Afinidade -\\@Também mostra os atributos\\@elementais do inimigo. Bem útil!
+38.142	bui_s38@0xc02		All right, touch "Back" to return\\@to the previous screen.	Certo, toque em "Voltar" para\\@retornar à tela anterior.
+38.163	bui_s38@0xc3e		Now you're back to the basic\\@Battle screen.	Agora você voltou à tela básica\\@de Batalha.
+38.174	bui_s38@0xc6c		At the top, you can see how much\\@ether is left on the battlefield. \\@You need ether to cast spells.	No topo, dá para ver quanto éter\\@resta no campo de batalha.\\@Você precisa de éter para magias.
+38.185	bui_s38@0xcd2		This is the Battle menu.\\@Grayed-out items can't be chosen.	Este é o menu de Batalha.\\@Opções cinzas não podem ser usadas.
+38.192	bui_s38@0xd10		- Attack -\\@Wallop an enemy using the weapon\\@you have equipped.	- Atacar -\\@Golpeie um inimigo usando a arma\\@que você tem equipada.
+38.199	bui_s38@0xd52		- Magic -\\@Cast a spell to heal friends or\\@hurt foes.	- Magia -\\@Conjure uma magia para curar\\@aliados ou ferir inimigos.
+38.206	bui_s38@0xd8a		- Skills -\\@Use special techniques.	- Habilidades -\\@Use técnicas especiais.
+38.213	bui_s38@0xdb0		- Items -\\@Use items in your inventory.	- Itens -\\@Use itens do seu inventário.
+38.220	bui_s38@0xdda		- Escape -\\@Attempt a strategic retreat. Sounds\\@better than "flee in terror," right?	- Fugir -\\@Tente uma retirada estratégica. Soa\\@melhor que "fugir em pânico", né?
+38.227	bui_s38@0xe32		- Wait -\\@Get ready for the next turn.	- Esperar -\\@Prepare-se para o próximo turno.
+38.234	bui_s38@0xe5a		- Fall Back/Advance -\\@Move forward or backward a row on\\@the battlefield. 	- Recuar/Avançar -\\@Avance ou recue uma fileira no\\@campo de batalha.
+38.241	bui_s38@0xea8		- Auto -\\@Fight on autopilot according to\\@actions set under "AI Setup."	- Auto -\\@Lute no piloto automático conforme\\@as ações em "Ajuste IA".
+38.245	bui_s38@0xef2		All right, time to show those\\@enemies what you've learned.	Certo, hora de mostrar a esses\\@inimigos o que você aprendeu.
+38.252	bui_s38@0xf30		Pick "Attack" from the Battle menu.\\@	Escolha "Atacar" no menu de Batalha.
+38.279	bui_s38@0xf58		When you choose to attack, you'll\\@see the name of the main weapon\\@that's equipped.	Ao escolher atacar, você verá o\\@nome da arma principal que está\\@equipada.
+38.283	bui_s38@0xfae		Now, choose an enemy to attack!	Agora, escolha um inimigo para\\@atacar!
+38.301	bui_s38@0xfd0		Now that the main character has\\@something to do, let's pick an\\@action for the next party member.	Agora que o protagonista já tem o\\@que fazer, vamos escolher uma ação\\@para o próximo membro do grupo.
+38.308	bui_s38@0x1034		Choose "Magic" from the Battle menu.	Escolha "Magia" no menu de Batalha.
+38.331	bui_s38@0x105a		Presto! This is the Magic screen.	Pronto! Esta é a tela de Magia.
+38.342	bui_s38@0x125c		On the Magic and Skills screens you\\@can choose to view only specific\\@categories of spells and techniques.	Nas telas de Magia e Habilidades,\\@dá para ver apenas categorias\\@específicas de magias e técnicas.
+38.349	bui_s38@0x12ca		Touching the screen anywhere\\@outside the Category-selection\\@menu will close it. Give it a try.	Tocar em qualquer ponto fora do\\@menu de seleção de categorias irá\\@fechá-lo. Experimente!
+38.376	bui_s38@0x132c		Touch here at any time to bring\\@up the Category-selection menu.	Toque aqui a qualquer momento para\\@abrir o menu de categorias.
+38.379	bui_s38@0x136e		This menu saves you from having to\\@poke around when you're choosing\\@from lots of spells.	Este menu evita que você fique\\@procurando ao escolher entre\\@várias magias.
+38.390	bui_s38@0x107e		Across the top of the screen,\\@you can see the amount of\\@ether that each spell uses.	No topo da tela, você vê a\\@quantidade de éter que cada\\@magia consome.
+38.393	bui_s38@0x10d6		You can cast spells even if you\\@don't have enough ether, but\\@this will cost you some HP.	Você pode conjurar magias mesmo\\@sem éter suficiente, mas isso\\@vai custar um pouco de HP.
+38.401	bui_s38@0x1132		Let's play with a little fire.\\@Pick "Byrn" from the list.	Vamos brincar um pouco com fogo.\\@Escolha "Byrn" na lista.
+38.428	bui_s38@0x116e		Good. Notice how you can see the\\@name of the spell you're about to\\@cast in the lower-left corner.	Ótimo. Note que o nome da magia\\@que você vai conjurar aparece no\\@canto inferior esquerdo.
+38.432	bui_s38@0x11d4		Now, choose an enemy to fry.	Agora, escolha um inimigo para\\@fritar.
+38.448	bui_s38@0x11f2		You're done strategizing what to\\@do for this turn. It's time to sit\\@back and see how things play out.	Você terminou de planejar este\\@turno. Hora de assistir e ver\\@como tudo se desenrola.
+39.8	bui_s39@0x590		Let's explain the Setup screen to\\@prepare the party for combat.	Vamos explicar a tela Preparar para\\@aprontar o grupo para o combate.
+39.19	bui_s39@0x5d2		This is the member you're readying\\@for battle--the main character.	Este é o membro que você prepara\\@para a batalha: o protagonista.
+39.30	bui_s39@0x618		You can use the arrows to the left\\@and right to change characters.	Use as setas à esquerda e à direita\\@para trocar de personagem.
+39.33	bui_s39@0x65e		Try touching an arrow to switch\\@to Leucos.	Toque em uma seta para mudar\\@para Leucos.
+39.56	bui_s39@0x68c		Easy, huh?	Fácil, né?
+39.67	bui_s39@0x698		Look here to check the stats of the\\@character that's currently selected.	Olhe aqui para ver os atributos do\\@personagem selecionado no momento.
+39.70	bui_s39@0x6e4		Touch an arrow again to go back to\\@the first character.	Toque numa seta novamente para\\@voltar ao primeiro personagem.
+39.93	bui_s39@0x71e		Now you're back to our \\@amnesiac hero.	Agora você voltou ao nosso\\@herói com amnésia.
+39.96	bui_s39@0x748		Okay, let's go over the various\\@things you can do on the Setup\\@screen to get ready for combat.	Certo, vamos ver tudo o que você\\@pode fazer na tela Preparar para\\@se aprontar para o combate.
+39.103	bui_s39@0x7aa		- Equipment -\\@This lets you change the gear that\\@the selected character uses.	- Equipamento -\\@Permite trocar o equipamento que\\@o personagem selecionado usa.
+39.110	bui_s39@0x7fc		- Magic -\\@This shows you which spells the\\@selected character can cast.	- Magia -\\@Mostra quais magias o personagem\\@selecionado pode conjurar.
+39.117	bui_s39@0x846		- Items -\\@This lets you see the items that\\@all the characters with you carry.	- Itens -\\@Permite ver os itens que todos\\@os personagens carregam com você.
+39.120	bui_s39@0x898		- Items -\\@You can also use and equip items\\@from here.	- Itens -\\@Você também pode usar e equipar\\@itens por aqui.
+39.160	bui_s39@0x8d2		- Abilities -\\@This lets you check out the various\\@abilities of the selected character.	- Passivas -\\@Permite conferir as passivas do\\@personagem selecionado.
+39.163	bui_s39@0x92c		- Abilities -\\@These special traits and effects\\@activate automatically in combat.	- Passivas -\\@Esses traços e efeitos especiais\\@ativam sozinhos em combate.
+39.170	bui_s39@0x980		- Skills -\\@This shows you the various skills\\@of the selected character.	- Habilidades -\\@Mostra as várias habilidades do\\@personagem selecionado.
+39.173	bui_s39@0x9cc		- Skills -\\@These are special moves and\\@techniques you can use in combat.	- Habilidades -\\@São golpes e técnicas especiais\\@que você pode usar em combate.
+39.180	bui_s39@0xa18		- AI Setup -\\@Here, you can choose from three\\@different types of actions...	- Ajuste IA -\\@Aqui você pode escolher entre três\\@tipos diferentes de ações...
+39.183	bui_s39@0xa66		- AI Setup -\\@These actions are for when you\\@pick "Auto" from the Battle menu.	- Ajuste IA -\\@Essas ações valem quando você\\@escolhe "Auto" no menu de Batalha.
+39.223	bui_s39@0xab8		All right, let's ready the Keepsake\\@Sword. Choose "Equipment" from\\@the menu.	Certo, vamos equipar a Espada\\@Lembrança. Escolha "Equipamento"\\@no menu.
+39.246	bui_s39@0xb08		Here, you can see what items\\@you currently have readied.	Aqui você vê quais itens estão\\@equipados no momento.
+39.253	bui_s39@0xb44		The Keepsake Sword is a main weapon,\\@so select the MAIN weapon slot.	A Espada Lembrança é uma arma\\@principal, então selecione o\\@espaço PRINCIPAL.
+39.276	bui_s39@0xb8c		This is the Weapon Equip screen.\\@Come here to arm a weapon.	Esta é a tela de Equipar Armas.\\@Venha aqui para equipar uma arma.
+39.286	bui_s39@0xbca		Touch the Keepsake Sword with\\@the stylus.	Toque na Espada Lembrança com\\@a stylus.
+39.309	bui_s39@0xbf6		After choosing a weapon to equip,\\@touch "OK" to equip it.	Depois de escolher a arma, toque\\@em "OK" para equipá-la.
+39.344	bui_s39@0xc32		Keepsake Sword equipped! You are \\@now armed and dangerous. Be sure\\@to equip items when you get them.	Espada Lembrança equipada! Agora\\@você está armado e perigoso. Não\\@esqueça de equipar itens novos.
+39.347	bui_s39@0xc9a		Now, touch "Back."	Agora, toque em "Voltar".
+39.370	bui_s39@0xcae		Touch "Back" to leave the Equipment\\@screen, thus finalizing your\\@preparations for combat.	Toque em "Voltar" para sair de\\@Equipamento e finalizar seus\\@preparativos para o combate.
+40.8	bui_s40@0x670		Let's explain how to equip items\\@such as the Toy Bow. First order\\@of business: select "Items."	Vamos explicar como equipar itens\\@como o Arco de Brinquedo. Antes de\\@tudo, selecione "Itens".
+40.31	bui_s40@0x6d2		Welcome to the Items screen. Let's\\@break down its different bits...	Bem-vindo à tela de Itens. Vamos\\@conhecer cada parte dela...
+40.42	bui_s40@0x1106		On the Items and Magic screens, you\\@can choose to view only specific\\@categories of items and spells.	Nas telas de Itens e Magia, você\\@pode ver apenas categorias\\@específicas de itens e magias.
+40.45	bui_s40@0x116e		There are five item categories you\\@can display: "All," "Weapons,"\\@"Armor," "Recovery," and "Other."	Há cinco categorias de itens:\\@"Todos", "Armas", "Armaduras",\\@"Recuperação" e "Outros".
+40.52	bui_s40@0x11d6		Tap the left arrow twice to switch\\@to the "Weapons" category.	Toque duas vezes na seta esquerda\\@para mudar à categoria "Armas".
+40.87	bui_s40@0x1216		The "Weapons" category is\\@now shown.	A categoria "Armas" agora está\\@sendo exibida.
+40.94	bui_s40@0x123e		Touching the screen anywhere\\@outside the Category-selection\\@menu will close it. Give it a try.	Tocar em qualquer ponto fora do\\@menu de seleção de categorias irá\\@fechá-lo. Experimente!
+40.121	bui_s40@0x12a0		Touch here at any time to bring\\@up the Category-selection menu.	Toque aqui a qualquer momento para\\@abrir o menu de categorias.
+40.124	bui_s40@0x12e2		This menu saves you from having\\@to poke around when you're\\@choosing from lots of items.	Este menu evita que você fique\\@procurando ao escolher entre\\@vários itens.
+40.135	bui_s40@0x718		Touch these arrows to switch the\\@character who will be using or\\@equipping items.	Toque nestas setas para trocar\\@o personagem que vai usar ou\\@equipar itens.
+40.138	bui_s40@0x76c		Touch this arrow to switch\\@to Leucos.	Toque nesta seta para mudar\\@para Leucos.
+40.161	bui_s40@0x794		You've switched to her. *Ahem* We\\@mean "him."	Você mudou para ela. *Cof* Quer\\@dizer, "ele".
+40.172	bui_s40@0x7c4		Items can be equipped, dropped,\\@or used.	Itens podem ser equipados,\\@descartados ou usados.
+40.175	bui_s40@0x7f0		Let's select "Equipment."	Vamos selecionar "Equipamento".
+40.198	bui_s40@0x80c		Once you select "Equipment," you'll\\@be able to see which weapons can\\@be equipped.	Ao selecionar "Equipamento", você\\@verá quais armas podem ser\\@equipadas.
+40.209	bui_s40@0x862		You have a second option for looking\\@at your loot: you can display a full\\@list of your items.	Há uma segunda forma de ver seu\\@espólio: você pode exibir uma\\@lista completa dos seus itens.
+40.212	bui_s40@0x8c4		Tap "Simple" at the top.	Toque em "Simples" no topo.
+40.235	bui_s40@0x8de		You're now at the list display.	Agora você está no modo de lista.
+40.238	bui_s40@0x900		This allows you to view lots of\\@items at once. Convenient, huh?	Assim você vê vários itens de\\@uma vez. Prático, né?
+40.249	bui_s40@0x942		Touch "Detailed" to go back to the\\@previous way of looking at things.	Toque em "Detalhado" para voltar\\@ao modo de exibição anterior.
+40.253	bui_s40@0x98a		Now, select the Toy Bow.	Agora, selecione o\\@Arco de Brinquedo.
+40.270	bui_s40@0x9a4		Tap the Toy Bow once more to return\\@to the Detailed screen with\\@it selected.	Toque no Arco de Brinquedo de novo\\@para voltar à tela Detalhado com\\@ele selecionado.
+40.287	bui_s40@0x9f4		Now you're back at the Detailed\\@screen, with the Toy Bow selected.	Você voltou à tela Detalhado com\\@o Arco de Brinquedo selecionado.
+40.298	bui_s40@0xa3a		You'll see flashing numbers at the\\@top. These handy figures show how\\@equipping the weapon affects stats.	Note os números piscando no topo.\\@Eles mostram como equipar a arma\\@altera os atributos.
+40.301	bui_s40@0xaa6		Speaking of which, let's explain\\@the various stats.	Falando nisso, vamos explicar\\@os vários atributos.
+40.308	bui_s40@0xadc		- HP: Hit Points -\\@These decrease as you take damage.\\@Herbs and other items recover HP.	- HP: Pontos de Vida -\\@Diminuem quando você sofre dano.\\@Ervas e outros itens recuperam HP.
+40.311	bui_s40@0xb38		- HP: Hit Points -\\@If HP drops to 0, even immortal\\@characters will be knocked cold.	- HP: Pontos de Vida -\\@Se o HP chegar a 0, até personagens\\@imortais serão nocauteados.
+40.318	bui_s40@0xb90		- MP: Magic Points -\\@These go down as you use magic and\\@skills. You need MP to cast spells.	- MP: Pontos de Magia -\\@Gastos ao usar magias e habilidades.\\@Você precisa de MP para magias.
+40.325	bui_s40@0xbf0		- STR: Strength -\\@The beefier this number, the more\\@damaging your melee attacks.	- STR: Força -\\@Quanto maior esse número, mais\\@dano causam seus golpes físicos.
+40.332	bui_s40@0xc44		- DEF: Defense -\\@The higher this number, the less\\@damage you'll take from foes.	- DEF: Defesa -\\@Quanto maior esse número, menos\\@dano você sofre dos inimigos.
+40.339	bui_s40@0xc98		- INT: Intellect -\\@The higher this value, the more\\@effective your spells.	- INT: Intelecto -\\@Quanto maior esse valor, mais\\@eficazes serão suas magias.
+40.346	bui_s40@0xce6		- AGI: Agility -\\@Affects your chances of hitting\\@foes and the order of your turn.	- AGI: Agilidade -\\@Afeta sua chance de acertar\\@inimigos e a ordem do seu turno.
+40.350	bui_s40@0xd3c		Choose your weapon carefully: it\\@can affect more than just stats.	Escolha sua arma com cuidado: ela\\@pode afetar mais que atributos.
+40.371	bui_s40@0xd80		Certain weapons have abilities and\\@skills that are tied to them.	Certas armas possuem habilidades\\@e passivas ligadas a elas.
+40.374	bui_s40@0xdc4		Equip these special weapons to\\@access their corresponding skills\\@and abilities.	Equipe essas armas especiais para\\@acessar suas habilidades e\\@passivas correspondentes.
+40.377	bui_s40@0xe18		Tapping this box will reveal more\\@info about the skills and abilities\\@tied to the item in question.	Tocar nesta caixa revela mais\\@sobre as habilidades e passivas\\@ligadas ao item em questão.
+40.380	bui_s40@0xe80		Give it a tap to see.	Dê um toque para ver.
+40.423	bui_s40@0xe98		Now that you've seen how items\\@alter stats, skills, and abilities,\\@you should equip your weapon.	Agora que viu como itens alteram\\@atributos, habilidades e passivas,\\@equipe a sua arma.
+40.472	bui_s40@0xefc		Well done. Now that you've equipped\\@the Toy Bow, touch the Back icon.	Muito bem. Agora que você equipou\\@o Arco de Brinquedo, toque no\\@ícone Voltar.
+40.499	bui_s40@0xf44		Let's check our equipment to make\\@sure everything's in order. Choose\\@"Equipment."	Vamos conferir o equipamento para\\@ver se está tudo certo. Escolha\\@"Equipamento".
+40.526	bui_s40@0xf9a		Equipping the Toy Bow from the\\@Items screen was successful. It's\\@now equipped as a sub-weapon.	Você equipou o Arco de Brinquedo\\@pela tela de Itens! Agora ele\\@está equipado como arma secundária.
+40.529	bui_s40@0xffc		Each character can equip two\\@weapons: a main weapon and a\\@sub-weapon.	Cada personagem pode equipar duas\\@armas: uma arma principal e uma\\@arma secundária.
+40.532	bui_s40@0x1046		Your sub-weapon doesn't have to\\@be a weapon at all--you can equip\\@a shield in that slot instead.	Sua arma secundária nem precisa\\@ser uma arma -- você pode equipar\\@um escudo nesse espaço.
+40.535	bui_s40@0x10aa		Equipping a weapon instead of\\@a shield sacrifices defense for\\@offense, so choose wisely.	Equipar uma arma em vez de escudo\\@sacrifica defesa por ataque,\\@então escolha bem.
+98.106	bui_s98@0x8348		Not Implemented	Não Implementado
+98.107	bui_s98@0x8358		All Areas	Todas as Áreas
+98.108	bui_s98@0x8362		Island of Crete	Ilha de Creta
+98.109	bui_s98@0x8372		At Sea	No Mar
+98.110	bui_s98@0x837a		Laconia Outskirts	Arredores da Lacônia
+98.111	bui_s98@0x838c		Sparta Outskirts	Arredores de Esparta
+98.112	bui_s98@0x839e		Mycenae Outskirts	Arredores de Micenas
+98.113	bui_s98@0x83b0		Thessaly Outskirts	Arredores da Tessália
+98.114	bui_s98@0x83c4		Heaven's Haven Outskirts	Arredores do Refúgio Celestial
+98.115	bui_s98@0x83de		Driscus Outskirts	Arredores de Driscus
+98.116	bui_s98@0x83f0		Troy Outskirts	Arredores de Troia
+98.117	bui_s98@0x8400		Miletus Outskirts	Arredores de Miletus
+98.118	bui_s98@0x8412		Cyprus	Chipre
+98.119	bui_s98@0x841a		Athens Outskirts	Arredores de Atenas
+98.120	bui_s98@0x842c		Byblos Outskirts	Arredores de Byblos
+98.121	bui_s98@0x843e		Benghazi Outskirts	Arredores de Benghazi
+98.122	bui_s98@0x8452		Egypt Outskirts	Arredores do Egito
+98.123	bui_s98@0x8462		Atlasia Outskirts	Arredores de Atlasia
+98.124	bui_s98@0x8474		Neapolis Outskirts	Arredores de Neapolis
+98.125	bui_s98@0x8488		By the Caucasus	Perto do Cáucaso
+98.126	bui_s98@0x8498		Massalia Outskirts	Arredores de Massalia
+98.127	bui_s98@0x84ac		Lenz Outskirts	Arredores de Lenz
+98.128	bui_s98@0x84bc		Trantia Outskirts	Arredores de Trantia
+98.129	bui_s98@0x84ce		Isle of Sleeping Evil	Ilha do Mal Adormecido
+98.130	bui_s98@0x84e4		Near the Underworld	Perto do Submundo
+98.131	bui_s98@0x84f8		Polisher	Polidor
+98.132	bui_s98@0x8502		The Dagat	O Dagat
+98.133	bui_s98@0x850c		Small Cliff	Pequeno Penhasco
+98.134	bui_s98@0x8518		Survival Battle	Batalha de Sobrevivência
+98.135	bui_s98@0x8528		Somewhere	Em Algum Lugar
+98.136	bui_s98@0x8532		Somewhere	Em Algum Lugar
+98.137	bui_s98@0x853c		Somewhere	Em Algum Lugar
+98.102	bui_s98@0x8546		Maybe you'll find it here:\\@\\<NAME>.	Talvez você encontre aqui:\\@\\<NAME>.

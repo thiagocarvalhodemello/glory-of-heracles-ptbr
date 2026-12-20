@@ -1,6 +1,6 @@
 ==============================================================
   GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
-  Versão: 1.0 (PT-BR)
+  Versão: 2.0 (PT-BR)
   Traduções: TheNobre
 ==============================================================
 
@@ -19,7 +19,29 @@ ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
 apenas as diferenças da tradução e só funciona sobre a ROM exata
 com o CRC32/MD5 acima.
 
-2. COMO APLICAR O PATCH (DeltaPatcher ou xdelta UI)
+2. NOVIDADES DA VERSÃO 2.0
+--------------------------------------------------------------
+  - +509 textos ocultos traduzidos (17.038 entradas no total, 100%):
+    * Mapa-múndi no ARM9 (ex.: "Ilha de Creta", "Arredores de...")
+    * Mensagens de interface, opções, lojas, batalha e coleção
+      (data/bui/UI_Mess.arc)
+    * Textos de minigames, tela de nome, glossário e salvar/carregar
+      (data/flash/EOS_DATA.arc)
+    * Todos os 3 tutoriais interativos e dicas de área
+      (data/bui/BUI_DATA.arc)
+  - +18 folhas gráficas de menus e botões redesenhadas em PT-BR:
+    * Menu de campo/mapa embutido no ARM9 (Preparar, Formação,
+      Glossário, Acampar, Sistema, Opções, Salvar/Ler, Sair,
+      Suspender, Voltar)
+    * Telas e botões de EOS_DATA.arc (Glossário: Pessoas/Locais/
+      Mitologia/Combate/História/Treino; Salvar Dados/Carregar/
+      Copiar/Apagar; Sim/Não/Cancelar/Voltar; Sobrevivência)
+    * Telas e botões de BUI_DATA.arc (Opções: Auxílio Lig./Desl.,
+      Zerar ao Desligar/Todo Turno/Toda Batalha, Longo/Normal/Curto;
+      Ajuste de IA completo; comandos de Batalha/Preparar/Itens/
+      Equipamento; menus de Lojas e Acampamento; Materiais)
+
+3. COMO APLICAR O PATCH (DeltaPatcher ou xdelta UI)
 --------------------------------------------------------------
 Opção A — DeltaPatcher (recomendado):
   1. Baixe e abra o programa "Delta Patcher" (Windows/Linux/Mac).
@@ -41,25 +63,19 @@ Opção B — xdelta UI:
 Opção C — Linha de comando (xdelta3):
   xdelta3 -d -s "Glory of Heracles (USA).nds" "Glory_of_Heracles_USA_PTBR.xdelta" "Glory of Heracles (USA) [PT-BR].nds"
 
-3. EMULADOR / HARDWARE
+4. EMULADOR / HARDWARE
 --------------------------------------------------------------
 - Testado/compatível com MelonDS, DeSmuME e flashcards/TWiLightMenu++
   no Nintendo DS / DSi / 3DS.
-- O banner do Nintendo DS também foi atualizado com o título e
-  créditos em PT-BR (ícone original preservado, CRC-16 válido).
+- Banner do Nintendo DS traduzido nos 6 idiomas com ícone original
+  preservado e CRC-16 validado.
 
-4. CONTEÚDO DESTE PACOTE (.ZIP)
+5. CONTEÚDO DESTE PACOTE (.ZIP)
 --------------------------------------------------------------
-  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução
+  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução v2.0
   - LEIA-ME.txt                       : este guia de aplicação
   - RELATORIO.txt                     : relatório completo da tradução
-  - translations/                     : tabelas TSV com todos os textos
+  - translations/                     : 11 tabelas TSV com todos os textos
   - tools/                            : scripts de extração, validação,
                                         fonte, gráficos e reconstrução
-
-5. CORREÇÕES E REVISÕES
---------------------------------------------------------------
-Caso encontre algum erro de texto, quebra de linha ou gráfico,
-envie prints e a descrição do problema para que seja corrigido
-em versões futuras (v2, v3...).
 ==============================================================

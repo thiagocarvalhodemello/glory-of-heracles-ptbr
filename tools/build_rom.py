@@ -17,8 +17,11 @@ import sys
 import ndspy.rom
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from arc_tools import parse_arc, rebuild_arc, rebuild_word_table_subfile
+from extract_extra_texts import get_bui_sub_specs, get_eos_sub_specs, get_ui_mess_spec
 from font_ptbr import encode_ptbr_string, patch_arm9_font
 from patch_graphics import patch_all_graphics
+from patch_ui_archives import patch_arm9_ui_graphics, patch_bui_ui_graphics, patch_eos_ui_graphics
 from validate_tsv import unescape_tsv
 
 ROM_IN = "Glory of Heracles (USA).nds"
@@ -161,6 +164,30 @@ def patch_arm9_locations(arm9: bytearray, tsv_map: dict[str, tuple[str, str, str
     return patched
 
 
+def patch_arm9_worldmap(arm9: bytearray, tsv_map: dict[str, tuple[str, str, str]]):
+    start = 0xF12D0
+    stride = 36
+    patched = 0
+    for rid, (ctx, maxb, trans) in tsv_map.items():
+        idx = int(rid)
+        off = start + idx * stride
+        enc = encode_ptbr_string(trans)
+        if len(enc) > 31:
+            raise ValueError(f"arm9_worldmap id={rid}: {len(enc)} bytes > 31")
+        arm9[off : off + 32] = enc + b"\x00" * (32 - len(enc))
+        patched += 1
+    return patched
+
+
+def group_sub_translations(tsv_map: dict[str, tuple[str, str, str]]) -> dict[int, dict[int, str]]:
+    """Group '{sub_idx}.{ptr_idx}' TSV keys into {sub_idx: {ptr_idx: translation}}."""
+    grouped: dict[int, dict[int, str]] = {}
+    for rid, (_, _, trans) in tsv_map.items():
+        sub_s, ptr_s = rid.split(".")
+        grouped.setdefault(int(sub_s), {})[int(ptr_s)] = trans
+    return grouped
+
+
 def patch_arm9_ptrs(arm9: bytearray, tsv_map: dict[str, tuple[str, str, str]]):
     patched = 0
     for rid, (ctx, maxb, trans) in tsv_map.items():
@@ -184,15 +211,23 @@ def build():
     patch_arm9_font(arm9)
     print("  [OK] Patched ARM9 8x12 font (Ã, Õ, ã, õ at 0xB9..0xBC)")
 
-    # 2. ARM9 locations
+    # 2. ARM9 locations & world map regions
     loc_map = load_tsv_map("translations/arm9_locations.tsv")
     n_loc = patch_arm9_locations(arm9, loc_map)
     print(f"  [OK] Patched {n_loc} ARM9 location names")
+
+    wm_map = load_tsv_map("translations/arm9_worldmap.tsv")
+    n_wm = patch_arm9_worldmap(arm9, wm_map)
+    print(f"  [OK] Patched {n_wm} ARM9 world map region names")
 
     # 3. ARM9 pointer strings
     ptr_map = load_tsv_map("translations/arm9_ptrs.tsv")
     n_ptr = patch_arm9_ptrs(arm9, ptr_map)
     print(f"  [OK] Patched {n_ptr} ARM9 pointer strings")
+
+    # 3b. ARM9 embedded field pause menu graphics
+    patch_arm9_ui_graphics(arm9, preview_dir="assets/translated/ui")
+    print("  [OK] Patched ARM9 embedded field pause menu UI buttons")
 
     rom.arm9 = bytes(arm9)
 
@@ -234,6 +269,43 @@ def build():
     # 9. Graphics & title credits
     gfx_done = patch_all_graphics(rom, save_previews=True)
     print(f"  [OK] Patched graphics: {', '.join(gfx_done)}")
+
+    # 9b. UI_Mess.arc (options, battle, shop, collection UI strings)
+    uim_orig = bytes(rom.getFileByName("data/bui/UI_Mess.arc"))
+    _, uim_entries = parse_arc(uim_orig, 0x20)
+    uim_sub = uim_entries[0][2]
+    uim_ptrs, uim_ps, uim_pe = get_ui_mess_spec(uim_sub)
+    uim_trans = group_sub_translations(load_tsv_map("translations/ui_mess.tsv"))[0]
+    uim_new_sub = rebuild_word_table_subfile(uim_sub, uim_ptrs, uim_ps, uim_pe, uim_trans)
+    uim_new = rebuild_arc(uim_orig, 0x20, {0: uim_new_sub})
+    rom.setFileByName("data/bui/UI_Mess.arc", uim_new)
+    print(f"  [OK] Rebuilt data/bui/UI_Mess.arc ({len(uim_orig)} -> {len(uim_new)} bytes, {len(uim_trans)} strings)")
+
+    # 9c. EOS_DATA.arc (texts sub[2,3] + UI graphics sub[13,19,20,21,109,110,112])
+    eos_orig = bytes(rom.getFileByName("data/flash/EOS_DATA.arc"))
+    _, eos_entries = parse_arc(eos_orig, 0x20)
+    eos_repls = patch_eos_ui_graphics(eos_entries, preview_dir="assets/translated/ui")
+    eos_trans_by_sub = group_sub_translations(load_tsv_map("translations/eos_texts.tsv"))
+    for sub_idx, ptrs, ps, pe, tail_ptrs, extra_nul in get_eos_sub_specs(eos_entries):
+        eos_repls[sub_idx] = rebuild_word_table_subfile(
+            eos_entries[sub_idx][2], ptrs, ps, pe, eos_trans_by_sub[sub_idx], tail_ptrs, extra_nul=extra_nul
+        )
+    eos_new = rebuild_arc(eos_orig, 0x20, eos_repls)
+    rom.setFileByName("data/flash/EOS_DATA.arc", eos_new)
+    print(f"  [OK] Rebuilt data/flash/EOS_DATA.arc ({len(eos_orig)} -> {len(eos_new)} bytes, 2 text + 7 UI graphic subfiles)")
+
+    # 9d. BUI_DATA.arc (tutorials & external texts sub[38..40,98] + UI graphics sub[65,88,89,107,110,119,122,134,141,142])
+    bui_orig = bytes(rom.getFileByName("data/bui/BUI_DATA.arc"))
+    _, bui_entries = parse_arc(bui_orig, 0x28)
+    bui_repls = patch_bui_ui_graphics(bui_entries, preview_dir="assets/translated/ui")
+    bui_trans_by_sub = group_sub_translations(load_tsv_map("translations/bui_texts.tsv"))
+    for sub_idx, ptrs, ps, pe, tail_ptrs, extra_nul in get_bui_sub_specs(bui_entries):
+        bui_repls[sub_idx] = rebuild_word_table_subfile(
+            bui_entries[sub_idx][2], ptrs, ps, pe, bui_trans_by_sub[sub_idx], tail_ptrs, extra_nul=extra_nul
+        )
+    bui_new = rebuild_arc(bui_orig, 0x28, bui_repls)
+    rom.setFileByName("data/bui/BUI_DATA.arc", bui_new)
+    print(f"  [OK] Rebuilt data/bui/BUI_DATA.arc ({len(bui_orig)} -> {len(bui_new)} bytes, 4 text + 10 UI graphic subfiles)")
 
     # 10. NDS Icon/Banner (translated title & credits + recalculated CRC-16)
     rom.iconBanner = patch_icon_banner(bytes(rom.iconBanner))

@@ -1,115 +1,136 @@
 ==============================================================
-  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v1.0]
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v2.0]
   Traduções: TheNobre
 ==============================================================
 
 1. RESUMO GERAL
 --------------------------------------------------------------
-  Total de entradas de texto : 16.529 / 16.529 (100,0%)
+  Total de entradas de texto : 17.038 / 17.038 (100,0%)
   Erros de validação TSV     : 0
+  Folhas gráficas traduzidas : 21 arquivos/subarquivos
   Verificação de integridade : 100% aprovada (round-trip exato)
   Patch .xdelta              : gerado e verificado byte a byte
 
-2. DETALHAMENTO DOS TEXTOS TRADUZIDOS
+2. DETALHAMENTO DOS TEXTOS TRADUZIDOS (11 TABELAS)
 --------------------------------------------------------------
-  Arquivo no jogo                Tabela TSV                  Entradas   Status
-  -------------------------------------------------------------------------------
-  data/scripts/SCEDIC.eng        translations/scedic.tsv       12.736   100,0%
+  Arquivo no jogo                Tabela TSV                      Entradas   Status
+  -----------------------------------------------------------------------------------
+  data/scripts/SCEDIC.eng        translations/scedic.tsv           12.736   100,0%
     (Todos os diálogos da história, NPCs, cutscenes, tutoriais,
      lojas, descrições de eventos, minigames de reforço e cenas)
 
-  data/serene/itemdata.eng       translations/itemdata.tsv      1.143   100,0%
-    (Nomes e descrições de todos os itens, armas, armaduras,
-     acessórios e consumíveis; pool final = 39.266 bytes <= 65.535)
+  data/serene/itemdata.eng       translations/itemdata.tsv          1.143   100,0%
+    (Nomes e descrições de todos os itens, armas, armaduras e
+     consumíveis; pool final = 39.266 bytes <= 65.535)
 
-  ARM9 (tabela de ponteiros)     translations/arm9_ptrs.tsv     1.076   100,0%
+  ARM9 (tabela de ponteiros)     translations/arm9_ptrs.tsv         1.076   100,0%
     (Menus de batalha, comandos, descrições de magias/habilidades/
      passivas, mensagens de sistema, logs de combate, opções e IA)
 
-  data/serene/monsdata_e.bin     translations/monsdata.tsv        659   100,0%
+  data/serene/monsdata_e.bin     translations/monsdata.tsv            659   100,0%
     (Nomes de todos os monstros e chefes do jogo)
 
-  data/flash/DataDictionary.eng  translations/datadictionary.tsv  451   100,0%
+  data/flash/DataDictionary.eng  translations/datadictionary.tsv      451   100,0%
     (Glossário / Enciclopédia completa de personagens, locais e lore)
 
-  ARM9 (tabela de locais)        translations/arm9_locations.tsv  275   100,0%
-    (Nomes de cidades, masmorras, áreas e mapa-múndi)
+  ARM9 (tabela de locais)        translations/arm9_locations.tsv      275   100,0%
+    (Nomes de cidades, masmorras e áreas)
 
-  data/flash/staffroll.eng       translations/staffroll.tsv       189   100,0%
+  data/bui/UI_Mess.arc           translations/ui_mess.tsv             236   100,0%
+    [NOVO v2.0] (Rótulos da tela de Opções, descrições de Ajuste IA,
+     avisos de batalha, prompts de compra/venda/descarte e coleção)
+
+  data/flash/staffroll.eng       translations/staffroll.tsv           189   100,0%
     (Cargos e seções dos créditos finais, mantendo nomes da equipe)
+
+  data/bui/BUI_DATA.arc          translations/bui_texts.tsv           154   100,0%
+    [NOVO v2.0] (Os 3 tutoriais interativos: Batalha/Status, Preparar
+     e Itens/Equipamento + regiões e dicas de BuiExternalData.bin)
+
+  data/flash/EOS_DATA.arc        translations/eos_texts.tsv           100   100,0%
+    [NOVO v2.0] (Instruções dos minigames de reforço, tela de nome,
+     mensagens do Glossário e prompts de Salvar/Carregar/Sobrevivência)
+
+  ARM9 (regiões do mapa-múndi)   translations/arm9_worldmap.tsv        19   100,0%
+    [NOVO v2.0] (Nomes das regiões na tela superior do mapa-múndi,
+     como "Ilha de Creta", "Arredores de Micenas", "Arredores de Atenas"...)
 
 3. FONTE E ACENTUAÇÃO PT-BR
 --------------------------------------------------------------
   - Fonte 8x12 do executável ARM9 (offset 0x0F35AC, RAM 0x020F35AC):
-    * O jogo já possuía suporte a caracteres de 1 byte na faixa
-      0xA0..0xDF (verificado via disassembly de 0x020A2FF0 e
-      0x020A5658) com passo fixo compacto de 6 pixels (glifo 5px +
-      1px de espaçamento), garantindo leitura natural sem espaços
-      largos entre letras.
-    * Mapeados todos os acentos PT-BR já existentes na fonte
-      (Â À Á Ê É Í Ô Ó Ú Ç º ª â à á ê é í ô ó ú ç) e desenhados
-      4 novos glifos no mesmo padrão visual e linha de base nos
-      slots livres 0xB9..0xBC: Ã, Õ, ã, õ.
+    * Faixa 0xA0..0xDF validada via disassembly (0x020A2FF0 / 0x020A5658)
+      como caracteres de 1 byte com passo fixo compacto de 6 pixels.
+    * Mapeados todos os acentos existentes (Â À Á Ê É Í Ô Ó Ú Ç º ª
+      â à á ê é í ô ó ú ç) e desenhados 4 novos glifos nos slots livres
+      0xB9..0xBC: Ã, Õ, ã, õ (validados visualmente no MelonDS).
 
-4. GRÁFICOS, CRÉDITOS E BANNER DS
+4. GRÁFICOS REDESENHADOS, CRÉDITOS E BANNER DS (21 ITENS)
 --------------------------------------------------------------
-  - data/tittle/copy.cgb (208x16, 4bpp):
-    * Mantido o copyright original na linha superior e adicionado o
-      crédito "Traduções: TheNobre" na linha inferior, abaixo dos
-      botões do menu (sem sobreposição com ou sem save).
-  - data/tittle/tittle_v2.e.LOB (botões do menu inicial, 4bpp OAM):
-    * Redesenhados no estilo original (fonte branca em negrito com
-      contorno preto sobre o gradiente original dos botões):
-        New Game    -> Novo Jogo
-        Continue    -> Continuar
-        Extras      -> Extras
-        New Game +  -> Novo Jogo +
-        Survival    -> Sobrevivência
-        Collection  -> Coleção
-        Back        -> Voltar
-        Records     -> Recordes
-  - data/eros/gameover.bin (256x192, 8bpp):
-    * Redesenhado "GAME OVER" -> "FIM DE JOGO" na mesma tipografia
-      Papyrus estilizada e paleta original, preservando integralmente
-      a arte da espada abaixo.
-  - Banner do Nintendo DS (rom.iconBanner):
-    * Ícone original 32x32 preservado; títulos nos 6 idiomas
-      atualizados para:
-        Glory of Heracles
-        Tradução: PT-BR
-        Traduções: TheNobre
-    * CRC-16 do banner recalculado e validado (0x59DF).
+  Tela de Título, Créditos e Derrota (v1.0):
+  - data/tittle/copy.cgb (208x16, 4bpp): copyright original +
+    "Traduções: TheNobre" na faixa inferior (sem sobreposição com ou sem save).
+  - data/tittle/tittle_v2.e.LOB: Novo Jogo, Continuar, Extras, Novo Jogo +,
+    Sobrevivência, Coleção, Voltar, Recordes.
+  - data/eros/gameover.bin: "FIM DE JOGO" em Papyrus preservando a espada.
+  - Banner DS (rom.iconBanner): ícone original 32x32 + título nos 6 idiomas
+    ("Glory of Heracles / Tradução: PT-BR / Traduções: TheNobre", CRC-16 0x59DF).
+
+  Menus de Campo/Mapa embutidos no ARM9 [NOVO v2.0]:
+  - ARM9 @ 0x13203C (10 botões): Voltar, Acampar, Formação, Preparar,
+    Sistema, Sair, Glossário, Salvar/Ler, Opções, Suspender.
+  - ARM9 @ 0x123DA8: botão Voltar secundário.
+
+  Menus e Telas de data/flash/EOS_DATA.arc [NOVO v2.0]:
+  - sub[13]: Salvar Dados, Carregar, Copiar, Apagar.
+  - sub[19] e sub[110]: Voltar (OK mantido).
+  - sub[20]: Cancelar, Sim, Não (estados claro e escuro).
+  - sub[21] (Glossário): Pessoas, Locais, Mitologia, Combate, História, Treino.
+  - sub[109]: Sim, NÃO.
+  - sub[112] (Sobrevivência): Salvar Recorde, Tentar Novo, Voltar ao Título.
+
+  Menus e Telas de data/bui/BUI_DATA.arc [NOVO v2.0]:
+  - sub[65] (Opções): Auxílio Lig., Auxílio Desl., Zerar ao Desligar,
+    Zerar Todo Turno, Zerar Toda Batalha, Longo, Normal, Curto.
+  - sub[88] (Ajuste IA): Ataque, Cura, Apoio, Audaz, Cautela, Magia,
+    Técnicas, Físico, Ajuste IA (Auto, Manual e Normal mantidos).
+  - sub[89] (Cabeçalhos IA): Tipo IA, Estilo, Foco (claro e escuro).
+  - sub[107] (Forja/Alquimia): Materiais Nec., Possui, Precisa.
+  - sub[110] e sub[122]: Sim, Não, Equipar, Cancelar (claro e escuro).
+  - sub[119] (Batalha e Preparação): Voltar, Atirar, Esperar, Itens,
+    Técnicas, Magia, Atacar, Fugir, Equipar, Passivas, Descartar,
+    Avançar, Recuar, Afinidade, Ajuste IA, Simples, Detalhado.
+  - sub[134] (Itens e Equipamento): Voltar, Usar, Descartar, Equipar,
+    Limpar, Simples, Detalhado.
+  - sub[141] (Lojas): Vender, Compr., Sair, Polir, Forjar, Melhorar,
+    Equipado, Itens, Inventário.
+  - sub[142] (Acampamento/Status): Equip., Magia, Itens, Passivas,
+    Técnicas, Dormir, Pausa, Sair.
 
 5. O QUE PERMANECEU NO ORIGINAL (E POR QUÊ)
 --------------------------------------------------------------
   - Nomes próprios de personagens, divindades e termos específicos
     (Heracles, Axios, Leucos, Eris, Achilles, Patroclus, Eudorus,
-    Prometheus, Gazuth, Typhon, Piazza, Daedalus, Crasis, Taphus etc.):
-    mantidos conforme solicitado.
-  - Logo principal "GLORY OF HERACLES" (data/tittle/ttl_nuki_01_16c.cgb):
-    mantido como título original do jogo.
-  - Vídeo de abertura (data/eros/op250_s13_ad.mods):
-    animação instrumental Mobiclip sem diálogos falados ou legendas.
-  - Créditos de nomes pessoais da equipe original em staffroll.eng
-    e algumas strings internas de debug do desenvolvedor no ARM9
-    (ex.: "Field Map Viewer", "Battle Monitor V.0.4") e 4 registros
-    não utilizados em japonês de itemdata.eng (561.0–562.1) foram
-    preservados por segurança estrutural.
-  - Gráficos secundários de interface que não possuem palavras em
-    inglês ou cujo texto já vem dinamicamente do ARM9 (como os botões
-    ATACAR, MAGIA, HABIL., FUGIR, ESPERA) já aparecem traduzidos via
-    arm9_ptrs.tsv.
+    Prometheus, Gazuth, Typhon, Crasis, Taphus etc.).
+  - Logo principal "GLORY OF HERACLES" (data/tittle/ttl_nuki_01_16c.cgb).
+  - Vídeo de abertura (data/eros/op250_s13_ad.mods): animação instrumental
+    Mobiclip sem falas nem legendas.
+  - Termos internacionais/siglas universais em gráficos pequenos (MENU, OK,
+    HP, MP, LV, EXP, Auto, Manual, Normal, Status) e selos curtos de minigame
+    (OK!/Miss!/Nice!/Good!/Bad!/LV.1..3/MAX/No Touch) onde a estética original
+    ou o compartilhamento de tiles (ex.: "Role" em BUI[89], que compartilha
+    tiles com "Style") recomenda preservação para evitar artefatos visuais.
+  - Strings internas de debug do desenvolvedor e registros japoneses
+    não utilizados preservados por integridade estrutural.
 
 6. VERIFICAÇÕES EXECUTADAS
 --------------------------------------------------------------
-  - Validação de todos os 7 arquivos TSV (tools/validate_tsv.py):
-    16.529/16.529 traduzidos, 0 erros de codificação, 0 estouros de
-    max_bytes e 0 divergências de códigos de controle.
-  - Teste de round-trip bit-a-bit idêntico dos empacotadores de
-    SCEDIC.eng, itemdata.eng, DataDictionary.eng e staffroll.eng.
-  - Verificação completa da ROM final (tools/verify_rom.py):
-    100% de aprovação em todas as tabelas, ponteiros ARM9, glifos
-    da fonte, gráficos e CRC-16 do banner DS.
+  - Validação de todas as 11 tabelas TSV (tools/validate_tsv.py):
+    17.038/17.038 traduzidos, 0 erros.
+  - Round-trip bit-a-bit idêntico provado para todos os 7 empacotadores
+    (SCEDIC, itemdata, DataDictionary, staffroll, UI_Mess, EOS_DATA, BUI_DATA).
+  - Verificação completa da ROM final (tools/verify_rom.py): 100% aprovada.
+  - Inspeção visual antes/depois de todas as folhas gráficas em
+    assets/translated/ e assets/translated/ui/.
   - Teste real do patch .xdelta (aplicação sobre a ROM original e
     comparação SHA-256 byte a byte com a ROM compilada): 100% idêntico.
 ==============================================================

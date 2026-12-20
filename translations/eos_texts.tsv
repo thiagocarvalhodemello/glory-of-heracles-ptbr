@@ -1,0 +1,101 @@
+id	context	max_bytes	original	translation
+2.71	eos_s2@0x5eee		Control selection	Seleção de controle
+2.72	eos_s2@0x5f00		Stroke the two circles simultaneously!	Deslize nos dois círculos juntos!
+2.73	eos_s2@0x5f28		Make broad strokes left and right!	Faça traços largos de um lado a outro!
+2.74	eos_s2@0x5f4c		Tap the magic circles alternately!	Alterne toques nos círculos mágicos!
+2.75	eos_s2@0x5f70		Tap the inside of the magic circle(s)!	Toque dentro de cada círculo mágico!
+2.76	eos_s2@0x5f98		Touch the circles when they overlap!	Toque os círculos ao se sobreporem!
+2.77	eos_s2@0x5fbe		Touch the circle matching the middle!	Toque o círculo igual ao do centro!
+2.78	eos_s2@0x5fe4		Touch the circles in numerical order!	Toque os círculos em ordem numérica!
+2.79	eos_s2@0x600a		Drop the ether in the matching furnace!	Solte o éter na fornalha correta!
+2.80	eos_s2@0x6032		Put the circle in the matching furnace!	Leve o círculo à fornalha correta!
+2.81	eos_s2@0x605a		Connect the circles in numerical order!	Ligue os círculos em ordem numérica!
+2.82	eos_s2@0x6082		Connect circles in order of appearance!	Ligue os círculos na ordem que surgem!
+2.83	eos_s2@0x60aa		Trace the line from 1 to 2!	Trace a linha de 1 até 2!
+2.84	eos_s2@0x60c6		Connect a line to open the next circle!	Ligue para abrir o próximo círculo!
+2.85	eos_s2@0x60ee		Touch the circle matching the middle!	Toque o círculo igual ao do centro!
+2.86	eos_s2@0x6114		Touch circles in the order they appear!	Toque os círculos na ordem que surgem!
+2.87	eos_s2@0x613c		Touch the circles in numerical order!	Toque os círculos em ordem numérica!
+2.88	eos_s2@0x6162		Note the color order, touch the circles!	Memorize as cores e toque os círculos!
+2.89	eos_s2@0x618c		Hit the same color ether as the circle!	Acerte o éter da mesma cor do círculo!
+2.90	eos_s2@0x61b4		Hit the ethers as they appear!	Acerte os éteres assim que surgirem!
+2.91	eos_s2@0x61d4		Touch the spinning magic circles!	Toque os círculos mágicos giratórios!
+2.92	eos_s2@0x61f6		Touch the magic circle and don't let go!	Toque o círculo mágico sem soltar!
+2.93	eos_s2@0x6220		Touch them when they get big!	Toque neles quando ficarem grandes!
+2.94	eos_s2@0x623e		Touch the magic circles dead-on!	Toque os círculos mágicos em cheio!
+3.80	eos_s3@0x6c8a		Choose a name.	Escolha um nome.
+3.81	eos_s3@0x6c9a		Is this OK?	Está bom assim?
+3.82	eos_s3@0x6ca6		<B:83>w<B:83>X<B:83><B:89><B:83><B:8C><B:83>N	<B:83>w<B:83>X<B:83><B:89><B:83><B:8C><B:83>N
+3.83	eos_s3@0x6cb2		1 Enter a name.	1 Digite um nome.
+3.84	eos_s3@0x6cc2		0 That name can't be used.\\@Please choose another.	0 Esse nome não pode ser usado.\\@Por favor, escolha outro.
+3.85	eos_s3@0x6cf6		People	Pessoas
+3.86	eos_s3@0x6cfe		Places	Locais
+3.87	eos_s3@0x6d06		Mythology	Mitologia
+3.88	eos_s3@0x6d10		Combat	Combate
+3.89	eos_s3@0x6d18		Story	História
+3.90	eos_s3@0x6d1e		0 Choose an entry to learn more.	0 Escolha um item para saber mais.
+3.91	eos_s3@0x6d40		0 Use the arrows to scroll.	0 Use as setas para rolar.
+3.92	eos_s3@0x6f50		0 Choose a slot to save to.\\@ 	0 Escolha um espaço para salvar.\\@ 
+3.93	eos_s3@0x6f70		0 Overwrite existing save data?\\@ 	0 Sobrescrever os dados salvos?\\@ 
+3.94	eos_s3@0x6f94		0 Save to this slot?\\@ 	0 Salvar neste espaço?\\@ 
+3.95	eos_s3@0x6fac		2 Saving data. Do not touch the \\@Game Card or Power Button.	2 Salvando dados. Não toque no\\@Cartão de Jogo ou Botão Power.
+3.96	eos_s3@0x6fea		0 Save completed.\\@Continue playing the game?	0 Salvamento concluído.\\@Continuar jogando?
+3.97	eos_s3@0x7018		0 Choose a slot to load from.	0 Escolha um espaço para carregar.
+3.98	eos_s3@0x7036		1 Load from this slot?	1 Carregar deste espaço?
+3.99	eos_s3@0x704e		0 Loading.\\@Please wait a moment.	0 Carregando.\\@Aguarde um momento.
+3.100	eos_s3@0x7070		1 Loading is complete.	1 Carregamento concluído.
+3.101	eos_s3@0x7088		0 Choose a slot to delete from.	0 Escolha um espaço para apagar.
+3.102	eos_s3@0x7088		0 Choose a slot to delete from.	0 Escolha um espaço para apagar.
+3.103	eos_s3@0x70a8		3 Deleted data cannot be restored.\\@Are you sure about this?	3 Dados apagados não podem ser\\@restaurados. Tem certeza?
+3.104	eos_s3@0x70e6		0 Save deleted.\\@Touch the screen to continue.	0 Dados apagados.\\@Toque na tela para continuar.
+3.105	eos_s3@0x7116		0 Choose a slot to copy from.	0 Escolha o espaço a copiar.
+3.106	eos_s3@0x7116		0 Choose a slot to copy from.	0 Escolha o espaço a copiar.
+3.107	eos_s3@0x7116		0 Choose a slot to copy from.	0 Escolha o espaço a copiar.
+3.108	eos_s3@0x7134		0 Choose a slot to copy to.	0 Escolha o espaço de destino.
+3.109	eos_s3@0x7150		0 Overwrite existing save data?\\@	0 Sobrescrever os dados salvos?\\@
+3.110	eos_s3@0x7172		0 Copy into this slot?\\@	0 Copiar para este espaço?\\@
+3.111	eos_s3@0x718c		2 Copying data. Do not touch the \\@Game Card or Power Button.	2 Copiando dados. Não toque no\\@Cartão de Jogo ou Botão Power.
+3.112	eos_s3@0x71ca		0 Copy completed.\\@Touch the screen to continue.	0 Cópia concluída.\\@Toque na tela para continuar.
+3.113	eos_s3@0x6d5c		0 Please turn off the power and\\@reinsert the Game Card.	0 Desligue o console e reinsira\\@o Cartão de Jogo.
+3.114	eos_s3@0x6d96		0 The save data could not be \\@accessed.	0 Não foi possível acessar\\@os dados salvos.
+3.115	eos_s3@0x6dc0		0 The save data could not be \\@accessed.	0 Não foi possível acessar\\@os dados salvos.
+3.116	eos_s3@0x6dea		0 The save data could not be \\@accessed.	0 Não foi possível acessar\\@os dados salvos.
+3.117	eos_s3@0x6e14		0 The save data could not be \\@accessed.	0 Não foi possível acessar\\@os dados salvos.
+3.118	eos_s3@0x6e3e		0 The Glory of Heracles data is\\@corrupted and will be deleted.	0 Dados de Glory of Heracles estão\\@corrompidos e serão apagados.
+3.119	eos_s3@0x6e7e		0 The Glory of Heracles data is\\@corrupted and will be deleted.	0 Dados de Glory of Heracles estão\\@corrompidos e serão apagados.
+3.120	eos_s3@0x6ebe		0 The Glory of Heracles data is\\@corrupted and will be deleted.	0 Dados de Glory of Heracles estão\\@corrompidos e serão apagados.
+3.121	eos_s3@0x6efe		0 Touch the screen to continue.	0 Toque na tela para continuar.
+3.122	eos_s3@0x6f1e		3 The corrupt data will be\\@deleted. Is this OK?	3 Os dados corrompidos serão\\@apagados. Tudo bem?
+3.123	eos_s3@0x71fc		0 Choose a command from the \\@above menu.	0 Escolha um comando\\@no menu acima.
+3.124	eos_s3@0x7226		Unused slot	Espaço vazio
+3.125	eos_s3@0x7232		0 This will delete all save data.\\@Are you sure about this?	0 Isso apagará todos os dados\\@salvos. Tem certeza disso?
+3.126	eos_s3@0x726e		0 This will delete all save data.\\@Are you sure about this?	0 Isso apagará todos os dados\\@salvos. Tem certeza disso?
+3.127	eos_s3@0x72aa		3 Deleted data cannot be restored.\\@You really want to delete it?	3 Dados apagados não podem ser\\@restaurados. Apagar mesmo assim?
+3.128	eos_s3@0x72ec		2 Formatting data. Do not touch\\@the Game Card or Power Button.	2 Formatando dados. Não toque no\\@Cartão de Jogo ou Botão Power.
+3.129	eos_s3@0x732c		0 Format completed.\\@Touch the screen to continue.	0 Formatação concluída.\\@Toque na tela para continuar.
+3.130	eos_s3@0x7360		Please use the stylus.	Por favor, use a stylus.
+3.131	eos_s3@0x7378		Button control is not supported.	Botões não são suportados.
+3.132	eos_s3@0x739a		Press the A Button to continue\\@with formatting.	Pressione o Botão A para\\@continuar a formatação.
+3.133	eos_s3@0x73cc		Press the B Button to cancel.	Pressione o Botão B para cancelar.
+3.134	eos_s3@0x73ea		2 Check out this run's results.	2 Veja os resultados desta partida.
+3.135	eos_s3@0x740a		2 Check out this run's results. \\@Hey, you've set a new record!	2 Veja os resultados desta partida.\\@Ei, você bateu um novo recorde!
+3.136	eos_s3@0x744a		2 Choose a slot to save to.	2 Escolha um espaço para salvar.
+3.137	eos_s3@0x7466		2 Save to this slot?	2 Salvar neste espaço?
+3.138	eos_s3@0x747c		2 Overwrite previously saved data?	2 Sobrescrever dados já salvos?
+3.139	eos_s3@0x74a0		2 Results saved.	2 Resultados salvos.
+3.140	eos_s3@0x74b2		2 These are your Survival records!	2 Seus recordes de Sobrevivência!
+3.141	eos_s3@0x74d6		Current Run	Partida Atual
+3.142	eos_s3@0x74e2		Saved Records	Recordes Salvos
+3.143	eos_s3@0x74f0		Current Run	Partida Atual
+3.144	eos_s3@0x74fc		Victories	Vitórias
+3.145	eos_s3@0x7506		Total turns	Total de turnos
+3.146	eos_s3@0x7512		No record	Sem recorde
+3.147	eos_s3@0x751c		No suspend data present.	Não há dados de suspensão.
+3.148	eos_s3@0x7536		Battles won:	Batalhas vencidas:
+3.149	eos_s3@0x7544		0 Choose a magic-boosting technique.	0 Escolha um reforço de magia.
+3.150	eos_s3@0x756a		0 Choose a skill-boosting technique.	0 Escolha um reforço de técnica.
+3.151	eos_s3@0x7590		0 Practice which magic spell?	0 Praticar qual magia?
+3.152	eos_s3@0x75ae		0 Practice which special attack?	0 Praticar qual ataque especial?
+3.153	eos_s3@0x75d0		0 Form a party of five members.	0 Forme um grupo de cinco membros.
+3.154	eos_s3@0x75f0		1 Is this the party you want?	1 É este o grupo que você quer?
+3.155	eos_s3@0x760e		1 Not enough party members.	1 Membros insuficientes no grupo.

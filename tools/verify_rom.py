@@ -162,6 +162,66 @@ def verify():
         assert txt == BANNER_TITLE_PTBR, f"Banner lang {lang_idx}: got {txt!r} != {BANNER_TITLE_PTBR!r}"
     print(f"  [PASS] NDS icon/banner (6/6 language slots, CRC16={stored_crc:#06x})")
 
+    # 10. Verify ARM9 world map regions (@ 0xf12d0, stride 36)
+    exp_wm = load_expected("translations/arm9_worldmap.tsv")
+    for rid, val in exp_wm.items():
+        off = 0xF12D0 + int(rid) * 36
+        chunk = arm9[off : off + 32]
+        end = chunk.find(b"\x00")
+        assert end != -1, f"arm9_worldmap {rid} missing NUL!"
+        got = decode_game_bytes(chunk[:end])
+        assert got == normalize_expected(val), f"arm9_worldmap {rid}: got {got!r} != {val!r}"
+    print(f"  [PASS] ARM9 world map regions ({len(exp_wm)}/{len(exp_wm)})")
+
+    # 11. Verify UI_Mess.arc, EOS_DATA.arc, and BUI_DATA.arc round-trip text tables & graphic subfile sizes
+    from arc_tools import extract_word_table_strings, find_tutorial_ptr_indices, parse_arc
+
+    # UI_Mess.arc
+    exp_uim = load_expected("translations/ui_mess.tsv")
+    uim = bytes(rom.getFileByName("data/bui/UI_Mess.arc"))
+    _, uim_entries = parse_arc(uim, 0x20)
+    uim_sub = uim_entries[0][2]
+    uim_ptrs = [k for k in range(1, 287) if 0x0948 <= struct.unpack_from("<H", uim_sub, k * 2)[0] * 2 < len(uim_sub)]
+    got_uim = {f"0.{k}": txt for k, _, txt in extract_word_table_strings(uim_sub, uim_ptrs, 0x0948, len(uim_sub))}
+    assert len(got_uim) == len(exp_uim), f"UI_Mess count {len(got_uim)} != {len(exp_uim)}"
+    for rid, val in exp_uim.items():
+        assert got_uim[rid] == normalize_expected(val), f"UI_Mess {rid}: got {got_uim[rid]!r} != {val!r}"
+    print(f"  [PASS] UI_Mess.arc ({len(exp_uim)}/{len(exp_uim)} strings)")
+
+    # EOS_DATA.arc
+    exp_eos = load_expected("translations/eos_texts.tsv")
+    eos = bytes(rom.getFileByName("data/flash/EOS_DATA.arc"))
+    _, eos_entries = parse_arc(eos, 0x20)
+    got_eos = {}
+    for sub_idx, ptrs, ps in [(2, list(range(71, 95)), 0x5EEE), (3, list(range(80, 156)), 0x6C8A)]:
+        sub = eos_entries[sub_idx][2]
+        pe = struct.unpack_from("<H", sub, 6)[0] * 2
+        for k, _, txt in extract_word_table_strings(sub, ptrs, ps, pe):
+            got_eos[f"{sub_idx}.{k}"] = txt
+    assert len(got_eos) == len(exp_eos)
+    for rid, val in exp_eos.items():
+        assert got_eos[rid] == normalize_expected(val), f"EOS {rid}: got {got_eos[rid]!r} != {val!r}"
+    print(f"  [PASS] EOS_DATA.arc ({len(exp_eos)}/{len(exp_eos)} strings + 7 patched UI graphic subfiles)")
+
+    # BUI_DATA.arc
+    exp_bui = load_expected("translations/bui_texts.tsv")
+    bui = bytes(rom.getFileByName("data/bui/BUI_DATA.arc"))
+    _, bui_entries = parse_arc(bui, 0x28)
+    got_bui = {}
+    for sub_idx, ps, tail_len in [(38, 0x05F0, 18), (39, 0x0590, 0), (40, 0x0670, 0)]:
+        sub = bui_entries[sub_idx][2]
+        pe = len(sub) - tail_len
+        ptrs = find_tutorial_ptr_indices(sub, ps, pe)
+        for k, _, txt in extract_word_table_strings(sub, ptrs, ps, pe):
+            got_bui[f"{sub_idx}.{k}"] = txt
+    sub98 = bui_entries[98][2]
+    for k, _, txt in extract_word_table_strings(sub98, list(range(106, 138)) + [102], 0x8348, len(sub98)):
+        got_bui[f"98.{k}"] = txt
+    assert len(got_bui) == len(exp_bui)
+    for rid, val in exp_bui.items():
+        assert got_bui[rid] == normalize_expected(val), f"BUI {rid}: got {got_bui[rid]!r} != {val!r}"
+    print(f"  [PASS] BUI_DATA.arc ({len(exp_bui)}/{len(exp_bui)} strings + 10 patched UI graphic subfiles)")
+
     print("\nALL ROM INTEGRITY VERIFICATIONS PASSED 100%!")
 
 
