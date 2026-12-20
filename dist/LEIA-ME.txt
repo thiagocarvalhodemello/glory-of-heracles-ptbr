@@ -1,0 +1,65 @@
+==============================================================
+  GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
+  Versão: 1.0 (PT-BR)
+  Traduções: TheNobre
+==============================================================
+
+1. ARQUIVO ORIGINAL NECESSÁRIO (ROM BASE)
+--------------------------------------------------------------
+Para aplicar este patch, você precisa da ROM americana original
+sem modificações:
+
+  Nome esperado : Glory of Heracles (USA).nds
+  Tamanho       : 134.217.728 bytes (128 MB)
+  CRC32         : 335B5C8E
+  MD5           : 079F4C1FBDF8A7FDC4F0B8F95AC36C8E
+  SHA-1         : 6FAEAF2A2ABB156225691CBBAD51159AAA754DA6
+
+ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
+apenas as diferenças da tradução e só funciona sobre a ROM exata
+com o CRC32/MD5 acima.
+
+2. COMO APLICAR O PATCH (DeltaPatcher ou xdelta UI)
+--------------------------------------------------------------
+Opção A — DeltaPatcher (recomendado):
+  1. Baixe e abra o programa "Delta Patcher" (Windows/Linux/Mac).
+  2. Em "Original file", selecione o arquivo:
+       Glory of Heracles (USA).nds
+  3. Em "XDelta patch", selecione o arquivo:
+       Glory_of_Heracles_USA_PTBR.xdelta
+  4. Clique em "Apply patch".
+  5. Aguarde a mensagem de sucesso. A ROM traduzida estará pronta!
+
+Opção B — xdelta UI:
+  1. Abra o "xdelta UI".
+  2. Na aba "Apply Patch":
+     - Patch       : Glory_of_Heracles_USA_PTBR.xdelta
+     - Source File : Glory of Heracles (USA).nds
+     - Output File : Glory of Heracles (USA) [PT-BR].nds
+  3. Clique em "Patch".
+
+Opção C — Linha de comando (xdelta3):
+  xdelta3 -d -s "Glory of Heracles (USA).nds" "Glory_of_Heracles_USA_PTBR.xdelta" "Glory of Heracles (USA) [PT-BR].nds"
+
+3. EMULADOR / HARDWARE
+--------------------------------------------------------------
+- Testado/compatível com MelonDS, DeSmuME e flashcards/TWiLightMenu++
+  no Nintendo DS / DSi / 3DS.
+- O banner do Nintendo DS também foi atualizado com o título e
+  créditos em PT-BR (ícone original preservado, CRC-16 válido).
+
+4. CONTEÚDO DESTE PACOTE (.ZIP)
+--------------------------------------------------------------
+  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução
+  - LEIA-ME.txt                       : este guia de aplicação
+  - RELATORIO.txt                     : relatório completo da tradução
+  - translations/                     : tabelas TSV com todos os textos
+  - tools/                            : scripts de extração, validação,
+                                        fonte, gráficos e reconstrução
+
+5. CORREÇÕES E REVISÕES
+--------------------------------------------------------------
+Caso encontre algum erro de texto, quebra de linha ou gráfico,
+envie prints e a descrição do problema para que seja corrigido
+em versões futuras (v2, v3...).
+==============================================================

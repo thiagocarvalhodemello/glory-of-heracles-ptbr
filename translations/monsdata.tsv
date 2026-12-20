@@ -1,0 +1,660 @@
+id	context	max_bytes	original	translation
+0	mon@0x12c	19	Stratoserpent	Estratosserpente
+1	mon@0x268	19	Chimera Bird	Ave Quimera
+2	mon@0x3a4	19	Escargon	Escargon
+3	mon@0x4e0	19	Glitsnail	Lesma Brilhante
+4	mon@0x61c	19	Shellack	Casculho
+5	mon@0x758	19	Megastrobos	Megastrobos
+6	mon@0x894	19	Troposphear	Troposfera
+7	mon@0x9d0	19	Nidro Crasis A	Nidro Crasis A
+8	mon@0xb0c	19	Nidro Crasis B	Nidro Crasis B
+9	mon@0xc48	19	Cantharos	Cantharos
+10	mon@0xd84	19	Cerato Cantharos	Cerato Cantharos
+11	mon@0xec0	19	Neo Cantharos	Neo Cantharos
+12	mon@0xffc	19	Cerambyx	Cerambyx
+13	mon@0x1138	19	Phonon Rat	Rato Fônon
+14	mon@0x1274	19	Rabid Rat	Rato Raivoso
+15	mon@0x13b0	19	Buster Rat	Rato Destruidor
+16	mon@0x14ec	19	Mad Dog	Cão Raivoso
+17	mon@0x1628	19	Hyena	Hiena
+18	mon@0x1764	19	Jackal	Chacal
+19	mon@0x18a0	19	Lyssa	Lyssa
+20	mon@0x19dc	19	Wrasp	Vespira
+21	mon@0x1b18	19	Wrasp Doloeis	Vespira Doloeis
+22	mon@0x1c54	19	Promo Wrasp	Promo Vespira
+23	mon@0x1d90	19	Wrasp Teras	Vespira Teras
+24	mon@0x1ecc	19	Pnoton	Pnoton
+25	mon@0x2008	19	Hapnoton	Hapnoton
+26	mon@0x2144	19	Specterror	Especterror
+27	mon@0x2280	19	Promo Pnoton	Promo Pnoton
+28	mon@0x23bc	19	Croton	Croton
+29	mon@0x24f8	19	Croton Ipselos	Croton Ipselos
+30	mon@0x2634	19	Chymora	Chymora
+31	mon@0x2770	19	Chymora Lunger	Chymora Voraz
+32	mon@0x28ac	19	Beezelbub	Belzebu
+33	mon@0x29e8	19	Tipulidae	Tipulidae
+34	mon@0x2b24	19	Fleater	Pulga Voraz
+35	mon@0x2c60	19	Malissa	Malissa
+36	mon@0x2d9c	19	Malissa Ipselos	Malissa Ipselos
+37	mon@0x2ed8	19	Malissa Lepida	Malissa Lepida
+38	mon@0x3014	19	Stoma Chloe	Stoma Chloe
+39	mon@0x3150	19	Stoma Coritari	Stoma Coritari
+40	mon@0x328c	19	Magicus Chloe	Magicus Chloe
+41	mon@0x33c8	19	Morpho	Morpho
+42	mon@0x3504	19	Morpho Thrallos	Morpho Thrallos
+43	mon@0x3640	19	Morpho Adelso	Morpho Adelso
+44	mon@0x377c	19	Arax	Arax
+45	mon@0x38b8	19	Araximus	Araximus
+46	mon@0x39f4	19	Arackattach	Arackataque
+47	mon@0x3b30	19	Arocknid	Aracnocha
+48	mon@0x3c6c	19	Arachne	Aracne
+49	mon@0x3da8	19	Sphear	Esfera
+50	mon@0x3ee4	19	Magnetosphear	Magnetoesfera
+51	mon@0x4020	19	Stratosphear	Estratosfera
+52	mon@0x415c	19	Mesosphear	Mesosfera
+53	mon@0x4298	19	Thermosphear	Termosfera
+54	mon@0x43d4	19	Piranha	Piranha
+55	mon@0x4510	19	Depth Charger	Carga Abissal
+56	mon@0x464c	19	Rumbletusks	Presas Trovão
+57	mon@0x4788	19	Satyr	Sátiro
+58	mon@0x48c4	19	Dag Satyr	Dag Sátiro
+59	mon@0x4a00	19	Hegemon Satyr	Hegemon Sátiro
+60	mon@0x4b3c	19	Pan	Pã
+61	mon@0x4c78	19	Scorp	Escorpião
+62	mon@0x4db4	19	Red Claw	Garra Vermelha
+63	mon@0x4ef0	19	Deathstalker	Caçador Mortal
+64	mon@0x502c	19	Antlion	Formiga-Leão
+65	mon@0x5168	19	Antares	Antares
+66	mon@0x52a4	19	Dactyl	Dáctilo
+67	mon@0x53e0	19	Pterrordactyl	Pterrordáctilo
+68	mon@0x551c	19	Pterascare	Pterassusto
+69	mon@0x5658	19	Nidro Crasis	Nidro Crasis
+70	mon@0x5794	19	Nidro Crasis A	Nidro Crasis A
+71	mon@0x58d0	19	Nidro Crasis B	Nidro Crasis B
+72	mon@0x5a0c	19	Werewood	Árvore-Lobo
+73	mon@0x5b48	19	Deadwood	Tronco Morto
+74	mon@0x5c84	19	Dryad	Dríade
+75	mon@0x5dc0	19	Daphne	Daphne
+76	mon@0x5efc	19	Eye Soar	Olho Maldito
+77	mon@0x6038	19	Evil Eye	Olho Maligno
+78	mon@0x6174	19	Ahriman	Ahriman
+79	mon@0x62b0	19	Dollop	Gota
+80	mon@0x63ec	19	Neo Dollop	Neo Gota
+81	mon@0x6528	19	Barys Dollop	Barys Gota
+82	mon@0x6664	19	Mandrag	Mandrágora
+83	mon@0x67a0	19	Mandrak	Mandrak
+84	mon@0x68dc	19	Alraune	Alraune
+85	mon@0x6a18	19	Centaur	Centauro
+86	mon@0x6b54	19	Hipparchia	Hipparchia
+87	mon@0x6c90	19	Hylaeos	Hylaeos
+88	mon@0x6dcc	19	Pholus	Pholus
+89	mon@0x6f08	19	Chiron	Quíron
+90	mon@0x7044	19	Nessos	Nessos
+91	mon@0x7180	19	Rhoecus	Rhoecus
+92	mon@0x72bc	19	Orc	Orc
+93	mon@0x73f8	19	Psilos Orc	Psilos Orc
+94	mon@0x7534	19	Agema Orc	Agema Orc
+95	mon@0x7670	19	Hegemon Orc	Hegemon Orc
+96	mon@0x77ac	19	Sahagin	Sahagin
+97	mon@0x78e8	19	Salaman	Salaman
+98	mon@0x7a24	19	Neptile	Neptile
+99	mon@0x7b60	19	Proteus	Proteus
+100	mon@0x7c9c	19	Bone Eater	Papa-Ossos
+101	mon@0x7dd8	19	Man Eater	Come-Homem
+102	mon@0x7f14	19	Chaos Eater	Come-Caos
+103	mon@0x8050	19	Megalo Eater	Megalo Devorador
+104	mon@0x818c	19	Maxderm	Maxderme
+105	mon@0x82c8	19	Smaxderm	Smaxderme
+106	mon@0x8404	19	Craxderm	Craxderme
+107	mon@0x8540	19	Hierophant	Hierofante
+108	mon@0x867c	19	Black Hierophant	Hierofante Negro
+109	mon@0x87b8	19	Dark Hierophant	Hierofante Sombrio
+110	mon@0x88f4	19	Shade Hierophant	Hierofante Vulto
+111	mon@0x8a30	19	Mystic	Místico
+112	mon@0x8b6c	19	Enchantress	Encantadora
+113	mon@0x8ca8	19	Sorceress	Feiticeira
+114	mon@0x8de4	19	Bewitcher	Enfeitiçadora
+115	mon@0x8f20	19	Circe	Circe
+116	mon@0x905c	19	Warrior	Guerreiro
+117	mon@0x9198	19	Barbaros	Bárbaro
+118	mon@0x92d4	19	Berserker	Berserker
+119	mon@0x9410	19	Dog-Eared Page	Pajem Orelhudo
+120	mon@0x954c	19	Dog-Eared Squire	Escudeiro Orelhudo
+121	mon@0x9688	19	Dog-Eared Knight	Cavaleiro Orelhudo
+122	mon@0x97c4	19	Dog-Eared King	Rei Orelhudo
+123	mon@0x9900	19	Metallo Follis	Metallo Follis
+124	mon@0x9a3c	19	Stello Follis	Stello Follis
+125	mon@0x9b78	19	Stymphalos	Estínfalo
+126	mon@0x9cb4	19	Baroc	Baroc
+127	mon@0x9df0	19	Illipede	Ilípede
+128	mon@0x9f2c	19	Centipede	Centopeia
+129	mon@0xa068	19	Millipede	Milípede
+130	mon@0xa1a4	19	Sea Tank	Tanque Marinho
+131	mon@0xa2e0	19	Megalo Seabear	Urso-Marinho Mega
+132	mon@0xa41c	19	Titanothere	Titanotério
+133	mon@0xa558	19	Diceros	Diceros
+134	mon@0xa694	19	Hippocampos	Hipocampo
+135	mon@0xa7d0	19	Mecha	Meca
+136	mon@0xa90c	19	Hell Mecha	Meca Infernal
+137	mon@0xaa48	19	Mecha Devil	Meca Demoníaco
+138	mon@0xab84	19	Mecha General	General Meca
+139	mon@0xacc0	19	Death Chariot	Carruagem Mortal
+140	mon@0xadfc	19	Speed Demon	Demônio Veloz
+141	mon@0xaf38	19	Tetraoria	Tetraória
+142	mon@0xb074	19	Catapeltes	Catapeltes
+143	mon@0xb1b0	19	Ballista	Balista
+144	mon@0xb2ec	19	Accursed One	Amaldiçoado
+145	mon@0xb428	19	Accursed Envoy	Arauto Maldito
+146	mon@0xb564	19	Glaucus	Glaucus
+147	mon@0xb6a0	19	Myrtilos	Myrtilos
+148	mon@0xb7dc	19	Gero	Gero
+149	mon@0xb918	19	Eurynomos	Eurynomos
+150	mon@0xba54	19	Carcinos	Carcinos
+151	mon@0xbb90	19	Cancer	Câncer
+152	mon@0xbccc	19	Neo Carcinos	Neo Carcinos
+153	mon@0xbe08	19	Chela Cancer	Chela Câncer
+154	mon@0xbf44	19	An-Natra	An-Natra
+155	mon@0xc080	19	Kraken	Kraken
+156	mon@0xc1bc	19	Krakenia	Krakenia
+157	mon@0xc2f8	19	Barys Kraken	Barys Kraken
+158	mon@0xc434	19	Kraken	Kraken
+159	mon@0xc570	19	Scylla	Cila
+160	mon@0xc6ac	19	Siren	Sereia
+161	mon@0xc7e8	19	Harpy	Harpia
+162	mon@0xc924	19	Peisinoe	Peisinoe
+163	mon@0xca60	19	Aglaope	Aglaope
+164	mon@0xcb9c	19	Thelxiepeia	Thelxiepeia
+165	mon@0xccd8	19	Poena	Poena
+166	mon@0xce14	19	Ocypete	Ocypete
+167	mon@0xcf50	19	Celaeno	Celaeno
+168	mon@0xd08c	19	Aello	Aello
+169	mon@0xd1c8	19	Lamia	Lâmia
+170	mon@0xd304	19	Jaracar	Jaracar
+171	mon@0xd440	19	Nagini	Nagini
+172	mon@0xd57c	19	Lamyros	Lamyros
+174	mon@0xd7f4	19	Ananta	Ananta
+175	mon@0xd930	19	Shesha	Shesha
+176	mon@0xda6c	19	Secretes	Secretes
+177	mon@0xdba8	19	Cleptes	Cleptes
+178	mon@0xdce4	19	Damastes	Damastes
+179	mon@0xde20	19	Othmanthus	Othmanthus
+180	mon@0xdf5c	19	Promanthus	Promanthus
+181	mon@0xe098	19	Terasanthus	Terasanthus
+182	mon@0xe1d4	19	Myrrh	Mirra
+183	mon@0xe310	19	Adonis	Adonis
+184	mon@0xe44c	19	Narcissos	Narcissos
+185	mon@0xe588	19	Chloris	Chloris
+186	mon@0xe6c4	19	Crystallo	Cristal
+187	mon@0xe800	19	Oizys Crystallo	Oizys Cristal
+188	mon@0xe93c	19	Geras Crystallo	Geras Cristal
+189	mon@0xea78	19	Lethe Crystallo	Lethe Cristal
+192	mon@0xee2c	19	Oizys Mimesis	Oizys Mimesis
+193	mon@0xef68	19	Geras Mimesis	Geras Mimesis
+194	mon@0xf0a4	19	Lethe Mimesis	Lethe Mimesis
+195	mon@0xf1e0	19	Cockatrice	Cocatriz
+196	mon@0xf31c	19	Raum	Raum
+197	mon@0xf458	19	Dodozer	Dodozer
+198	mon@0xf594	19	Petra Gigantea	Petra Gigante
+199	mon@0xf6d0	19	Chalco Gigantea	Chalco Gigante
+200	mon@0xf80c	19	Barys Gigantea	Barys Gigante
+201	mon@0xf948	19	Metallo Gigantea	Metallo Gigante
+202	mon@0xfa84	19	Antaeos	Anteu
+203	mon@0xfbc0	19	Skeleton	Esqueleto
+204	mon@0xfcfc	19	Gimlet Skeleton	Esqueleto Broca
+205	mon@0xfe38	19	Magicus Skeleton	Esqueleto Mágico
+206	mon@0xff74	19	Charon	Caronte
+207	mon@0x100b0	19	Red Skeleton	Esqueleto Rubro
+208	mon@0x101ec	19	Saccha Golem	Golem Saccha
+209	mon@0x10328	19	Petra Golem	Golem Petra
+210	mon@0x10464	19	Chalco Golem	Golem Chalco
+211	mon@0x105a0	19	Metallo Golem	Golem Metallo
+212	mon@0x106dc	19	Talos	Talos
+213	mon@0x10818	19	Gallowsbird	Ave da Forca
+214	mon@0x10954	19	Blood Crane	Garça Sangrenta
+215	mon@0x10a90	19	Raptore	Raptor
+216	mon@0x10bcc	19	Gorgona	Górgona
+217	mon@0x10d08	19	Octagona	Octógona
+218	mon@0x10e44	19	Tentagona	Tentágona
+219	mon@0x10f80	19	Charybdis	Caríbdis
+220	mon@0x110bc	19	Peltast	Peltasta
+221	mon@0x111f8	19	Hypaspist	Hipaspista
+222	mon@0x11334	19	Hoplite	Hoplita
+223	mon@0x11470	19	Diabolos	Diabolos
+224	mon@0x115ac	19	Cocarodebolos	Cocarodebolos
+225	mon@0x116e8	19	Minosaur	Minossauro
+226	mon@0x11824	19	Cardaroi	Cardaroi
+227	mon@0x11960	19	Athanatoi	Athanatoi
+228	mon@0x11a9c	19	Melophoroi	Melophoroi
+229	mon@0x11bd8	19	Hetairoi	Hetairoi
+230	mon@0x11d14	19	Plu-Dollop	Plu-Gota
+231	mon@0x11e50	19	Pomegranite	Romã
+232	mon@0x11f8c	19	Plutonium	Plutônio
+233	mon@0x120c8	19	Procrustes	Procusto
+234	mon@0x12204	19	Gryphon	Grifo
+235	mon@0x12340	19	Hippogryph	Hipogrifo
+236	mon@0x1247c	19	Gryphos	Gryphos
+237	mon@0x125b8	19	Calchaspides	Calchaspides
+238	mon@0x126f4	19	Arguspides	Arguspides
+239	mon@0x12830	19	Hierostes	Hierostes
+240	mon@0x1296c	19	Axion	Axion
+241	mon@0x12aa8	19	Cyclops	Ciclope
+242	mon@0x12be4	19	Brontes	Brontes
+243	mon@0x12d20	19	Arges	Arges
+244	mon@0x12e5c	19	Steropes	Estéropes
+245	mon@0x12f98	19	Hemogoblin	Hemogoblin
+246	mon@0x130d4	19	Tantalos	Tântalo
+247	mon@0x13210	19	Ixion	Íxion
+248	mon@0x1334c	19	Ocnus	Ocnus
+249	mon@0x13488	19	Sisyphos	Sísifo
+250	mon@0x135c4	19	Tityos	Tício
+251	mon@0x13700	19	Erinyes	Erínias
+252	mon@0x1383c	19	Empusa	Empusa
+253	mon@0x13978	19	Alecto	Alecto
+254	mon@0x13ab4	19	Tisiphone	Tisífone
+255	mon@0x13bf0	19	Megaera	Megera
+256	mon@0x13d2c	19	Anemoi	Anemoi
+257	mon@0x13e68	19	Eurus	Euro
+258	mon@0x13fa4	19	Zephyros	Zéfiro
+259	mon@0x140e0	19	Notos	Noto
+260	mon@0x1421c	19	Boreas	Bóreas
+261	mon@0x14358	19	Djinn	Djinn
+262	mon@0x14494	19	Aladjinn	Aladjinn
+263	mon@0x145d0	19	Dunjinn	Dunjinn
+264	mon@0x1470c	19	Majinn	Majinn
+265	mon@0x14848	19	Striker Captain	Capitão Atacante
+266	mon@0x14984	19	Hectaxion	Hectaxion
+267	mon@0x14ac0	19	Decaxion	Decaxion
+268	mon@0x14bfc	19	Hecatonchires	Hecatônquiros
+269	mon@0x14d38	19	Chilaxion	Chilaxion
+270	mon@0x14e74	19	Snake Dracus	Draco Serpente
+271	mon@0x14fb0	19	Dracus	Draco
+272	mon@0x150ec	19	Hydracus	Hidraco
+273	mon@0x15228	19	Dracus Arsis	Draco Arsis
+274	mon@0x15364	19	Centimanus	Centímano
+275	mon@0x154a0	19	Immortos	Immortos
+276	mon@0x155dc	19	Immortos	Immortos
+277	mon@0x15718	19	Divine Soldier	Soldado Divino
+278	mon@0x15854	19	Immortos	Immortos
+279	mon@0x15990	19	Pirate Striker	Pirata Atacante
+280	mon@0x15acc	19	Pirate Mage	Pirata Mago
+281	mon@0x15c08	19	Pirate Thief	Pirata Ladrão
+282	mon@0x15d44	19	Nemea	Nemeia
+283	mon@0x15e80	19	Nestor's Guard	Guarda de Nestor
+284	mon@0x15fbc	19	Megalo Kraken	Megalo Kraken
+285	mon@0x160f8	19	Gorgyra	Gorgyra
+286	mon@0x16234	19	Clytie	Clytie
+287	mon@0x16370	19	Echo	Eco
+288	mon@0x164ac	19	Xenoskeleton	Xenoesqueleto
+289	mon@0x165e8	19	Automedon	Automedonte
+290	mon@0x16724	19	Xanthos	Xanthos
+291	mon@0x16860	19	Balios	Balios
+292	mon@0x1699c	19	Silenos	Silenos
+293	mon@0x16ad8	19	Mormo	Mormo
+294	mon@0x16c14	19	Agon's Guard	Guarda de Agon
+295	mon@0x16d50	19	Euryale	Euríale
+296	mon@0x16e8c	19	Stheno	Esteno
+297	mon@0x16fc8	19	Prophasis	Prophasis
+298	mon@0x17104	19	Guard	Guarda
+299	mon@0x17240	19	Oizys	Oizys
+300	mon@0x1737c	19	Hypnos	Hypnos
+302	mon@0x175f4	19	Geras	Geras
+303	mon@0x17730	19	Lethe	Lethe
+305	mon@0x179a8	19	Thanatos	Thanatos
+306	mon@0x17ae4	19	Nemesis	Nêmesis
+308	mon@0x17d5c	19	Esquidna	Esquidna
+309	mon@0x17e98	19	Medusa	Medusa
+310	mon@0x17fd4	19	Hydra	Hidra
+311	mon@0x18110	19	Cerberus	Cérbero
+312	mon@0x1824c	19	Orthros	Orthros
+313	mon@0x18388	19	Sphinx	Esfinge
+314	mon@0x184c4	19	Minotaur	Minotauro
+315	mon@0x18600	19	Chimera	Quimera
+316	mon@0x1873c	19	Gigas	Gigas
+319	mon@0x18af0	19	Baol	Baol
+321	mon@0x18d68	19	Typhon	Typhon
+322	mon@0x18ea4	19	Front-Right Arm	Braço Diant. Dir.
+323	mon@0x18fe0	19	Rear-Right Arm	Braço Tras. Dir.
+324	mon@0x1911c	19	Front-Left Arm	Braço Diant. Esq.
+325	mon@0x19258	19	Rear-Left Arm	Braço Tras. Esq.
+326	mon@0x19394	19	Oizys	Oizys
+327	mon@0x194d0	19	Hypnodi	Hypnodi
+328	mon@0x1960c	19	Icono Hypnodi	Ícono Hypnodi
+329	mon@0x19748	19	Geras	Geras
+331	mon@0x199c0	19	Orthros	Orthros
+332	mon@0x19afc	19	Di-Taphus Core I	Núcleo Di-Taphus I
+333	mon@0x19c38	19	Di-Taphus Core II	Núcleo Di-Taphus II
+334	mon@0x19d74	19	Prophasis	Prophasis
+335	mon@0x19eb0	19	Prophasis	Prophasis
+336	mon@0x19fec	19	Prophasis	Prophasis
+337	mon@0x1a128	19	Prophasis	Prophasis
+338	mon@0x1a264	19	Taphus III Core	Núcleo Taphus III
+339	mon@0x1a3a0	19	Rambazheel	Rambazheel
+340	mon@0x1a4dc	19	Taphus IV Core	Núcleo Taphus IV
+341	mon@0x1a618	19	Beta Agon	Beta Agon
+342	mon@0x1a754	19	Omega Agon	Omega Agon
+343	mon@0x1a890	19	Ramba's Man	Capanga de Ramba
+344	mon@0x1a9cc	19	Viperwing	Asa-Víbora
+345	mon@0x1ab08	19	Icono Orthros	Ícono Orthros
+346	mon@0x1ac44	19	Summoned Sphinx	Esfinge Invocada
+347	mon@0x1ad80	19	Summoned Medusa	Medusa Invocada
+348	mon@0x1aebc	19	Summoned Chimera	Quimera Invocada
+349	mon@0x1aff8	19	Ephialtes	Efialtes
+350	mon@0x1b134	19	Alcyoneus	Alcioneu
+351	mon@0x1b270	19	Porphyrion	Porfírion
+352	mon@0x1b3ac	19	Eurytus	Êurito
+353	mon@0x1b4e8	19	Clytius	Clítio
+354	mon@0x1b624	19	Mimas	Mimas
+355	mon@0x1b760	19	Pallas	Palas
+356	mon@0x1b89c	19	Gration	Grátion
+357	mon@0x1b9d8	19	Enceladus	Encélado
+358	mon@0x1bb14	19	Polybotes	Polibotes
+359	mon@0x1bc50	19	Hippolytus	Hipólito
+360	mon@0x1bd8c	19	Agrius	Ágrio
+361	mon@0x1bec8	19	Thoas	Toas
+362	mon@0x1c004	19	Polyphemus	Polifemo
+363	mon@0x1c140	19	Omega Agon (EX)	Omega Agon (EX)
+365	mon@0x1c3b8	19	Cottus	Coto
+366	mon@0x1c4f4	19	Briareus	Briareu
+367	mon@0x1c630	19	Gyges	Giges
+368	mon@0x1c76c	19	Aigaion	Egeão
+369	mon@0x1c8a8	19	Icono Kraken	Ícono Kraken
+370	mon@0x1c9e4	19	Icono Sphinx	Ícono Esfinge
+371	mon@0x1cb20	19	Icono Hypnos	Ícono Hypnos
+372	mon@0x1cc5c	19	Icono Orthros	Ícono Orthros
+373	mon@0x1cd98	19	Grass Effigy	Efígie de Grama
+374	mon@0x1ced4	19	Trojan Soldier	Soldado Troiano
+375	mon@0x1d010	19	Hector	Heitor
+376	mon@0x1d14c	19	Immortal Trojan	Troiano Imortal
+377	mon@0x1d288	19	Silt Effigy	Efígie de Limo
+378	mon@0x1d3c4	19	Alabaster Effigy	Efígie Alabastro
+500	mon@0x26a5c	19	Clay Snake	Cobra de Barro
+501	mon@0x26b98	19	Clay Snake III	Cobra de Barro III
+502	mon@0x26cd4	19	Clay Snail	Caracol de Barro
+503	mon@0x26e10	19	Clay Snail II	Caracol de Barro II
+504	mon@0x26f4c	19	Clay Snail III	Caracol Barro III
+505	mon@0x27088	19	Clay Snail IV	Caracol de Barro IV
+509	mon@0x27578	19	Clay Beetle	Besouro de Barro
+510	mon@0x276b4	19	Clay Beetle II	Besouro de Barro II
+511	mon@0x277f0	19	Clay Beetle III	Besouro Barro III
+512	mon@0x2792c	19	Clay Beetle IV	Besouro de Barro IV
+513	mon@0x27a68	19	Clay Rat	Rato de Barro
+514	mon@0x27ba4	19	Clay Rat II	Rato de Barro II
+515	mon@0x27ce0	19	Clay Rat III	Rato de Barro III
+516	mon@0x27e1c	19	Clay Dog	Cão de Barro
+517	mon@0x27f58	19	Clay Dog II	Cão de Barro II
+518	mon@0x28094	19	Clay Dog III	Cão de Barro III
+519	mon@0x281d0	19	Clay Lion	Leão de Barro
+520	mon@0x2830c	19	Clay Wrasp	Vespira de Barro
+521	mon@0x28448	19	Clay Wrasp II	Vespira Barro II
+522	mon@0x28584	19	Clay Wrasp III	Vespira Barro III
+523	mon@0x286c0	19	Clay Wrasp IV	Vespira Barro IV
+524	mon@0x287fc	19	Clay Pnoton	Pnoton de Barro
+525	mon@0x28938	19	Clay Pnoton II	Pnoton de Barro II
+526	mon@0x28a74	19	Clay Pnoton III	Pnoton de Barro III
+527	mon@0x28bb0	19	Clay Pnoton IV	Pnoton de Barro IV
+528	mon@0x28cec	19	Clay Chymora	Chymora de Barro
+529	mon@0x28e28	19	Clay Chymora II	Chymora Barro II
+530	mon@0x28f64	19	Clay Chymora III	Chymora Barro III
+531	mon@0x290a0	19	Clay Chymora IV	Chymora Barro IV
+532	mon@0x291dc	19	Clay Beezel	Belzebu de Barro
+533	mon@0x29318	19	Clay Beezel II	Belzebu Barro II
+534	mon@0x29454	19	Clay Beezel III	Belzebu Barro III
+535	mon@0x29590	19	Clay Malissa	Malissa de Barro
+536	mon@0x296cc	19	Clay Malissa II	Malissa Barro II
+537	mon@0x29808	19	Clay Malissa III	Malissa Barro III
+538	mon@0x29944	19	Clay Plant	Planta de Barro
+539	mon@0x29a80	19	Clay Plant II	Planta de Barro II
+540	mon@0x29bbc	19	Clay Plant III	Planta Barro III
+541	mon@0x29cf8	19	Clay Morpho	Morpho de Barro
+542	mon@0x29e34	19	Clay Morpho II	Morpho de Barro II
+543	mon@0x29f70	19	Clay Morpho III	Morpho Barro III
+544	mon@0x2a0ac	19	Clay Arax	Arax de Barro
+545	mon@0x2a1e8	19	Clay Arax II	Arax de Barro II
+546	mon@0x2a324	19	Clay Arax III	Arax de Barro III
+547	mon@0x2a460	19	Clay Arax IV	Arax de Barro IV
+548	mon@0x2a59c	19	Clay Arax	Arax de Barro
+549	mon@0x2a6d8	19	Clay Sphear	Esfera de Barro
+550	mon@0x2a814	19	Clay Sphear II	Esfera de Barro II
+551	mon@0x2a950	19	Clay Sphear III	Esfera Barro III
+552	mon@0x2aa8c	19	Clay Sphear IV	Esfera de Barro IV
+553	mon@0x2abc8	19	Clay Sphear	Esfera de Barro
+554	mon@0x2ad04	19	Clay Fish	Peixe de Barro
+555	mon@0x2ae40	19	Clay Fish II	Peixe de Barro II
+556	mon@0x2af7c	19	Clay Fish III	Peixe de Barro III
+557	mon@0x2b0b8	19	Clay Satyr	Sátiro de Barro
+558	mon@0x2b1f4	19	Clay Satyr II	Sátiro de Barro II
+559	mon@0x2b330	19	Clay Satyr III	Sátiro Barro III
+560	mon@0x2b46c	19	Clay Satyr	Sátiro de Barro
+561	mon@0x2b5a8	19	Clay Scorp	Escorp. de Barro
+562	mon@0x2b6e4	19	Clay Scorp II	Escorp. Barro II
+563	mon@0x2b820	19	Clay Scorp III	Escorp. Barro III
+564	mon@0x2b95c	19	Clay Scorp	Escorp. de Barro
+565	mon@0x2ba98	19	Clay Scorp	Escorp. de Barro
+566	mon@0x2bbd4	19	Clay Dactyl	Dáctilo de Barro
+567	mon@0x2bd10	19	Clay Dactyl II	Dáctilo Barro II
+568	mon@0x2be4c	19	Clay Dactyl III	Dáctilo Barro III
+572	mon@0x2c33c	19	Clay Wood	Árvore de Barro
+573	mon@0x2c478	19	Clay Wood II	Árvore de Barro II
+574	mon@0x2c5b4	19	Clay Wood III	Árvore Barro III
+575	mon@0x2c6f0	19	Clay Wood	Árvore de Barro
+576	mon@0x2c82c	19	Clay Eye	Olho de Barro
+577	mon@0x2c968	19	Clay Eye II	Olho de Barro II
+578	mon@0x2caa4	19	Clay Eye III	Olho de Barro III
+579	mon@0x2cbe0	19	Clay Dollop	Gota de Barro
+580	mon@0x2cd1c	19	Clay Dollop II	Gota de Barro II
+581	mon@0x2ce58	19	Clay Dollop III	Gota de Barro III
+582	mon@0x2cf94	19	Clay Mandrag	Mandrág. de Barro
+583	mon@0x2d0d0	19	Clay Mandrag II	Mandrág. Barro II
+584	mon@0x2d20c	19	Clay Mandrag III	Mandrág. Barro III
+585	mon@0x2d348	19	Clay Centaur	Centauro de Barro
+586	mon@0x2d484	19	Clay Centaur II	Centauro Barro II
+587	mon@0x2d5c0	19	Clay Centaur III	Centauro Barro III
+588	mon@0x2d6fc	19	Clay Centaur IV	Centauro Barro IV
+589	mon@0x2d838	19	Clay Centaur	Centauro de Barro
+590	mon@0x2d974	19	Clay Centaur	Centauro de Barro
+591	mon@0x2dab0	19	Clay Centaur	Centauro de Barro
+592	mon@0x2dbec	19	Clay Orc	Orc de Barro
+593	mon@0x2dd28	19	Clay Orc II	Orc de Barro II
+594	mon@0x2de64	19	Clay Orc III	Orc de Barro III
+595	mon@0x2dfa0	19	Clay Orc	Orc de Barro
+596	mon@0x2e0dc	19	Clay Sahagin	Sahagin de Barro
+597	mon@0x2e218	19	Clay Sahagin II	Sahagin Barro II
+598	mon@0x2e354	19	Clay Sahagin III	Sahagin Barro III
+599	mon@0x2e490	19	Clay Sahagin IV	Sahagin Barro IV
+600	mon@0x2e5cc	19	Clay Eater	Devorador Barro
+601	mon@0x2e708	19	Clay Eater II	Devorador Barro II
+602	mon@0x2e844	19	Clay Eater III	Devorad. Barro III
+603	mon@0x2e980	19	Clay Eater IV	Devorad. Barro IV
+604	mon@0x2eabc	19	Clay Maxderm	Maxderme de Barro
+605	mon@0x2ebf8	19	Clay Maxderm II	Maxderme Barro II
+606	mon@0x2ed34	19	Clay Maxderm III	Maxderme Barro III
+607	mon@0x2ee70	19	Clay Hiero	Hierof. de Barro
+608	mon@0x2efac	19	Clay Hiero II	Hierof. Barro II
+609	mon@0x2f0e8	19	Clay Hiero III	Hierof. Barro III
+610	mon@0x2f224	19	Clay Hiero IV	Hierof. Barro IV
+611	mon@0x2f360	19	Clay Mystic	Místico de Barro
+612	mon@0x2f49c	19	Clay Mystic II	Místico Barro II
+613	mon@0x2f5d8	19	Clay Mystic III	Místico Barro III
+614	mon@0x2f714	19	Clay Mystic IV	Místico Barro IV
+615	mon@0x2f850	19	Clay Mystic	Místico de Barro
+616	mon@0x2f98c	19	Clay Warrior	Guerreiro Barro
+617	mon@0x2fac8	19	Clay Warrior II	Guerreiro Barro II
+618	mon@0x2fc04	19	Clay Warrior III	Guerr. Barro III
+619	mon@0x2fd40	19	Clay Mastiff	Mastim de Barro
+620	mon@0x2fe7c	19	Clay Mastiff II	Mastim de Barro II
+621	mon@0x2ffb8	19	Clay Mastiff III	Mastim Barro III
+622	mon@0x300f4	19	Clay Mastiff	Mastim de Barro
+623	mon@0x30230	19	Clay Follis	Follis de Barro
+624	mon@0x3036c	19	Clay Follis II	Follis de Barro II
+625	mon@0x304a8	19	Clay Follis III	Follis Barro III
+626	mon@0x305e4	19	Clay Follis	Follis de Barro
+627	mon@0x30720	19	Clay Pede	Centop. de Barro
+628	mon@0x3085c	19	Clay Pede II	Centop. Barro II
+629	mon@0x30998	19	Clay Pede III	Centop. Barro III
+630	mon@0x30ad4	19	Clay Tank	Tanque de Barro
+631	mon@0x30c10	19	Clay Tank II	Tanque de Barro II
+632	mon@0x30d4c	19	Clay Tank III	Tanque Barro III
+633	mon@0x30e88	19	Clay Tank IV	Tanque de Barro IV
+634	mon@0x30fc4	19	Clay Tank	Tanque de Barro
+635	mon@0x31100	19	Clay Mecha	Meca de Barro
+636	mon@0x3123c	19	Clay Mecha II	Meca de Barro II
+637	mon@0x31378	19	Clay Mecha III	Meca de Barro III
+638	mon@0x314b4	19	Clay Mecha IV	Meca de Barro IV
+639	mon@0x315f0	19	Clay Chariot	Carruagem Barro
+640	mon@0x3172c	19	Clay Chariot II	Carruagem Barro II
+641	mon@0x31868	19	Clay Chariot III	Carruag. Barro III
+642	mon@0x319a4	19	Clay Chariot IV	Carruag. Barro IV
+643	mon@0x31ae0	19	Clay Chariot	Carruagem Barro
+644	mon@0x31c1c	19	Clay Assassin	Assassino Barro
+645	mon@0x31d58	19	Clay Assassin II	Assassino Barro II
+646	mon@0x31e94	19	Clay Assassin	Assassino Barro
+647	mon@0x31fd0	19	Clay Assassin	Assassino Barro
+648	mon@0x3210c	19	Clay Assassin	Assassino Barro
+649	mon@0x32248	19	Clay Assassin	Assassino Barro
+650	mon@0x32384	19	Clay Crab	Caranguejo Barro
+651	mon@0x324c0	19	Clay Crab II	Carang. Barro II
+652	mon@0x325fc	19	Clay Crab III	Carang. Barro III
+653	mon@0x32738	19	Clay Crab IV	Carang. Barro IV
+654	mon@0x32874	19	Clay Crab	Caranguejo Barro
+655	mon@0x329b0	19	Clay Kraken	Kraken de Barro
+656	mon@0x32aec	19	Clay Kraken	Kraken de Barro
+657	mon@0x32c28	19	Clay Kraken II	Kraken de Barro II
+659	mon@0x32ea0	19	Clay Harpy	Harpia de Barro
+660	mon@0x32fdc	19	Clay Harpy II	Harpia de Barro II
+661	mon@0x33118	19	Clay Harpy III	Harpia Barro III
+662	mon@0x33254	19	Clay Harpy	Harpia de Barro
+663	mon@0x33390	19	Clay Harpy	Harpia de Barro
+664	mon@0x334cc	19	Clay Harpy	Harpia de Barro
+665	mon@0x33608	19	Clay Harpy	Harpia de Barro
+666	mon@0x33744	19	Clay Harpy	Harpia de Barro
+667	mon@0x33880	19	Clay Harpy	Harpia de Barro
+668	mon@0x339bc	19	Clay Harpy	Harpia de Barro
+669	mon@0x33af8	19	Clay Lamia	Lâmia de Barro
+670	mon@0x33c34	19	Clay Lamia II	Lâmia de Barro II
+671	mon@0x33d70	19	Clay Lamia III	Lâmia de Barro III
+672	mon@0x33eac	19	Clay Lamia IV	Lâmia de Barro IV
+674	mon@0x34124	19	Clay Lamia	Lâmia de Barro
+675	mon@0x34260	19	Clay Lamia	Lâmia de Barro
+676	mon@0x3439c	19	Clay Thief	Ladrão de Barro
+677	mon@0x344d8	19	Clay Thief II	Ladrão de Barro II
+678	mon@0x34614	19	Clay Thief III	Ladrão Barro III
+679	mon@0x34750	19	Clay Flower	Flor de Barro
+680	mon@0x3488c	19	Clay Flower II	Flor de Barro II
+681	mon@0x349c8	19	Clay Flower III	Flor de Barro III
+682	mon@0x34b04	19	Clay Flower	Flor de Barro
+683	mon@0x34c40	19	Clay Flower	Flor de Barro
+684	mon@0x34d7c	19	Clay Flower	Flor de Barro
+685	mon@0x34eb8	19	Clay Flower	Flor de Barro
+686	mon@0x34ff4	19	Clay Crystal	Cristal de Barro
+687	mon@0x35130	19	Clay Crystal II	Cristal Barro II
+688	mon@0x3526c	19	Clay Crystal III	Cristal Barro III
+690	mon@0x354e4	19	<B:83>N<B:83><B:8C><B:83>C<B:90><B:85><B:8F>ã<B:87>W	<B:83>N<B:83><B:8C><B:83>C<B:90><B:85><B:8F>ã<B:87>W
+691	mon@0x35620	19	Clay Crystal	Cristal de Barro
+693	mon@0x35898	19	Clay Crystal	Cristal de Barro
+694	mon@0x359d4	19	Clay Crystal	Cristal de Barro
+695	mon@0x35b10	19	Clay Raum	Raum de Barro
+696	mon@0x35c4c	19	Clay Raum II	Raum de Barro II
+697	mon@0x35d88	19	Clay Raum III	Raum de Barro III
+698	mon@0x35ec4	19	Clay Gigant	Gigante de Barro
+699	mon@0x36000	19	Clay Gigant II	Gigante Barro II
+700	mon@0x3613c	19	Clay Gigant III	Gigante Barro III
+701	mon@0x36278	19	Clay Gigant IV	Gigante Barro IV
+702	mon@0x363b4	19	Clay Gigant	Gigante de Barro
+703	mon@0x364f0	19	Clay Skeleton	Esqueleto Barro
+704	mon@0x3662c	19	Clay Skel. III	Esquel. Barro III
+705	mon@0x36768	19	Clay Skeleton IV	Esqueleto Barro IV
+706	mon@0x368a4	19	Clay Skeleton	Esqueleto Barro
+707	mon@0x369e0	19	Clay Skeleton II	Esqueleto Barro II
+708	mon@0x36b1c	19	Clay Golem	Golem de Barro
+709	mon@0x36c58	19	Clay Golem II	Golem de Barro II
+710	mon@0x36d94	19	Clay Golem III	Golem de Barro III
+711	mon@0x36ed0	19	Clay Golem IV	Golem de Barro IV
+712	mon@0x3700c	19	Clay Golem	Golem de Barro
+713	mon@0x37148	19	Clay Bird	Ave de Barro
+714	mon@0x37284	19	Clay Bird II	Ave de Barro II
+715	mon@0x373c0	19	Clay Bird III	Ave de Barro III
+716	mon@0x374fc	19	Clay Gorgona	Górgona de Barro
+717	mon@0x37638	19	Clay Gorgona II	Górgona Barro II
+718	mon@0x37774	19	Clay Gorgona III	Górgona Barro III
+719	mon@0x378b0	19	Clay Gorgona	Górgona de Barro
+720	mon@0x379ec	19	Clay Grecian	Grego de Barro
+721	mon@0x37b28	19	Clay Grecian II	Grego de Barro II
+722	mon@0x37c64	19	Clay Grecian III	Grego de Barro III
+723	mon@0x37da0	19	Clay Debolos	Debolos de Barro
+724	mon@0x37edc	19	Clay Debolos II	Debolos Barro II
+725	mon@0x38018	19	Clay Debolos III	Debolos Barro III
+726	mon@0x38154	19	Clay Persian	Persa de Barro
+727	mon@0x38290	19	Clay Persian II	Persa de Barro II
+728	mon@0x383cc	19	Clay Persian III	Persa de Barro III
+729	mon@0x38508	19	Clay Persian IV	Persa de Barro IV
+734	mon@0x38b34	19	Clay Gryph	Grifo de Barro
+735	mon@0x38c70	19	Clay Gryph II	Grifo de Barro II
+736	mon@0x38dac	19	Clay Gryph III	Grifo de Barro III
+737	mon@0x38ee8	19	Clay Tortea	Tortea de Barro
+738	mon@0x39024	19	Clay Tortea II	Tortea de Barro II
+739	mon@0x39160	19	Clay Tortea III	Tortea Barro III
+740	mon@0x3929c	19	Clay Axion	Axion de Barro
+741	mon@0x393d8	19	Clay Cyclops II	Ciclope Barro II
+742	mon@0x39514	19	Clay Cyclops	Ciclope de Barro
+743	mon@0x39650	19	Clay Cyclops	Ciclope de Barro
+744	mon@0x3978c	19	Clay Cyclops	Ciclope de Barro
+745	mon@0x398c8	19	Clay Chthon	Chthon de Barro
+746	mon@0x39a04	19	Clay Chthon	Chthon de Barro
+747	mon@0x39b40	19	Clay Chthon	Chthon de Barro
+748	mon@0x39c7c	19	Clay Chthon	Chthon de Barro
+749	mon@0x39db8	19	Clay Chthon	Chthon de Barro
+750	mon@0x39ef4	19	Clay Chthon	Chthon de Barro
+751	mon@0x3a030	19	Clay Erinyes	Erínia de Barro
+752	mon@0x3a16c	19	Clay Erinyes II	Erínia de Barro II
+753	mon@0x3a2a8	19	Clay Erinyes	Erínia de Barro
+754	mon@0x3a3e4	19	Clay Erinyes	Erínia de Barro
+755	mon@0x3a520	19	Clay Erinyes	Erínia de Barro
+756	mon@0x3a65c	19	Clay Anemoi	Anemoi de Barro
+757	mon@0x3a798	19	Clay Anemoi	Anemoi de Barro
+758	mon@0x3a8d4	19	Clay Anemoi	Anemoi de Barro
+759	mon@0x3aa10	19	Clay Anemoi	Anemoi de Barro
+760	mon@0x3ab4c	19	Clay Anemoi	Anemoi de Barro
+761	mon@0x3ac88	19	Clay Thelema	Thelema de Barro
+762	mon@0x3adc4	19	Clay Thelema II	Thelema Barro II
+763	mon@0x3af00	19	Clay Thelema III	Thelema Barro III
+764	mon@0x3b03c	19	Clay Thelema	Thelema de Barro
+766	mon@0x3b2b4	19	Clay Axion II	Axion de Barro II
+767	mon@0x3b3f0	19	Clay Axion III	Axion de Barro III
+769	mon@0x3b668	19	Clay Axion IV	Axion de Barro IV
+770	mon@0x3b7a4	19	Clay Dracus	Draco de Barro
+771	mon@0x3b8e0	19	Clay Dracus II	Draco de Barro II
+772	mon@0x3ba1c	19	Clay Dracus III	Draco de Barro III
+773	mon@0x3bb58	19	Clay Dracus IV	Draco de Barro IV
+774	mon@0x3bc94	19	Clay Hecaton	Hecaton de Barro
+775	mon@0x3bdd0	19	Clay G Zombie	Zumbi G de Barro
+776	mon@0x3bf0c	19	Clay T Zombie	Zumbi T de Barro
+777	mon@0x3c048	19	Clay G Zombie II	Zumbi G Barro II
+778	mon@0x3c184	19	Clay T Zombie II	Zumbi T Barro II
+779	mon@0x3c2c0	19	Clay Persian	Persa de Barro
+780	mon@0x3c3fc	19	Clay Mystic	Místico de Barro
+781	mon@0x3c538	19	Clay Thief	Ladrão de Barro
+782	mon@0x3c674	19	Clay Lion II	Leão de Barro II
+783	mon@0x3c7b0	19	Clay Grecian IV	Grego de Barro IV
+784	mon@0x3c8ec	19	Clay Kraken III	Kraken Barro III
+785	mon@0x3ca28	19	Clay Kraken	Kraken de Barro
+786	mon@0x3cb64	19	Clay Flower	Flor de Barro
+787	mon@0x3cca0	19	Clay Gorgona	Górgona de Barro
+788	mon@0x3cddc	19	Clay Skeleton	Esqueleto Barro
+789	mon@0x3cf18	19	Clay Chariot	Carruagem Barro
+790	mon@0x3d054	19	Clay Centaur	Centauro de Barro
+791	mon@0x3d190	19	Clay Centaur	Centauro de Barro
+792	mon@0x3d2cc	19	Clay Lion	Leão de Barro
+793	mon@0x3d408	19	Clay Erinyes III	Erínia Barro III
+794	mon@0x3d544	19	Clay Tortea IV	Tortea Barro IV
+798	mon@0x3da34	19	Clay Grecian	Grego de Barro
+844	mon@0x412fc	19	Clay Snake II	Cobra de Barro II
+862	mon@0x42934	19	Clay Cyclops II	Ciclope Barro II
+865	mon@0x42ce8	19	Clay Hecaton	Hecaton de Barro
+866	mon@0x42e24	19	Clay Hecaton	Hecaton de Barro
+867	mon@0x42f60	19	Clay Hecaton	Hecaton de Barro
+868	mon@0x4309c	19	Clay Hecaton	Hecaton de Barro
+873	mon@0x436c8	19	Clay Effigy	Efígie de Barro
+874	mon@0x43804	19	Clay Trojan	Troiano de Barro
+876	mon@0x43a7c	19	Clay R Zombie	Zumbi R de Barro
+877	mon@0x43bb8	19	Clay Effigy II	Efígie de Barro II
+878	mon@0x43cf4	19	Clay Effigy III	Efígie de Barro III

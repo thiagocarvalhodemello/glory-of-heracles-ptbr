@@ -1,0 +1,16 @@
+# ROMs originais e compiladas (não versionar binários proprietários)
+*.nds
+*.sav
+*.dsv
+
+# Artefatos temporários e build
+build/
+tmp/
+__pycache__/
+*.pyc
+*.pyo
+
+# Pacotes distribuíveis gerados
+dist/*.zip
+dist/*.zip.*
+dist/*.xdelta

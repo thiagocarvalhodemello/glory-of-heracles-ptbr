@@ -1,0 +1,115 @@
+==============================================================
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v1.0]
+  Traduções: TheNobre
+==============================================================
+
+1. RESUMO GERAL
+--------------------------------------------------------------
+  Total de entradas de texto : 16.529 / 16.529 (100,0%)
+  Erros de validação TSV     : 0
+  Verificação de integridade : 100% aprovada (round-trip exato)
+  Patch .xdelta              : gerado e verificado byte a byte
+
+2. DETALHAMENTO DOS TEXTOS TRADUZIDOS
+--------------------------------------------------------------
+  Arquivo no jogo                Tabela TSV                  Entradas   Status
+  -------------------------------------------------------------------------------
+  data/scripts/SCEDIC.eng        translations/scedic.tsv       12.736   100,0%
+    (Todos os diálogos da história, NPCs, cutscenes, tutoriais,
+     lojas, descrições de eventos, minigames de reforço e cenas)
+
+  data/serene/itemdata.eng       translations/itemdata.tsv      1.143   100,0%
+    (Nomes e descrições de todos os itens, armas, armaduras,
+     acessórios e consumíveis; pool final = 39.266 bytes <= 65.535)
+
+  ARM9 (tabela de ponteiros)     translations/arm9_ptrs.tsv     1.076   100,0%
+    (Menus de batalha, comandos, descrições de magias/habilidades/
+     passivas, mensagens de sistema, logs de combate, opções e IA)
+
+  data/serene/monsdata_e.bin     translations/monsdata.tsv        659   100,0%
+    (Nomes de todos os monstros e chefes do jogo)
+
+  data/flash/DataDictionary.eng  translations/datadictionary.tsv  451   100,0%
+    (Glossário / Enciclopédia completa de personagens, locais e lore)
+
+  ARM9 (tabela de locais)        translations/arm9_locations.tsv  275   100,0%
+    (Nomes de cidades, masmorras, áreas e mapa-múndi)
+
+  data/flash/staffroll.eng       translations/staffroll.tsv       189   100,0%
+    (Cargos e seções dos créditos finais, mantendo nomes da equipe)
+
+3. FONTE E ACENTUAÇÃO PT-BR
+--------------------------------------------------------------
+  - Fonte 8x12 do executável ARM9 (offset 0x0F35AC, RAM 0x020F35AC):
+    * O jogo já possuía suporte a caracteres de 1 byte na faixa
+      0xA0..0xDF (verificado via disassembly de 0x020A2FF0 e
+      0x020A5658) com passo fixo compacto de 6 pixels (glifo 5px +
+      1px de espaçamento), garantindo leitura natural sem espaços
+      largos entre letras.
+    * Mapeados todos os acentos PT-BR já existentes na fonte
+      (Â À Á Ê É Í Ô Ó Ú Ç º ª â à á ê é í ô ó ú ç) e desenhados
+      4 novos glifos no mesmo padrão visual e linha de base nos
+      slots livres 0xB9..0xBC: Ã, Õ, ã, õ.
+
+4. GRÁFICOS, CRÉDITOS E BANNER DS
+--------------------------------------------------------------
+  - data/tittle/copy.cgb (208x16, 4bpp):
+    * Mantido o copyright original na linha superior e adicionado o
+      crédito "Traduções: TheNobre" na linha inferior, abaixo dos
+      botões do menu (sem sobreposição com ou sem save).
+  - data/tittle/tittle_v2.e.LOB (botões do menu inicial, 4bpp OAM):
+    * Redesenhados no estilo original (fonte branca em negrito com
+      contorno preto sobre o gradiente original dos botões):
+        New Game    -> Novo Jogo
+        Continue    -> Continuar
+        Extras      -> Extras
+        New Game +  -> Novo Jogo +
+        Survival    -> Sobrevivência
+        Collection  -> Coleção
+        Back        -> Voltar
+        Records     -> Recordes
+  - data/eros/gameover.bin (256x192, 8bpp):
+    * Redesenhado "GAME OVER" -> "FIM DE JOGO" na mesma tipografia
+      Papyrus estilizada e paleta original, preservando integralmente
+      a arte da espada abaixo.
+  - Banner do Nintendo DS (rom.iconBanner):
+    * Ícone original 32x32 preservado; títulos nos 6 idiomas
+      atualizados para:
+        Glory of Heracles
+        Tradução: PT-BR
+        Traduções: TheNobre
+    * CRC-16 do banner recalculado e validado (0x59DF).
+
+5. O QUE PERMANECEU NO ORIGINAL (E POR QUÊ)
+--------------------------------------------------------------
+  - Nomes próprios de personagens, divindades e termos específicos
+    (Heracles, Axios, Leucos, Eris, Achilles, Patroclus, Eudorus,
+    Prometheus, Gazuth, Typhon, Piazza, Daedalus, Crasis, Taphus etc.):
+    mantidos conforme solicitado.
+  - Logo principal "GLORY OF HERACLES" (data/tittle/ttl_nuki_01_16c.cgb):
+    mantido como título original do jogo.
+  - Vídeo de abertura (data/eros/op250_s13_ad.mods):
+    animação instrumental Mobiclip sem diálogos falados ou legendas.
+  - Créditos de nomes pessoais da equipe original em staffroll.eng
+    e algumas strings internas de debug do desenvolvedor no ARM9
+    (ex.: "Field Map Viewer", "Battle Monitor V.0.4") e 4 registros
+    não utilizados em japonês de itemdata.eng (561.0–562.1) foram
+    preservados por segurança estrutural.
+  - Gráficos secundários de interface que não possuem palavras em
+    inglês ou cujo texto já vem dinamicamente do ARM9 (como os botões
+    ATACAR, MAGIA, HABIL., FUGIR, ESPERA) já aparecem traduzidos via
+    arm9_ptrs.tsv.
+
+6. VERIFICAÇÕES EXECUTADAS
+--------------------------------------------------------------
+  - Validação de todos os 7 arquivos TSV (tools/validate_tsv.py):
+    16.529/16.529 traduzidos, 0 erros de codificação, 0 estouros de
+    max_bytes e 0 divergências de códigos de controle.
+  - Teste de round-trip bit-a-bit idêntico dos empacotadores de
+    SCEDIC.eng, itemdata.eng, DataDictionary.eng e staffroll.eng.
+  - Verificação completa da ROM final (tools/verify_rom.py):
+    100% de aprovação em todas as tabelas, ponteiros ARM9, glifos
+    da fonte, gráficos e CRC-16 do banner DS.
+  - Teste real do patch .xdelta (aplicação sobre a ROM original e
+    comparação SHA-256 byte a byte com a ROM compilada): 100% idêntico.
+==============================================================

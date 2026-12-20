@@ -1,0 +1,190 @@
+id	context	max_bytes	original	translation
+4.0	staff_s0		Director	Diretor
+5.0	staff_s0		Toshinobu Kondo	Toshinobu Kondo
+9.0	staff_s0		Assistant Director	Diretor Assistente
+10.0	staff_s0		Koichi<B:81><B:9A>Mitsuboshi	Koichi<B:81><B:9A>Mitsuboshi
+14.0	staff_s0		Scenario Writing/Scenario Supervisor	Roteiro/Supervisão de Roteiro
+15.0	staff_s0		Kazushige Nojima	Kazushige Nojima
+18.0	staff_s0		Scenario Assistants	Assistentes de Roteiro
+19.0	staff_s0		Mafumi Kitahara	Mafumi Kitahara
+20.0	staff_s0		Suzuki Koichi	Suzuki Koichi
+21.0	staff_s0		Manami Miura	Manami Miura
+25.0	staff_s0		Program Director	Diretor de Programação
+26.0	staff_s0		Mitsuru Saito	Mitsuru Saito
+29.0	staff_s0		Programming	Programação
+30.0	staff_s0		Toyotaka Fukushi	Toyotaka Fukushi
+31.0	staff_s0		Toshio Obata	Toshio Obata
+32.0	staff_s0		Kazunori Izumihara	Kazunori Izumihara
+35.0	staff_s0		Tool Programming	Programação de Ferramentas
+36.0	staff_s0		Toshiaki Tsugane	Toshiaki Tsugane
+37.0	staff_s0		Toyotaka Fukushi	Toyotaka Fukushi
+38.0	staff_s0		Kanta Watanabe	Kanta Watanabe
+39.0	staff_s0		Akitoshi Nakauchi	Akitoshi Nakauchi
+40.0	staff_s0		Koji Nakajima	Koji Nakajima
+44.0	staff_s0		Concept Design	Design Conceitual
+45.0	staff_s0		Toshinobu Kondo	Toshinobu Kondo
+48.0	staff_s0		Character Design	Design de Personagens
+49.0	staff_s0		Han	Han
+52.0	staff_s0		Image Illustration	Ilustração Conceitual
+53.0	staff_s0		Yoshio Sugiura 	Yoshio Sugiura 
+56.0	staff_s0		Design	Design
+57.0	staff_s0		Hisanori Saito	Hisanori Saito
+58.0	staff_s0		Kengo Kimura	Kengo Kimura
+59.0	staff_s0		Satoru Higashida	Satoru Higashida
+60.0	staff_s0		K5	K5
+61.0	staff_s0		Shusaku Kondo	Shusaku Kondo
+62.0	staff_s0		Masayasu Hirotomi	Masayasu Hirotomi
+63.0	staff_s0		Yuka Nakazawa	Yuka Nakazawa
+66.0	staff_s0		Character Art	Arte de Personagens
+67.0	staff_s0		Fuyu Oobayashi	Fuyu Oobayashi
+68.0	staff_s0		Yukiko Tajima	Yukiko Tajima
+69.0	staff_s0		Megumi Onozato	Megumi Onozato
+70.0	staff_s0		Akira Horiuchi	Akira Horiuchi
+71.0	staff_s0		Masahiro Miura	Masahiro Miura
+72.0	staff_s0		Yosuke Futami	Yosuke Futami
+73.0	staff_s0		Hiroteru Oyama	Hiroteru Oyama
+74.0	staff_s0		Miyako Aoki	Miyako Aoki
+75.0	staff_s0		Ami Saito	Ami Saito
+79.0	staff_s0		Sprite Animation Director	Diretor de Animação de Sprites
+80.0	staff_s0		Han	Han
+83.0	staff_s0		Sprite Animation	Animação de Sprites
+84.0	staff_s0		Fuyu Oobayashi	Fuyu Oobayashi
+85.0	staff_s0		Yukiko Tajima	Yukiko Tajima
+86.0	staff_s0		Megumi Onozato	Megumi Onozato
+90.0	staff_s0		Background Art	Arte de Cenários
+91.0	staff_s0		Hisanori Saito	Hisanori Saito
+92.0	staff_s0		Kengo Kimura	Kengo Kimura
+93.0	staff_s0		Ayako Kishimoto	Ayako Kishimoto
+94.0	staff_s0		Chung Eun-Hye	Chung Eun-Hye
+95.0	staff_s0		Mika Norizuki	Mika Norizuki
+96.0	staff_s0		Yuichi Koyama	Yuichi Koyama
+97.0	staff_s0		Yuka Fujishiro	Yuka Fujishiro
+98.0	staff_s0		Tomo Ijima	Tomo Ijima
+99.0	staff_s0		Masayuki Shinpo	Masayuki Shinpo
+103.0	staff_s0		Visual Effects	Efeitos Visuais
+104.0	staff_s0		Hisanori Saito	Hisanori Saito
+108.0	staff_s0		2D Graphics	Gráficos 2D
+109.0	staff_s0		Satoru Higashida	Satoru Higashida
+113.0	staff_s0		Cutscene Design	Design de Cenas
+114.0	staff_s0		Toshinobu Kondo	Toshinobu Kondo
+117.0	staff_s0		Cutscene Director	Diretor de Cenas
+118.0	staff_s0		Koichi<B:81><B:9A>Mitsuboshi	Koichi<B:81><B:9A>Mitsuboshi
+121.0	staff_s0		Cutscenes	Cenas
+122.0	staff_s0		Megumi Onozato	Megumi Onozato
+123.0	staff_s0		Ayako Kishimoto	Ayako Kishimoto
+124.0	staff_s0		K5	K5
+125.0	staff_s0		Chung Eun-Hye	Chung Eun-Hye
+126.0	staff_s0		Mika Norizuki	Mika Norizuki
+127.0	staff_s0		Masayasu Hirotomi	Masayasu Hirotomi
+128.0	staff_s0		Yuka Nakazawa	Yuka Nakazawa
+131.0	staff_s0		Script Coding	Programação de Script
+132.0	staff_s0		Koji Nakajima	Koji Nakajima
+136.0	staff_s0		Planning	Planejamento
+137.0	staff_s0		Han	Han
+138.0	staff_s0		Yoshihiro Yamagishi	Yoshihiro Yamagishi
+139.0	staff_s0		Tetsuya Yokoo	Tetsuya Yokoo
+140.0	staff_s0		Takashi Takezawa	Takashi Takezawa
+143.0	staff_s0		Assistants	Assistentes
+144.0	staff_s0		Kyoko Honda	Kyoko Honda
+145.0	staff_s0		Takuya Ishimoto	Takuya Ishimoto
+146.0	staff_s0		Kohei Kariya	Kohei Kariya
+147.0	staff_s0		Shuhei Ito	Shuhei Ito
+148.0	staff_s0		Kenshiro Fuji	Kenshiro Fuji
+152.0	staff_s0		Sound Director	Diretor de Som
+153.0	staff_s0		Hiroaki Yoshida	Hiroaki Yoshida
+156.0	staff_s0		Music Composition	Composição Musical
+157.0	staff_s0		Yoshitaka Hirota	Yoshitaka Hirota
+158.0	staff_s0		Yuichi Kanno	Yuichi Kanno
+161.0	staff_s0		Sound/Sound Effects	Som/Efeitos Sonoros
+162.0	staff_s0		Shinji Tachikawa	Shinji Tachikawa
+165.0	staff_s0		Sound Assistants	Assistentes de Som
+166.0	staff_s0		Megumi Onozato	Megumi Onozato
+167.0	staff_s0		Akitoshi Nakauchi	Akitoshi Nakauchi
+172.0	staff_s0		Animation Director	Diretor de Animação
+173.0	staff_s0		Shigeru Ueda	Shigeru Ueda
+176.0	staff_s0		Animation Art Director	Diretor de Arte de Animação
+177.0	staff_s0		Shinichi Yamaoka	Shinichi Yamaoka
+180.0	staff_s0		Key Animation	Animação-Chave
+181.0	staff_s0		Meiju Maeda	Meiju Maeda
+182.0	staff_s0		Takuya Matsumura	Takuya Matsumura
+183.0	staff_s0		Sunao Chikaoka	Sunao Chikaoka
+184.0	staff_s0		Katsuhiko Kitada	Katsuhiko Kitada
+185.0	staff_s0		Akiko Obora 	Akiko Obora 
+186.0	staff_s0		Hisako Tsurukubo	Hisako Tsurukubo
+187.0	staff_s0		Koichi Kikuta	Koichi Kikuta
+190.0	staff_s0		In-Between Animation	Animação Intermediária
+191.0	staff_s0		XEBEC	XEBEC
+192.0	staff_s0		XEBEC M2	XEBEC M2
+193.0	staff_s0		Asahi Production	Asahi Production
+194.0	staff_s0		Gallop	Gallop
+195.0	staff_s0		Plum	Plum
+198.0	staff_s0		Animation Painting	Pintura de Animação
+199.0	staff_s0		Asahi Production	Asahi Production
+200.0	staff_s0		K Production	K Production
+201.0	staff_s0		Triple A	Triple A
+204.0	staff_s0		Animation Color Styling/Check	Estilo/Revisão de Cores de Animação
+205.0	staff_s0		Mitsuko Sekimoto	Mitsuko Sekimoto
+208.0	staff_s0		Animation Backgrounds	Cenários de Animação
+209.0	staff_s0		KLAS	KLAS
+212.0	staff_s0		Animation Composition	Composição de Animação
+213.0	staff_s0		XEBEC	XEBEC
+216.0	staff_s0		Animation Editing	Edição de Animação
+217.0	staff_s0		Production I.G.	Production I.G.
+220.0	staff_s0		Animation Coordinator	Coordenador de Animação
+221.0	staff_s0		Ayumi Obara	Ayumi Obara
+224.0	staff_s0		Animation Production Studio	Estúdio de Produção de Animação
+225.0	staff_s0		XEBEC	XEBEC
+231.0	staff_s0		Artwork	Arte
+232.0	staff_s0		Takashi<B:81>@Ito	Takashi<B:81>@Ito
+233.0	staff_s0		Keisuke<B:81>@Kadota	Keisuke<B:81>@Kadota
+234.0	staff_s0		Yoshinori Oda	Yoshinori Oda
+235.0	staff_s0		Yasuo Inoue	Yasuo Inoue
+239.0	staff_s0		Coordination	Coordenação
+240.0	staff_s0		Junpei Horita	Junpei Horita
+244.0	staff_s0		North American Localization	Localização Norte-Americana
+246.0	staff_s0		Localization Management	Gerência de Localização
+247.0	staff_s0		Leslie Swan	Leslie Swan
+248.0	staff_s0		Rich Amtower	Rich Amtower
+251.0	staff_s0		Localization     	Localização      
+252.0	staff_s0		8-4, Ltd.        	8-4, Ltd.        
+254.0	staff_s0		  Coordination   	  Coordenação    
+255.0	staff_s0		  John Ricciardi 	  John Ricciardi 
+256.0	staff_s0		  Hiroko Minamoto	  Hiroko Minamoto
+257.0	staff_s0		  Mark MacDonald 	  Mark MacDonald 
+259.0	staff_s0		  Editing        	  Edição         
+260.0	staff_s0		  Crispin Boyer  	  Crispin Boyer  
+262.0	staff_s0		  Translation    	  Tradução       
+263.0	staff_s0		  Nathaniel Guy  	  Nathaniel Guy  
+264.0	staff_s0		  Brian Gray     	  Brian Gray     
+265.0	staff_s0		  D. Scott Miller	  D. Scott Miller
+266.0	staff_s0		  Mark Reichwein 	  Mark Reichwein 
+268.0	staff_s0		Special Thanks	Agradecimentos Especiais
+269.0	staff_s0		Megumi Konishi	Megumi Konishi
+270.0	staff_s0		Akari Konuma	Akari Konuma
+271.0	staff_s0		Hayato Kisaragi	Hayato Kisaragi
+272.0	staff_s0		Keita Komiyama	Keita Komiyama
+273.0	staff_s0		Masahiro Ikuta	Masahiro Ikuta
+274.0	staff_s0		Naomi Kuwamoto	Naomi Kuwamoto
+275.0	staff_s0		Tomone Miura	Tomone Miura
+276.0	staff_s0		Tomomi Sano	Tomomi Sano
+277.0	staff_s0		Tomoyoshi Yamane 	Tomoyoshi Yamane 
+278.0	staff_s0		Yuki Tanikawa	Yuki Tanikawa
+279.0	staff_s0		Super Mario Club	Super Mario Club
+280.0	staff_s0		 	 
+281.0	staff_s0		NOA Product Testing	Testes de Produto NOA
+287.0	staff_s0		Developed By	Desenvolvido Por
+288.0	staff_s0		Paon Corporation	Paon Corporation
+289.0	staff_s0		Studio Saizensen, Ltd.	Studio Saizensen, Ltd.
+295.0	staff_s0		Assistant Producers	Produtores Assistentes
+296.0	staff_s0		Kentaro Nishimura	Kentaro Nishimura
+297.0	staff_s0		Takao Seki	Takao Seki
+300.0	staff_s0		Producers	Produtores
+301.0	staff_s0		Toshiharu Izuno	Toshiharu Izuno
+302.0	staff_s0		Rikiya Nakagawa	Rikiya Nakagawa
+305.0	staff_s0		Executive Producer	Produtor Executivo
+306.0	staff_s0		Satoru Iwata	Satoru Iwata
+314.0	staff_s0		 	 
+315.0	staff_s0		All Rights, including	Todos os direitos, incluindo
+316.0	staff_s0		the copyrights of Game, 	os direitos autorais de Jogo, 
+317.0	staff_s0		Scenario, Music and Program, 	Roteiro, Música e Programa, 
+318.0	staff_s0		reserved by NINTENDO and PAON.	reservados à NINTENDO e PAON.

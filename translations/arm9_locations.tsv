@@ -1,0 +1,276 @@
+id	context	max_bytes	original	translation
+0	loc@0xf76bc	31	Temple of Poseidon	Templo de Poseidon
+1	loc@0xf76e0	31	Temple of Poseidon: Inside	Templo de Poseidon: Interior
+2	loc@0xf7704	31	Temple of Hermes	Templo de Hermes
+3	loc@0xf7728	31	Temple of Hermes: Inside	Templo de Hermes: Interior
+4	loc@0xf774c	31	Temple of Demeter	Templo de Demeter
+5	loc@0xf7770	31	Temple of Demeter: Inside	Templo de Demeter: Interior
+6	loc@0xf7794	31	Temple of Zeus	Templo de Zeus
+7	loc@0xf77b8	31	Temple of Zeus: Inside	Templo de Zeus: Interior
+8	loc@0xf77dc	31	Temple of Ares	Templo de Ares
+9	loc@0xf7800	31	Temple of Ares: Inside	Templo de Ares: Interior
+10	loc@0xf7824	31	Temple of Aphrodite	Templo de Aphrodite
+11	loc@0xf7848	31	Temple of Aphrodite: Inside	Templo de Aphrodite: Interior
+12	loc@0xf786c	31	Temple of Artemis	Templo de Artemis
+13	loc@0xf7890	31	Temple of Artemis: Inside	Templo de Artemis: Interior
+14	loc@0xf78b4	31	Temple of Dionysus	Templo de Dionysus
+15	loc@0xf78d8	31	Temple of Dionysus: Inside	Templo de Dionysus: Interior
+16	loc@0xf78fc	31	Forest	Floresta
+17	loc@0xf7920	31	The Doubtwood: North	Bosque Doubtwood: Norte
+18	loc@0xf7944	31	The Doubtwood: West	Bosque Doubtwood: Oeste
+19	loc@0xf7968	31	The Doubtwood: South	Bosque Doubtwood: Sul
+20	loc@0xf798c	31	Forest Hamlet	Vila da Floresta
+21	loc@0xf79b0	31	(Camping)	(Acampamento)
+22	loc@0xf79d4	31	Prairie	Pradaria
+23	loc@0xf79f8	31	Field of Warriors	Campo dos Guerreiros
+24	loc@0xf7a1c	31	Field of Warriors	Campo dos Guerreiros
+25	loc@0xf7a40	31	Checkpoint	Posto de Controle
+26	loc@0xf7a64	31	Checkpoint	Posto de Controle
+27	loc@0xf7a88	31	Prairie	Pradaria
+28	loc@0xf7aac	31	Prairie	Pradaria
+29	loc@0xf7ad0	31	Prairie	Pradaria
+30	loc@0xf7af4	31	Cave	Caverna
+31	loc@0xf7b18	31	Prairie	Pradaria
+32	loc@0xf7b3c	31	Prairie	Pradaria
+33	loc@0xf7b60	31	Cnossus: In Town	Cnossus: Na Cidade
+34	loc@0xf7b84	31	Cnossus: Beach	Cnossus: Praia
+35	loc@0xf7ba8	31	Cnossus: Beach	Cnossus: Praia
+36	loc@0xf7bcc	31	Dream	Sonho
+37	loc@0xf7bf0	31	At Sea	No Mar
+38	loc@0xf7c14	31	At Sea	No Mar
+39	loc@0xf7c38	31	Below Deck	Abaixo do Convés
+40	loc@0xf7c5c	31	Laconia: In Town	Laconia: Na Cidade
+41	loc@0xf7c80	31	Laconia: Beach	Laconia: Praia
+42	loc@0xf7ca4	31	Laconia: Beach	Laconia: Praia
+43	loc@0xf7cc8	31	Laconia: Beach	Laconia: Praia
+44	loc@0xf7cec	31	Abandoned Mine: Entrance	Mina Abandonada: Entrada
+45	loc@0xf7d10	31	Abandoned Mine: B1	Mina Abandonada: S1
+46	loc@0xf7d34	31	Abandoned Mine: B2	Mina Abandonada: S2
+47	loc@0xf7d58	31	Abandoned Mine: B2	Mina Abandonada: S2
+48	loc@0xf7d7c	31	Abandoned Mine: B2	Mina Abandonada: S2
+49	loc@0xf7da0	31	Abandoned Mine: B2	Mina Abandonada: S2
+50	loc@0xf7dc4	31	Abandoned Mine: B3	Mina Abandonada: S3
+51	loc@0xf7de8	31	Sparta: North	Sparta: Norte
+52	loc@0xf7e0c	31	Sparta: South	Sparta: Sul
+53	loc@0xf7e30	31	Sparta Castle	Castelo de Sparta
+54	loc@0xf7e54	31	Sparta: Temple of Hera	Sparta: Templo de Hera
+55	loc@0xf7e78	31	Temple of Hera: Inside	Templo de Hera: Interior
+56	loc@0xf7e9c	31	Sparta: Beach	Sparta: Praia
+57	loc@0xf7ec0	31	Sparta: Beach	Sparta: Praia
+58	loc@0xf7ee4	31	Prison: Entrance	Prisão: Entrada
+59	loc@0xf7f08	31	Execution Pit: B2	Fosso de Execução: S2
+60	loc@0xf7f2c	31	Execution Pit: B1	Fosso de Execução: S1
+61	loc@0xf7f50	31	Execution Pit: B1	Fosso de Execução: S1
+62	loc@0xf7f74	31	Prison	Prisão
+63	loc@0xf7f98	31	Execution Pit: Stairs	Fosso de Execução: Escadas
+64	loc@0xf7fbc	31	Collapsed Taphus	Taphus Desabado
+65	loc@0xf7fe0	31	Collapsed Taphus: Small Room	Taphus Desabado: Sala Pequena
+66	loc@0xf8004	31	Collapsed Taphus: Small Room	Taphus Desabado: Sala Pequena
+67	loc@0xf8028	31	Collapsed Taphus: B1	Taphus Desabado: S1
+68	loc@0xf804c	31	Collapsed Taphus: B2	Taphus Desabado: S2
+69	loc@0xf8070	31	Collapsed Taphus: B3	Taphus Desabado: S3
+70	loc@0xf8094	31	Collapsed Taphus: B4	Taphus Desabado: S4
+71	loc@0xf80b8	31	Collapsed Taphus: B5	Taphus Desabado: S5
+72	loc@0xf80dc	31	Immortal Field	Campo Imortal
+73	loc@0xf8100	31	Tower of Eld	Torre de Eld
+74	loc@0xf8124	31	Tower of Eld: Floor 1	Torre de Eld: 1º Andar
+75	loc@0xf8148	31	Tower of Eld: Floor 2	Torre de Eld: 2º Andar
+76	loc@0xf816c	31	Tower of Eld: Floor 3	Torre de Eld: 3º Andar
+77	loc@0xf8190	31	Tower of Eld: Floor 4	Torre de Eld: 4º Andar
+78	loc@0xf81b4	31	Tower of Eld: Floor 5	Torre de Eld: 5º Andar
+79	loc@0xf81d8	31	Tower of Eld: Floor 6	Torre de Eld: 6º Andar
+80	loc@0xf81fc	31	Tower of Eld: Floor 7	Torre de Eld: 7º Andar
+81	loc@0xf8220	31	Mycenae: South	Mycenae: Sul
+82	loc@0xf8244	31	Mycenae Castle	Castelo de Mycenae
+83	loc@0xf8268	31	Mycenae: North	Mycenae: Norte
+84	loc@0xf828c	31	Thessaly: In Town	Thessaly: Na Cidade
+85	loc@0xf82b0	31	Heaven's Haven	Refúgio Celestial
+86	loc@0xf82d4	31	Heaven's Haven	Refúgio Celestial
+87	loc@0xf82f8	31	Heaven's Gate	Portão Celestial
+88	loc@0xf831c	31	Gate of Heroes	Portão dos Heróis
+89	loc@0xf8340	31	Hall of the Heavens	Salão dos Céus
+90	loc@0xf8364	31	Hall of Heroes	Salão dos Heróis
+91	loc@0xf8388	31	Path to Heaven	Caminho ao Céu
+92	loc@0xf83ac	31	Path to Heaven: Inside Temple	Caminho ao Céu: No Templo
+93	loc@0xf83d0	31	Driscus: In Town	Driscus: Na Cidade
+94	loc@0xf83f4	31	Nestor's Base: B1	Base de Nestor: S1
+95	loc@0xf8418	31	Nestor's Base: B2	Base de Nestor: S2
+96	loc@0xf843c	31	Prairie	Pradaria
+97	loc@0xf8460	31	Field	Campo
+98	loc@0xf8484	31	Inside Trojan Horse: Bridge	No Cavalo de Troy: Ponte
+99	loc@0xf84a8	31	Inside Trojan Horse: Cabin	No Cavalo de Troy: Cabine
+100	loc@0xf84cc	31	Field	Campo
+101	loc@0xf84f0	31	Thrace	Thrace
+102	loc@0xf8514	31	Thrace	Thrace
+103	loc@0xf8538	31	Thrace	Thrace
+104	loc@0xf855c	31	Troy: Castle Gate	Troy: Portão do Castelo
+105	loc@0xf8580	31	Troy: Castle Gate	Troy: Portão do Castelo
+106	loc@0xf85a4	31	Troy: Castle Gate	Troy: Portão do Castelo
+107	loc@0xf85c8	31	Troy Castle	Castelo de Troy
+108	loc@0xf85ec	31	Temple of Apollo	Templo de Apollo
+109	loc@0xf8610	31	Temple of Apollo: Inside	Templo de Apollo: Interior
+110	loc@0xf8634	31	Troy: In Town	Troy: Na Cidade
+111	loc@0xf8658	31	Troy: In Town	Troy: Na Cidade
+112	loc@0xf867c	31	Troy: In Town	Troy: Na Cidade
+113	loc@0xf86a0	31	Troy: In Town	Troy: Na Cidade
+114	loc@0xf86c4	31	Troy Castle: Inside	Castelo de Troy: Interior
+115	loc@0xf86e8	31	Troy Castle: North Alcove	Castelo de Troy: Alcova Norte
+116	loc@0xf870c	31	Troy Castle: South Alcove	Castelo de Troy: Alcova Sul
+117	loc@0xf8730	31	Troy Castle: Receiving Room	Castelo de Troy: Recepção
+118	loc@0xf8754	31	Troy Castle: Basement Lab	Castelo de Troy: Lab. Subsolo
+119	loc@0xf8778	31	Troy Castle: North Tower	Castelo de Troy: Torre Norte
+120	loc@0xf879c	31	Troy Castle: Underground Route	Castelo de Troy: Subterrâneo
+121	loc@0xf87c0	31	Troy Castle: Underground Route	Castelo de Troy: Subterrâneo
+122	loc@0xf87e4	31	Troy Castle: South Tower	Castelo de Troy: Torre Sul
+123	loc@0xf8808	31	Troy Castle Lab: Back Room	Lab. de Troy: Sala dos Fundos
+124	loc@0xf882c	31	Miletus: In Town	Miletus: Na Cidade
+125	loc@0xf8850	31	Miletus: Port	Miletus: Porto
+126	loc@0xf8874	31	Miletus: Port	Miletus: Porto
+127	loc@0xf8898	31	Small Cliff	Penhasco Pequeno
+128	loc@0xf88bc	31	Dagat Pirate Ship: Hold	Navio Pirata Dagat: Porão
+129	loc@0xf88e0	31	At Sea	No Mar
+130	loc@0xf8904	31	Cyprus: Cliff	Cyprus: Penhasco
+131	loc@0xf8928	31	Temple of Oceanus	Templo de Oceanus
+132	loc@0xf894c	31	Temple of Oceanus: Inside	Templo de Oceanus: Interior
+133	loc@0xf8970	31	Cyprus	Cyprus
+134	loc@0xf8994	31	Athens: East	Athens: Leste
+135	loc@0xf89b8	31	Athens: West	Athens: Oeste
+136	loc@0xf89dc	31	Athens Castle	Castelo de Athens
+137	loc@0xf8a00	31	Athens Castle: Inside	Castelo de Athens: Interior
+138	loc@0xf8a24	31	Athens Castle: Barracks	Castelo de Athens: Quartel
+139	loc@0xf8a48	31	Athens Castle: Warehouse	Castelo de Athens: Armazém
+140	loc@0xf8a6c	31	Athens Castle: Receiving Room	Castelo de Athens: Recepção
+141	loc@0xf8a90	31	Athens Castle: Receiving Room	Castelo de Athens: Recepção
+142	loc@0xf8ab4	31	Athens: Temple of Athena	Athens: Templo de Athena
+143	loc@0xf8ad8	31	Temple of Athena: Inside	Templo de Athena: Interior
+144	loc@0xf8afc	31	Athens: Port	Athens: Porto
+145	loc@0xf8b20	31	Athens: Port	Athens: Porto
+146	loc@0xf8b44	31	Athens Castle: B1	Castelo de Athens: S1
+147	loc@0xf8b68	31	Athens Castle: B2	Castelo de Athens: S2
+148	loc@0xf8b8c	31	Athens Castle: B3	Castelo de Athens: S3
+149	loc@0xf8bb0	31	Athens Castle: B4	Castelo de Athens: S4
+150	loc@0xf8bd4	31	Athens Castle: B5	Castelo de Athens: S5
+151	loc@0xf8bf8	31	Athens Castle: B6	Castelo de Athens: S6
+152	loc@0xf8c1c	31	Athens Castle: B6	Castelo de Athens: S6
+153	loc@0xf8c40	31	Byblos: In Town	Byblos: Na Cidade
+154	loc@0xf8c64	31	Byblos: Port	Byblos: Porto
+155	loc@0xf8c88	31	Desert	Deserto
+156	loc@0xf8cac	31	Byblos Taphus	Byblos Taphus
+157	loc@0xf8cd0	31	Byblos Taphus: Small Room	Byblos Taphus: Sala Pequena
+158	loc@0xf8cf4	31	Byblos Taphus: Small Room	Byblos Taphus: Sala Pequena
+159	loc@0xf8d18	31	Byblos Taphus: B1	Byblos Taphus: S1
+160	loc@0xf8d3c	31	Byblos Taphus: B2	Byblos Taphus: S2
+161	loc@0xf8d60	31	Byblos Taphus: B3	Byblos Taphus: S3
+162	loc@0xf8d84	31	Byblos Taphus: B4	Byblos Taphus: S4
+163	loc@0xf8da8	31	Byblos Taphus: B5	Byblos Taphus: S5
+164	loc@0xf8dcc	31	Byblos Taphus: Small Room	Byblos Taphus: Sala Pequena
+165	loc@0xf8df0	31	Benghazi: In Town	Benghazi: Na Cidade
+166	loc@0xf8e14	31	Benghazi: Port	Benghazi: Porto
+167	loc@0xf8e38	31	Egypt: In Town	Egypt: Na Cidade
+168	loc@0xf8e5c	31	Egypt: Port	Egypt: Porto
+169	loc@0xf8e80	31	Pyramids	Pirâmides
+170	loc@0xf8ea4	31	Egypt Taphus	Egypt Taphus
+171	loc@0xf8ec8	31	Egypt Taphus: Small Room	Egypt Taphus: Sala Pequena
+172	loc@0xf8eec	31	Egypt Taphus: Small Room	Egypt Taphus: Sala Pequena
+173	loc@0xf8f10	31	Egypt Taphus: B1	Egypt Taphus: S1
+174	loc@0xf8f34	31	Egypt Taphus: B2	Egypt Taphus: S2
+175	loc@0xf8f58	31	Egypt Taphus: B3	Egypt Taphus: S3
+176	loc@0xf8f7c	31	Egypt Taphus: B4	Egypt Taphus: S4
+177	loc@0xf8fa0	31	Egypt Taphus: B5	Egypt Taphus: S5
+178	loc@0xf8fc4	31	Egypt Taphus: Small Room	Egypt Taphus: Sala Pequena
+179	loc@0xf8fe8	31	Atlasia: In Town	Atlasia: Na Cidade
+180	loc@0xf900c	31	Atlasia: Port	Atlasia: Porto
+181	loc@0xf9030	31	Flashback: Heracles's House	Flashback: Casa de Heracles
+182	loc@0xf9054	31	In the Sky	No Céu
+183	loc@0xf9078	31	Neapolis: In Town	Neapolis: Na Cidade
+184	loc@0xf909c	31	Neapolis: In Town	Neapolis: Na Cidade
+185	loc@0xf90c0	31	Caucasus Path	Caminho de Caucasus
+186	loc@0xf90e4	31	Caucasus Path	Caminho de Caucasus
+187	loc@0xf9108	31	Caucasus Path	Caminho de Caucasus
+188	loc@0xf912c	31	Caucasus Path	Caminho de Caucasus
+189	loc@0xf9150	31	Flashback: Daedalus' House	Flashback: Casa de Daedalus
+190	loc@0xf9174	31	Caucasus Path	Caminho de Caucasus
+191	loc@0xf9198	31	Caucasus Taphus	Caucasus Taphus
+192	loc@0xf91bc	31	Caucasus Taphus: Small Room	Caucasus Taphus: Sala Pequena
+193	loc@0xf91e0	31	Caucasus Taphus: Entrance	Caucasus Taphus: Entrada
+194	loc@0xf9204	31	Caucasus Taphus: B1	Caucasus Taphus: S1
+195	loc@0xf9228	31	Caucasus Taphus: B2	Caucasus Taphus: S2
+196	loc@0xf924c	31	Caucasus Taphus: B3	Caucasus Taphus: S3
+197	loc@0xf9270	31	Caucasus Taphus: B4	Caucasus Taphus: S4
+198	loc@0xf9294	31	Caucasus Taphus: B5	Caucasus Taphus: S5
+199	loc@0xf92b8	31	Caucasus Taphus: Small Room	Caucasus Taphus: Sala Pequena
+200	loc@0xf92dc	31	Caucasus Path	Caminho de Caucasus
+201	loc@0xf9300	31	Gate of Twin Blades	Portão das Lâminas Gêmeas
+202	loc@0xf9324	31	Divine Byway	Atalho Divino
+203	loc@0xf9348	31	Divine Byway	Atalho Divino
+204	loc@0xf936c	31	Divine Byway: Exit	Atalho Divino: Saída
+205	loc@0xf9390	31	Gate of Twin Blades	Portão das Lâminas Gêmeas
+206	loc@0xf93b4	31	Rock of Prometheus	Rocha de Prometheus
+207	loc@0xf93d8	31	Caucasus Mountains: Peak	Montanhas Caucasus: Pico
+208	loc@0xf93fc	31	Rock of Prometheus	Rocha de Prometheus
+209	loc@0xf9420	31	Massalia: In Town	Massalia: Na Cidade
+210	loc@0xf9444	31	Lenz: In Town	Lenz: Na Cidade
+211	loc@0xf9468	31	Lenz: Port	Lenz: Porto
+212	loc@0xf948c	31	Trantia: North	Trantia: Norte
+213	loc@0xf94b0	31	Trantia: South	Trantia: Sul
+214	loc@0xf94d4	31	Trantia: West	Trantia: Oeste
+215	loc@0xf94f8	31	Trantia: North	Trantia: Norte
+216	loc@0xf951c	31	Trantia: South	Trantia: Sul
+217	loc@0xf9540	31	Trantia: West	Trantia: Oeste
+218	loc@0xf9564	31	Trantia Castle	Castelo de Trantia
+219	loc@0xf9588	31	Temple of Hephaestus	Templo de Hephaestus
+220	loc@0xf95ac	31	Temple of Hephaestus: Inside	Templo de Hephaestus: Interior
+221	loc@0xf95d0	31	Di-Taphus	Di-Taphus
+222	loc@0xf95f4	31	Di-Taphus: Small Room	Di-Taphus: Sala Pequena
+223	loc@0xf9618	31	Di-Taphus: Inside Entrance	Di-Taphus: Entrada Interna
+224	loc@0xf963c	31	Di-Taphus: B1	Di-Taphus: S1
+225	loc@0xf9660	31	Di-Taphus: B2	Di-Taphus: S2
+226	loc@0xf9684	31	Di-Taphus: B3	Di-Taphus: S3
+227	loc@0xf96a8	31	Di-Taphus: B4	Di-Taphus: S4
+228	loc@0xf96cc	31	Di-Taphus: Small Room	Di-Taphus: Sala Pequena
+229	loc@0xf96f0	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+230	loc@0xf9714	31	Di-Crasis	Di-Crasis
+231	loc@0xf9738	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+232	loc@0xf975c	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+233	loc@0xf9780	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+234	loc@0xf97a4	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+235	loc@0xf97c8	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+236	loc@0xf97ec	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+237	loc@0xf9810	31	Di-Crasis	Di-Crasis
+238	loc@0xf9834	31	Di-Crasis	Di-Crasis
+239	loc@0xf9858	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+240	loc@0xf987c	31	Stairs to the Underworld: B1	Escadas ao Submundo: S1
+241	loc@0xf98a0	31	Stairs to the Underworld: B2	Escadas ao Submundo: S2
+242	loc@0xf98c4	31	Stairs to the Underworld: B3	Escadas ao Submundo: S3
+243	loc@0xf98e8	31	Stairs to the Underworld: B4	Escadas ao Submundo: S4
+244	loc@0xf990c	31	Stairs to the Underworld: B5	Escadas ao Submundo: S5
+245	loc@0xf9930	31	Stairs to the Underworld: B6	Escadas ao Submundo: S6
+246	loc@0xf9954	31	Underworld	Submundo
+247	loc@0xf9978	31	Underworld	Submundo
+248	loc@0xf999c	31	Beach	Praia
+249	loc@0xf99c0	31	Sky	Céu
+250	loc@0xf99e4	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+251	loc@0xf9a08	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+252	loc@0xf9a2c	31	Byblos Taphus	Byblos Taphus
+253	loc@0xf9a50	31	Egypt Taphus	Egypt Taphus
+254	loc@0xf9a74	31	Di-Taphus	Di-Taphus
+255	loc@0xf9a98	31	Prairie	Pradaria
+256	loc@0xf9abc	31	Prairie	Pradaria
+257	loc@0xf9ae0	31	Prairie	Pradaria
+258	loc@0xf9b04	31	Prairie	Pradaria
+259	loc@0xf9b28	31	Prairie	Pradaria
+260	loc@0xf9b4c	31	Desert	Deserto
+261	loc@0xf9b70	31	Desert	Deserto
+262	loc@0xf9b94	31	Wilderness	Ermo
+263	loc@0xf9bb8	31	Prairie	Pradaria
+264	loc@0xf9bdc	31	Byblos: Beach	Byblos: Praia
+265	loc@0xf9c00	31	Isle of Sleeping Evil	Ilha do Mal Adormecido
+266	loc@0xf9c24	31	At Sea	No Mar
+267	loc@0xf9c48	31	At Sea	No Mar
+268	loc@0xf9c6c	31	Prairie	Pradaria
+269	loc@0xf9c90	31	Plain	Planície
+270	loc@0xf9cb4	31	At Sea	No Mar
+271	loc@0xf9cd8	31	At Sea	No Mar
+272	loc@0xf9cfc	31	At Sea	No Mar
+273	loc@0xf9d20	31	At Sea	No Mar
+274	loc@0xf9d44	31	In the Sky	No Céu
