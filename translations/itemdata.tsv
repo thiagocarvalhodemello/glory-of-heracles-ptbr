@@ -18,13 +18,13 @@ id	context	max_bytes	original	translation
 8.1	item_desc		The brilliant blade of this\\@talismanic sword fells all evil.	A lâmina brilhante desta\\@espada talismã abate o mal.
 9.0	item_name		Grand Sword	Espada Grandiosa
 9.1	item_desc		A sturdy but heavy sword that\\@can cleave boulders in twain.	Espada robusta e pesada que\\@parte rochedos ao meio.
-10.0	item_name		Giant's Sword	Espada de Gigante
+10.0	item_name		Giant's Sword	Espada Gigante
 10.1	item_desc		A giant's greatsword that's\\@more about gore than finesse.	Espadão de gigante focado\\@mais em brutalidade que técnica.
 11.0	item_name		Falcata	Falcata
 11.1	item_desc		A long, curved sword that's a\\@favorite among mercenaries.	Espada longa e curva, muito\\@popular entre mercenários.
 12.0	item_name		Muramasa Omega	Muramasa Ômega
 12.1	item_desc		Forged in the East, this deadly\\@single-edged sword is slow.	Forjada no Oriente, esta lâmina\\@mortal de um gume é lenta.
-13.0	item_name		Flame Sword	Espada Flamejante
+13.0	item_name		Flame Sword	Espada Chamas
 13.1	item_desc		The merest touch of this \\@flaming blade leaves blisters.	O menor toque desta lâmina\\@em chamas deixa bolhas.
 14.0	item_name		Seiryuto	Seiryuto
 14.1	item_desc		A sword of unique design that\\@originated in the Far East.	Espada de estilo único\\@originária do Extremo Oriente.
@@ -46,9 +46,9 @@ id	context	max_bytes	original	translation
 22.1	item_desc		A seeing-eye sword that senses\\@enemies when the wielder cannot.	Espada vidente que detecta\\@inimigos por seu portador.
 23.0	item_name		Arctic Sword	Espada Ártica
 23.1	item_desc		Chilling the air around it,\\@this blade freezes with a touch.	Esfriando o ar ao redor,\\@esta lâmina congela ao toque.
-24.0	item_name		Damascus Sword	Espada de Damasco
+24.0	item_name		Damascus Sword	Espada Damasco
 24.1	item_desc		A sword of expertly refined\\@steel with a most deadly edge.	Espada de aço refinado com\\@um fio extremamente mortal.
-25.0	item_name		Fighter's Sword	Espada de Lutador
+25.0	item_name		Fighter's Sword	Espada Lutador
 25.1	item_desc		The legacy of warriors is writ\\@on this sword's well-used blade.	O legado de guerreiros marca\\@esta lâmina muito usada.
 26.0	item_name		Mage Sword	Espada de Mago
 26.1	item_desc		Telltale eerie filigrees cover\\@this wizard's ritual blade. 	Filigranas místicas cobrem\\@esta lâmina ritual de mago.
@@ -56,13 +56,13 @@ id	context	max_bytes	original	translation
 27.1	item_desc		A practical weapon for the\\@average professional soldier. 	Arma prática para o soldado\\@profissional comum.
 28.0	item_name		Iron Sword	Espada de Ferro
 28.1	item_desc		A sword of iron, cheap and\\@therefore common.	Espada de ferro, barata e,\\@portanto, comum.
-29.0	item_name		Warrior's Sword	Espada de Guerreiro
+29.0	item_name		Warrior's Sword	Espada Guerreiro
 29.1	item_desc		A basic sword found on many a\\@soldier's belt.	Espada básica encontrada no\\@cinto de muitos soldados.
 30.0	item_name		Stained Sword	Espada Manchada
 30.1	item_desc		A longsword mottled with\\@stains but no duller for use.	Espada longa manchada, mas\\@que não perdeu o fio.
 31.0	item_name		Niello Sword	Espada de Nielo
 31.1	item_desc		A sword forged of a hard alloy.	Espada forjada de liga dura.
-32.0	item_name		Trainee's Sword	Espada de Recruta
+32.0	item_name		Trainee's Sword	Espada Recruta
 32.1	item_desc		A practice sword for novices.	Espada de treino para novatos.
 33.0	item_name		Oversized Sword	Espada Gigante
 33.1	item_desc		A large sword that's just a tad\\@too heavy to hoist in one hand.	Espada grande, pesada demais\\@para erguer com uma mão só.
@@ -72,29 +72,29 @@ id	context	max_bytes	original	translation
 35.1	item_desc		A simple sword of bronze.	Espada simples de bronze.
 36.0	item_name		Stone Sword	Espada de Pedra
 36.1	item_desc		A sword hewn from solid rock.	Espada talhada em rocha sólida.
-37.0	item_name		Toy Sword	Espada de Brinquedo
+37.0	item_name		Toy Sword	Espada Brinquedo
 37.1	item_desc		The weapon of choice for\\@children who dream of adventure.	A arma favorita de crianças\\@que sonham com aventuras.
 38.0	item_name		Keepsake Sword	Espada Lembrança
 38.1	item_desc		Leucos's father's sword: worn,\\@but radiating a strange power.	Espada do pai de Leucos: gasta,\\@mas irradia um poder estranho.
 39.0	item_name		Scrapyard Sword	Espada de Sucata
 39.1	item_desc		One scrappy piece of scrap and\\@the ultimate junkyard weapon.	Um pedaço de sucata e a arma\\@definitiva do ferro-velho.
-40.0	item_name		Rusty Sword	Espada Enferrujada
+40.0	item_name		Rusty Sword	Espada Ferrugem
 40.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-41.0	item_name		Rusty Sword	Espada Enferrujada
+41.0	item_name		Rusty Sword	Espada Ferrugem
 41.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-42.0	item_name		Rusty Sword	Espada Enferrujada
+42.0	item_name		Rusty Sword	Espada Ferrugem
 42.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-43.0	item_name		Rusty Sword	Espada Enferrujada
+43.0	item_name		Rusty Sword	Espada Ferrugem
 43.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-44.0	item_name		Rusty Sword	Espada Enferrujada
+44.0	item_name		Rusty Sword	Espada Ferrugem
 44.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-45.0	item_name		Rusty Sword	Espada Enferrujada
+45.0	item_name		Rusty Sword	Espada Ferrugem
 45.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-46.0	item_name		Rusty Sword	Espada Enferrujada
+46.0	item_name		Rusty Sword	Espada Ferrugem
 46.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-47.0	item_name		Rusty Sword	Espada Enferrujada
+47.0	item_name		Rusty Sword	Espada Ferrugem
 47.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
-48.0	item_name		Rusty Sword	Espada Enferrujada
+48.0	item_name		Rusty Sword	Espada Ferrugem
 48.1	item_desc		A sword...maybe? A little polish\\@will reveal its true potential.	Uma espada... talvez? Polir\\@revelará seu real potencial.
 49.0	item_name		Ceraunus	Ceraunus
 49.1	item_desc		Zeus himself forged this shaft\\@of lighting, the ultimate spear.	O próprio Zeus forjou este\\@raio, a lança definitiva.
@@ -104,7 +104,7 @@ id	context	max_bytes	original	translation
 51.1	item_desc		A spear that confers godlike\\@strength in times of war.	Lança que confere força\\@divina em tempos de guerra.
 52.0	item_name		Trident	Tridente
 52.1	item_desc		The power of the sea courses\\@through this spear of Poseidon. 	O poder do mar corre por\\@esta lança de Poseidon.
-53.0	item_name		Diamond Spear	Lança de Diamante
+53.0	item_name		Diamond Spear	Lança Diamante
 53.1	item_desc		A spear of indestructible rock\\@whose luster lives forever.	Lança de rocha indestrutível\\@cujo brilho dura para sempre.
 54.0	item_name		Pinnacle Spear	Lança do Ápice
 54.1	item_desc		A spear for a master's hands\\@alone, before which hordes fall.	Lança só para mãos mestras,\\@diante da qual hordas caem.
@@ -116,7 +116,7 @@ id	context	max_bytes	original	translation
 57.1	item_desc		A dreadfully heavy but powerful\\@spear that skewers many at once.	Lança pesadíssima e forte\\@que perfura vários de uma vez.
 58.0	item_name		Unyielding Spear	Lança Inabalável
 58.1	item_desc		A thick, solid spear with\\@exceptional thrust.	Lança grossa e sólida com\\@perfuração excepcional.
-59.0	item_name		Campaign Spear	Lança de Campanha
+59.0	item_name		Campaign Spear	Lança Campanha
 59.1	item_desc		A spear used by an army that\\@once brought war to this land.	Lança de um exército que já\\@trouxe guerra a esta terra.
 60.0	item_name		Golden Pike	Pique Dourado
 60.1	item_desc		A magical spear whose bite is\\@merciless fire. 	Lança mágica cuja picada é\\@fogo impiedoso.
@@ -144,7 +144,7 @@ id	context	max_bytes	original	translation
 71.1	item_desc		The practical sort of spear one\\@finds at every guard's side.	Lança prática encontrada ao\\@lado de todo guarda.
 72.0	item_name		Iron Spear	Lança de Ferro
 72.1	item_desc		A spear of iron, cheap and\\@therefore common.	Lança de ferro, barata e,\\@portanto, comum.
-73.0	item_name		Warrior's Spear	Lança de Guerreiro
+73.0	item_name		Warrior's Spear	Lança Guerreiro
 73.1	item_desc		An everyday spear used\\@by soldiers.	Lança comum usada por\\@soldados.
 74.0	item_name		Niello Spear	Lança de Nielo
 74.1	item_desc		A spear crafted from a\\@hard alloy.	Lança feita de uma liga\\@metálica dura.
@@ -154,21 +154,21 @@ id	context	max_bytes	original	translation
 76.1	item_desc		A spear made light so it can be\\@whirled around at great speeds.	Lança leve feita para girar\\@em altíssima velocidade.
 77.0	item_name		Longspear	Lança Longa
 77.1	item_desc		A simple spear: a length of\\@wood with a blade at the end.	Lança simples: madeira longa\\@com uma lâmina na ponta.
-78.0	item_name		Toy Spear	Lança de Brinquedo
+78.0	item_name		Toy Spear	Lança Brinquedo
 78.1	item_desc		A spear for fighting\\@playground battles.	Lança para travar batalhas\\@de brincadeira.
 79.0	item_name		Poker	Atiçador
 79.1	item_desc		A long stick finely honed for\\@poking things.	Vara comprida bem afiada\\@para espetar coisas.
-80.0	item_name		Rusty Spear	Lança Enferrujada
+80.0	item_name		Rusty Spear	Lança Ferrugem
 80.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
-81.0	item_name		Rusty Spear	Lança Enferrujada
+81.0	item_name		Rusty Spear	Lança Ferrugem
 81.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
-82.0	item_name		Rusty Spear	Lança Enferrujada
+82.0	item_name		Rusty Spear	Lança Ferrugem
 82.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
-83.0	item_name		Rusty Spear	Lança Enferrujada
+83.0	item_name		Rusty Spear	Lança Ferrugem
 83.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
-84.0	item_name		Rusty Spear	Lança Enferrujada
+84.0	item_name		Rusty Spear	Lança Ferrugem
 84.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
-85.0	item_name		Rusty Spear	Lança Enferrujada
+85.0	item_name		Rusty Spear	Lança Ferrugem
 85.1	item_desc		A spear...maybe? A little polish\\@will reveal its true potential.	Uma lança... talvez? Polir\\@revelará seu real potencial.
 86.0	item_name		Titan Dagger	Adaga de Titã
 86.1	item_desc		Forged by a god of eld, this\\@dagger can alter destinies.	Forjada por um deus antigo,\\@esta adaga altera destinos.
@@ -176,9 +176,9 @@ id	context	max_bytes	original	translation
 87.1	item_desc		Even gods fear this dagger that\\@channels the power of stars.	Até deuses temem esta adaga\\@que canaliza o poder estelar.
 88.0	item_name		Holy Knife	Faca Sagrada
 88.1	item_desc		A divine dagger charged at a\\@temple to purify evil.	Adaga divina energizada num\\@templo para purificar o mal.
-89.0	item_name		Fang of Cerberus	Presa de Cerberus
+89.0	item_name		Fang of Cerberus	Presa Cerberus
 89.1	item_desc		Named for the Chthonic watchdog,\\@this knife has a bite.	Nomeada pelo cão do submundo,\\@esta faca tem mordida forte.
-90.0	item_name		Pureblood Dagger	Adaga Sangue-Puro
+90.0	item_name		Pureblood Dagger	Adaga Pura
 90.1	item_desc		A dagger flowing with divine\\@energy that purifies the body.	Adaga com energia divina\\@que purifica o corpo.
 91.0	item_name		Titan Dagger	Adaga de Titã
 91.1	item_desc		Forged by a god of eld, this\\@dagger dances in a worthy hand.	Forjada por um deus antigo,\\@dança em uma mão digna.
@@ -196,7 +196,7 @@ id	context	max_bytes	original	translation
 97.1	item_desc		The poison-injecting stinger\\@from a giant scorpion's tail.	Ferrão venenoso da cauda de\\@um escorpião gigante.
 98.0	item_name		Flame Dagger	Adaga Flamejante
 98.1	item_desc		The dagger of a fire spirit\\@with rending fingers of flame.	Adaga de um espírito do fogo\\@com línguas de chamas.
-99.0	item_name		Alpha Shortsword	Espada Curta Alfa
+99.0	item_name		Alpha Shortsword	Espada Alfa
 99.1	item_desc		A short blade forged according\\@to ancient specifications.	Lâmina curta forjada segundo\\@especificações antigas.
 100.0	item_name		Expert's Dagger	Adaga de Perito
 100.1	item_desc		A dagger so wieldy it feels\\@like an extension of the hand.	Adaga tão ágil que parece\\@uma extensão da própria mão.
@@ -238,7 +238,7 @@ id	context	max_bytes	original	translation
 118.1	item_desc		A knife used for dicing\\@onions rather than enemies.	Faca feita para picar\\@cebolas, não inimigos.
 119.0	item_name		Dagger	Adaga
 119.1	item_desc		A plain knife used for\\@self-defense.	Faca simples usada para\\@autodefesa.
-120.0	item_name		Toy Dagger	Adaga de Brinquedo
+120.0	item_name		Toy Dagger	Adaga Brinquedo
 120.1	item_desc		A dagger that's only lethal\\@in a child's imagination.	Adaga só letal na\\@imaginação de uma criança.
 121.0	item_name		Stage Knife	Faca de Palco
 121.1	item_desc		A circus performer's throwing\\@dagger. Not good for much else.	Adaga de arremesso de circo.\\@Não serve para muito mais.
@@ -246,29 +246,29 @@ id	context	max_bytes	original	translation
 122.1	item_desc		A dagger pulled from rock.\\@It pulses with mysterious power.	Adaga tirada da rocha.\\@Pulsa com poder misterioso.
 123.0	item_name		Deathly Dagger	Adaga Mortal
 123.1	item_desc		A dagger made to deal mortal\\@blows at the cost of speed.	Adaga feita para golpes\\@letais à custa de agilidade.
-124.0	item_name		Rusty Dagger	Adaga Enferrujada
+124.0	item_name		Rusty Dagger	Adaga Ferrugem
 124.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-125.0	item_name		Rusty Dagger	Adaga Enferrujada
+125.0	item_name		Rusty Dagger	Adaga Ferrugem
 125.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-126.0	item_name		Rusty Dagger	Adaga Enferrujada
+126.0	item_name		Rusty Dagger	Adaga Ferrugem
 126.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-127.0	item_name		Rusty Dagger	Adaga Enferrujada
+127.0	item_name		Rusty Dagger	Adaga Ferrugem
 127.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-128.0	item_name		Rusty Dagger	Adaga Enferrujada
+128.0	item_name		Rusty Dagger	Adaga Ferrugem
 128.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-129.0	item_name		Rusty Dagger	Adaga Enferrujada
+129.0	item_name		Rusty Dagger	Adaga Ferrugem
 129.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-130.0	item_name		Rusty Dagger	Adaga Enferrujada
+130.0	item_name		Rusty Dagger	Adaga Ferrugem
 130.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
-131.0	item_name		Rusty Dagger	Adaga Enferrujada
+131.0	item_name		Rusty Dagger	Adaga Ferrugem
 131.1	item_desc		A dagger...maybe? Some polish\\@will reveal its true potential.	Uma adaga... talvez? Polir\\@revelará seu real potencial.
 132.0	item_name		Artemis's Bow	Arco de Artemis
 132.1	item_desc		The power of Artemis, goddess\\@and huntress, fills this bow.	O poder de Artemis, deusa\\@caçadora, preenche este arco.
-133.0	item_name		Bow of Seraphs	Arco dos Serafins
+133.0	item_name		Bow of Seraphs	Arco Serafim
 133.1	item_desc		A bow carried by angels who\\@serve the gods.	Arco portado por anjos que\\@servem aos deuses.
 134.0	item_name		Heavenbore	Fura-Céus
 134.1	item_desc		A bow of such wondrous ability\\@they say it can pierce heaven.	Arco tão prodigioso que\\@dizem poder perfurar o céu.
-135.0	item_name		Radiant Greatbow	Arco Longo Radiante
+135.0	item_name		Radiant Greatbow	Arco Radiante
 135.1	item_desc		This breathtaking bow's arrows\\@dance like rays of light.	As flechas deste belo arco\\@dançam como raios de luz.
 136.0	item_name		Trantian Bow	Arco de Trantia
 136.1	item_desc		Trantia's archery experts\\@collaborated to create this.	Mestres arqueiros de Trantia\\@se uniram para criá-lo.
@@ -298,7 +298,7 @@ id	context	max_bytes	original	translation
 148.1	item_desc		A sacred bow that makes the\\@bearer light of foot.	Arco sagrado que deixa o\\@portador leve nos pés.
 149.0	item_name		Longbow	Arco Longo
 149.1	item_desc		An enormous bow with which one\\@can pick off distant enemies.	Arco enorme capaz de abater\\@inimigos bem distantes.
-150.0	item_name		Tempest Bow	Arco da Tempestade
+150.0	item_name		Tempest Bow	Arco Tempestade
 150.1	item_desc		A magical bow that calls\\@forth a mighty windstorm.	Arco mágico que invoca uma\\@poderosa ventania.
 151.0	item_name		Shortbow	Arco Curto
 151.1	item_desc		A compact bow designed with\\@ease of use in mind.	Arco compacto projetado\\@para ser fácil de usar.
@@ -320,7 +320,7 @@ id	context	max_bytes	original	translation
 159.1	item_desc		A small, easily carried bow\\@for hunters and woodsmen.	Arco pequeno e portátil para\\@caçadores e lenhadores.
 160.0	item_name		Wooden Bow	Arco de Madeira
 160.1	item_desc		This stick with a string was\\@high tech...in the Stone Age.	Pau com corda que era alta\\@tecnologia... na Idade da Pedra.
-161.0	item_name		Toy Bow	Arco de Brinquedo
+161.0	item_name		Toy Bow	Arco Brinquedo
 161.1	item_desc		Parents warn children not to\\@put their eye out with this toy.	Pais avisam as crianças para\\@não furar o olho com isto.
 162.0	item_name		Staff of Thunder	Cajado do Trovão
 162.1	item_desc		A little of Zeus's power goes a\\@long way in this mighty staff.	Um pouco do poder de Zeus\\@rende muito neste cajado.
@@ -328,17 +328,17 @@ id	context	max_bytes	original	translation
 163.1	item_desc		A long staff said to contain a\\@portion of Prometheus's power.	Cajado longo que dizem conter\\@parte do poder de Prometheus.
 164.0	item_name		Pyrope Rod	Bastão Piropo
 164.1	item_desc		A staff encrusted with red eyes\\@brimming with sinister power.	Cajado com olhos vermelhos\\@cheios de poder sinistro.
-165.0	item_name		Diamond Staff	Cajado de Diamante
+165.0	item_name		Diamond Staff	Cajado Diamante
 165.1	item_desc		A staff tipped with a shiny\\@rock--lovely and practical. 	Cajado com ponta de pedra\\@brilhante: belo e prático.
-166.0	item_name		Coruscant Staff	Cajado Coruscante
+166.0	item_name		Coruscant Staff	Cajado Brilhante
 166.1	item_desc		This curious staff belonged\\@to a messenger of the gods.	Este cajado curioso pertenceu\\@a um mensageiro dos deuses.
-167.0	item_name		Oracle Staff	Cajado de Oráculo
+167.0	item_name		Oracle Staff	Cajado Oráculo
 167.1	item_desc		A staff used by those who claim\\@to hear the wisdom of gods.	Cajado usado por quem diz\\@ouvir a sabedoria divina.
 168.0	item_name		Jewel Staff	Cajado de Joia
 168.1	item_desc		The jewels on this staff\\@amplify one's magical powers.	As joias deste cajado\\@ampliam poderes mágicos.
 169.0	item_name		Pinnacle Staff	Cajado do Ápice
 169.1	item_desc		The staff all spellcasters seek\\@for its amplifying abilities.	O cajado que todo mago busca\\@por seu poder amplificador.
-170.0	item_name		Archmage's Staff	Cajado de Arquimago
+170.0	item_name		Archmage's Staff	Cajado Arquimago
 170.1	item_desc		A great mage once wielded this\\@staff to weave new spells.	Um grande mago usou este\\@cajado para tecer feitiços.
 171.0	item_name		Beacon Staff	Cajado Farol
 171.1	item_desc		Blessed by the gods, this staff\\@crowns the worthy with light.	Abençoado pelos deuses, coroa\\@os dignos com luz divina.
@@ -352,11 +352,11 @@ id	context	max_bytes	original	translation
 175.1	item_desc		A fire-crafted staff that makes\\@the bearer fleet of foot.	Cajado forjado no fogo que\\@deixa o portador veloz.
 176.0	item_name		Hexmaster Staff	Cajado Bruxo
 176.1	item_desc		Heretics used this evil staff\\@to charm others into submission.	Hereges usavam este cajado\\@para submeter os outros.
-177.0	item_name		Priest's Staff	Cajado Sacerdotal
+177.0	item_name		Priest's Staff	Cajado Sacerd.
 177.1	item_desc		A stunning holy staff that\\@offers more than just flash.	Belo cajado sagrado que vai\\@muito além da aparência.
 178.0	item_name		Courtesan Staff	Cajado da Corte
 178.1	item_desc		A staff popular with court\\@mystics.	Cajado popular entre os\\@místicos da corte.
-179.0	item_name		Platinum Staff	Cajado de Platina
+179.0	item_name		Platinum Staff	Cajado Platina
 179.1	item_desc		A luxurious staff forged of\\@valuable metal.	Cajado luxuoso forjado em\\@metal valioso.
 180.0	item_name		Umbral Staff	Cajado Umbral
 180.1	item_desc		A curious staff that casts a\\@longer shadow than it ought to.	Cajado curioso que projeta\\@uma sombra longa demais.
@@ -364,15 +364,15 @@ id	context	max_bytes	original	translation
 181.1	item_desc		A staff that is said to shape\\@the weather when held aloft.	Dizem que molda o clima\\@quando erguido aos céus.
 182.0	item_name		Staff of Life	Cajado da Vida
 182.1	item_desc		A staff that imparts a\\@curious sense of security.	Cajado que transmite uma\\@curiosa sensação de segurança.
-183.0	item_name		Ice Shard Staff	Cajado Estilha-Gelo
+183.0	item_name		Ice Shard Staff	Cajado Gelo
 183.1	item_desc		An ice spirit's soul is said to\\@dwell in this heirloom of Troy.	Dizem que um espírito de gelo\\@habita esta relíquia de Troia.
 184.0	item_name		Healing Staff	Cajado Curativo
 184.1	item_desc		A staff that heals wounds.	Um cajado que cura feridas.
 185.0	item_name		Lethal Rod	Bastão Letal
 185.1	item_desc		An odd-looking staff made for\\@taking down foes.	Cajado estranho feito para\\@derrubar inimigos.
-186.0	item_name		Sorcerer's Staff	Cajado de Feiticeiro
+186.0	item_name		Sorcerer's Staff	Cajado Feitic.
 186.1	item_desc		A gnarled oaken staff.	Um cajado retorcido de carvalho.
-187.0	item_name		Splendid Staff	Cajado Esplêndido
+187.0	item_name		Splendid Staff	Cajado Esplend.
 187.1	item_desc		A cheap, highly adorned staff\\@made for ceremonies, not combat.	Cajado barato e adornado para\\@cerimônias, não combate.
 188.0	item_name		Staff of Defense	Cajado da Defesa
 188.1	item_desc		An excellent staff built to\\@serve and protect its bearer.	Excelente cajado feito para\\@servir e proteger seu dono.
@@ -382,7 +382,7 @@ id	context	max_bytes	original	translation
 190.1	item_desc		Once wielded by a crafty imp,\\@this staff offers a speed boost.	Antes de um diabrete astuto,\\@este cajado aumenta a rapidez.
 191.0	item_name		Ares's Cestus	Cestus de Ares
 191.1	item_desc		The strongest cestus of all, it\\@channels the war god's fury.	O cestus mais forte de todos,\\@canaliza a fúria do deus Ares.
-192.0	item_name		Giant's Cestus	Cestus de Gigante
+192.0	item_name		Giant's Cestus	Cestus Gigante
 192.1	item_desc		Peerless knuckles that grant\\@its wearer a giant's strength.	Manoplas sem par que dão a\\@força de um gigante ao usuário.
 193.0	item_name		Hero's Cestus	Cestus de Herói
 193.1	item_desc		A shining fist for heroes who\\@stand with the gods.	Punho reluzente para heróis\\@que lutam ao lado dos deuses.
@@ -402,15 +402,15 @@ id	context	max_bytes	original	translation
 200.1	item_desc		Earth power makes the bearer\\@of these knuckles light of foot.	O poder da terra deixa o dono\\@destas manoplas leve nos pés.
 201.0	item_name		Magnum Cestus	Cestus Magno
 201.1	item_desc		Knuckle duster that amplifies \\@the wearer's power.	Soqueira que amplifica a\\@força de quem a equipa.
-202.0	item_name		Flame Cestus	Cestus Flamejante
+202.0	item_name		Flame Cestus	Cestus Chamas
 202.1	item_desc		A fist wreathed in flame that\\@sears all who dare come near.	Punho envolto em chamas que\\@queima quem ousa chegar perto.
 203.0	item_name		Crushing Cestus	Cestus Esmagador
 203.1	item_desc		Knuckles forged from quality\\@metals for maximum impact.	Manoplas forjadas com metais\\@nobres para impacto máximo.
 204.0	item_name		Expert's Cestus	Cestus de Perito
 204.1	item_desc		A light knuckle weapon with a\\@powerful drive.	Arma de punho leve com um\\@impulso poderoso.
-205.0	item_name		Gale Cestus	Cestus da Ventania
+205.0	item_name		Gale Cestus	Cestus Ventania
 205.1	item_desc		A wondrous fist that makes the\\@wearer feel light as the wind.	Punho prodigioso que deixa o\\@usuário leve como o vento.
-206.0	item_name		Damascus Cestus	Cestus de Damasco
+206.0	item_name		Damascus Cestus	Cestus Damasco
 206.1	item_desc		Tremendously hard knuckles of\\@expertly refined steel.	Manoplas duríssimas de aço\\@refinado com maestria.
 207.0	item_name		Elite Cestus	Cestus de Elite
 207.1	item_desc		Knuckles adorned with a king's\\@crest. Worn by royal fighters.	Com o brasão real, são usadas\\@por lutadores da guarda real.
@@ -428,43 +428,43 @@ id	context	max_bytes	original	translation
 213.1	item_desc		Knuckles of iron, cheap and\\@therefore common.	Manoplas de ferro, baratas e,\\@portanto, comuns.
 214.0	item_name		Niello Cestus	Cestus de Nielo
 214.1	item_desc		Knuckles crafted from a\\@hard alloy.	Manoplas feitas de uma liga\\@metálica dura.
-215.0	item_name		Trainee's Cestus	Cestus de Recruta
+215.0	item_name		Trainee's Cestus	Cestus Recruta
 215.1	item_desc		Practice knuckles for\\@novice soldiers.	Manoplas de treino para\\@soldados novatos.
 216.0	item_name		Bronze Cestus	Cestus de Bronze
 216.1	item_desc		A fist used for sparring. Only\\@good for protecting the hands.	Punho de treino. Serve apenas\\@para proteger as mãos.
-217.0	item_name		Fighter's Cestus	Cestus de Lutador
+217.0	item_name		Fighter's Cestus	Cestus Lutador
 217.1	item_desc		All but useless, these are more\\@like gloves than a weapon.	Quase inúteis, parecem mais\\@luvas do que uma arma.
-218.0	item_name		Rusty Cestus	Cestus Enferrujado
+218.0	item_name		Rusty Cestus	Cestus Ferrugem
 218.1	item_desc		A fist weapon? Polish it to\\@reveal its true potential.	Uma arma de punho? Polir\\@revelará seu real potencial.
-219.0	item_name		Rusty Cestus	Cestus Enferrujado
+219.0	item_name		Rusty Cestus	Cestus Ferrugem
 219.1	item_desc		A fist weapon? Polish it to\\@reveal its true potential.	Uma arma de punho? Polir\\@revelará seu real potencial.
-220.0	item_name		Rusty Cestus	Cestus Enferrujado
+220.0	item_name		Rusty Cestus	Cestus Ferrugem
 220.1	item_desc		A fist weapon? Polish it to\\@reveal its true potential.	Uma arma de punho? Polir\\@revelará seu real potencial.
 221.0	item_name		Red Axe	Machado Vermelho
 221.1	item_desc		Covered with glowing eyes, this\\@axe can hew dimensional fabric.	Com olhos brilhantes, corta\\@até o tecido das dimensões.
 222.0	item_name		Hades' Axe	Machado de Hades
 222.1	item_desc		Hades favors this axe. It sends\\@its victims down to his realm.	Favorito de Hades, envia suas\\@vítimas direto ao seu reino.
-223.0	item_name		Cronus's Axe	Machado de Cronus
+223.0	item_name		Cronus's Axe	Machado Cronus
 223.1	item_desc		Used by Cronus, Zeus's father,\\@this axe makes one feel lighter.	Usado por Cronus, pai de Zeus,\\@deixa o portador mais leve.
-224.0	item_name		Tantalos's Axe	Machado de Tantalos
+224.0	item_name		Tantalos's Axe	Machado Tantalos
 224.1	item_desc		A mighty but flawed axe, named\\@after a betrayer of the gods.	Forte, mas falho, nomeado por\\@um traidor dos deuses.
-225.0	item_name		Trantian Axe	Machado de Trantia
+225.0	item_name		Trantian Axe	Machado Trantia
 225.1	item_desc		Forged for the king, this is\\@the finest axe of mortal men.	Forjado para o rei, é o melhor\\@machado feito por mortais.
 226.0	item_name		Titan Axe	Machado de Titã
 226.1	item_desc		Imbued with a god of eld's\\@power. Magic fills the wielder.	Com poder de um deus antigo,\\@enche o portador de magia.
-227.0	item_name		Earthrift Axe	Machado Fende-Terra
+227.0	item_name		Earthrift Axe	Mach. Fende-Solo
 227.1	item_desc		An axe whose large, weighty\\@blade fractures the ground.	Machado cuja lâmina pesada e\\@enorme racha o próprio chão.
 228.0	item_name		Pinnacle Axe	Machado do Ápice
 228.1	item_desc		An axe for the world's few\\@masters and no one else.	Machado feito só para os\\@poucos mestres do mundo.
-229.0	item_name		Grand Axe	Machado Grandioso
+229.0	item_name		Grand Axe	Grande Machado
 229.1	item_desc		A greataxe designed to shear\\@through shields and armor.	Machadão feito para rasgar\\@escudos e armaduras.
 230.0	item_name		Persian Axe	Machado Persa
 230.1	item_desc		The trusty axe of a hero who\\@conquered an entire desert.	Machado fiel de um herói que\\@conquistou todo um deserto.
-231.0	item_name		Damascus Axe	Machado de Damasco
+231.0	item_name		Damascus Axe	Machado Damasco
 231.1	item_desc		An axe of expertly refined\\@steel. It's a work of art.	Machado de aço refinado com\\@maestria. Uma obra de arte.
 232.0	item_name		Bardiche	Bardiche
 232.1	item_desc		A long-handled axe with a\\@blade shaped like a crescent.	Machado de cabo longo com\\@lâmina em meia-lua.
-233.0	item_name		Expert's Axe	Machado de Perito
+233.0	item_name		Expert's Axe	Machado Perito
 233.1	item_desc		Hefting this axe takes strength\\@and skill, but foes fear it.	Exige força e técnica para\\@erguer, mas apavora inimigos.
 234.0	item_name		Elite Axe	Machado de Elite
 234.1	item_desc		A popular, excellent axe first\\@made for royal guards. 	Excelente machado popular,\\@criado para guardas reais.
@@ -472,11 +472,11 @@ id	context	max_bytes	original	translation
 235.1	item_desc		A small but keen axe balanced\\@for combat aboard yawing ships.	Machado pequeno e afiado feito\\@para lutar em navios agitados.
 236.0	item_name		Golden Axe	Machado Dourado
 236.1	item_desc		A mysterious axe, rumored to\\@hail from a primitive realm.	Machado misterioso que dizem\\@vir de um reino primitivo.
-237.0	item_name		Berserker's Axe	Machado Berserker
+237.0	item_name		Berserker's Axe	Mach. Berserker
 237.1	item_desc		An axe that triggers a blood\\@rage in its wielder.	Machado que desperta fúria\\@sanguinária em seu portador.
-238.0	item_name		Storm Axe	Machado Tempestade
+238.0	item_name		Storm Axe	Mach. Tempestade
 238.1	item_desc		An axe that summons the wind\\@with every swing.	Machado que invoca o vento\\@a cada golpe desferido.
-239.0	item_name		Sentry's Axe	Machado Sentinela
+239.0	item_name		Sentry's Axe	Mach. Sentinela
 239.1	item_desc		A guard's axe: small, but heavy\\@enough to cause damage.	Machado de guarda: pequeno,\\@mas bem pesado para causar dano.
 240.0	item_name		Blizzard Axe	Machado Nevasca
 240.1	item_desc		An obviously cold axe with\\@magical power within. 	Machado visivelmente gelado\\@com poder mágico interior.
@@ -488,23 +488,23 @@ id	context	max_bytes	original	translation
 243.1	item_desc		A two-sided axe, deadly to foes\\@and inexperienced users alike.	Machado de dois gumes, letal\\@a inimigos e novatos.
 244.0	item_name		Worn Axe	Machado Gasto
 244.1	item_desc		An axe heavily nicked from use.	Machado cheio de marcas de uso.
-245.0	item_name		Trainee's Axe	Machado de Recruta
+245.0	item_name		Trainee's Axe	Machado Recruta
 245.1	item_desc		A practice axe for\\@novice soldiers.	Machado de treino para\\@soldados novatos.
 246.0	item_name		Lively Axe	Machado Vívido
 246.1	item_desc		A strange axe that fills\\@its wielder with vigor.	Machado estranho que enche\\@seu portador de vigor.
 247.0	item_name		Transcendent Axe	Machado Sereno
 247.1	item_desc		An axe that wounds painlessly.\\@It also slows its wielder down.	Machado que fere sem dor,\\@mas deixa o portador lento.
-248.0	item_name		Rusty Axe	Machado Enferrujado
+248.0	item_name		Rusty Axe	Machado Ferrugem
 248.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
-249.0	item_name		Rusty Axe	Machado Enferrujado
+249.0	item_name		Rusty Axe	Machado Ferrugem
 249.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
-250.0	item_name		Rusty Axe	Machado Enferrujado
+250.0	item_name		Rusty Axe	Machado Ferrugem
 250.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
-251.0	item_name		Rusty Axe	Machado Enferrujado
+251.0	item_name		Rusty Axe	Machado Ferrugem
 251.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
-252.0	item_name		Rusty Axe	Machado Enferrujado
+252.0	item_name		Rusty Axe	Machado Ferrugem
 252.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
-253.0	item_name		Rusty Axe	Machado Enferrujado
+253.0	item_name		Rusty Axe	Machado Ferrugem
 253.1	item_desc		An axe...maybe? A little polish\\@will reveal its true potential.	Um machado... talvez? Polir\\@revelará seu real potencial.
 254.0	item_name		Reaper's Scythe	Foice Ceifadora
 254.1	item_desc		A scythe once used by Thanatos,\\@a god of death, for grim work.	Foice de Thanatos, deus da\\@morte, para seu sombrio ofício.
@@ -546,21 +546,21 @@ id	context	max_bytes	original	translation
 272.1	item_desc		A light hatchet of sorts used\\@since ancient times.	Tipo de machadinha leve usada\\@desde tempos antigos.
 273.0	item_name		Demeter's Scythe	Foice de Demeter
 273.1	item_desc		A ceremonial scythe used in\\@harvest festivals.	Foice cerimonial usada em\\@festivais da colheita.
-274.0	item_name		Farmer's Scythe	Foice de Fazendeiro
+274.0	item_name		Farmer's Scythe	Foice Lavrador
 274.1	item_desc		A regular scythe for cutting\\@down crops but not much else.	Foice comum para colher safras\\@e não muito mais que isso.
 275.0	item_name		Iron Scythe	Foice de Ferro
 275.1	item_desc		A scythe of iron, cheap and\\@therefore common.	Foice de ferro, barata e,\\@portanto, comum.
-276.0	item_name		Toy Scythe	Foice de Brinquedo
+276.0	item_name		Toy Scythe	Foice Brinquedo
 276.1	item_desc		A scythe that strikes fear in\\@the hearts of make-believe foes.	Foice que põe medo no coração\\@de inimigos imaginários.
-277.0	item_name		Rusty Scythe	Foice Enferrujada
+277.0	item_name		Rusty Scythe	Foice Ferrugem
 277.1	item_desc		A scythe...maybe? Some polish\\@will reveal its true potential.	Uma foice... talvez? Polir\\@revelará seu real potencial.
-278.0	item_name		Rusty Scythe	Foice Enferrujada
+278.0	item_name		Rusty Scythe	Foice Ferrugem
 278.1	item_desc		A scythe...maybe? Some polish\\@will reveal its true potential.	Uma foice... talvez? Polir\\@revelará seu real potencial.
-279.0	item_name		Rusty Scythe	Foice Enferrujada
+279.0	item_name		Rusty Scythe	Foice Ferrugem
 279.1	item_desc		A scythe...maybe? Some polish\\@will reveal its true potential.	Uma foice... talvez? Polir\\@revelará seu real potencial.
-280.0	item_name		Rusty Scythe	Foice Enferrujada
+280.0	item_name		Rusty Scythe	Foice Ferrugem
 280.1	item_desc		A scythe...maybe? Some polish\\@will reveal its true potential.	Uma foice... talvez? Polir\\@revelará seu real potencial.
-281.0	item_name		Rusty Scythe	Foice Enferrujada
+281.0	item_name		Rusty Scythe	Foice Ferrugem
 281.1	item_desc		A scythe...maybe? Some polish\\@will reveal its true potential.	Uma foice... talvez? Polir\\@revelará seu real potencial.
 282.0	item_name		Olympian Shield	Escudo do Olimpo
 282.1	item_desc		A shield channeling the power\\@of Olympus. Total magic defense.	Canaliza o poder do Olimpo.\\@Defesa mágica total.
@@ -576,7 +576,7 @@ id	context	max_bytes	original	translation
 287.1	item_desc		A shield cherished by Athena,\\@goddess of war.	Escudo estimado por Athena,\\@deusa da guerra.
 288.0	item_name		Pinnacle Shield	Escudo do Ápice
 288.1	item_desc		A shield meant to be borne by\\@the best of the best.	Escudo feito para ser erguido\\@pelos melhores dos melhores.
-289.0	item_name		Damascus Shield	Escudo de Damasco
+289.0	item_name		Damascus Shield	Escudo Damasco
 289.1	item_desc		A shield of expertly refined,\\@magic-resisting steel.	Escudo de aço refinado com\\@resistência à magia.
 290.0	item_name		Grand Shield	Escudo Grandioso
 290.1	item_desc		A shield big enough to hide a\\@man. Easily thwarted by magic.	Esconde um homem inteiro,\\@mas cede fácil à magia.
@@ -592,7 +592,7 @@ id	context	max_bytes	original	translation
 295.1	item_desc		A light and sturdy shield that\\@flows with the body's reflexes.	Escudo leve e resistente que\\@acompanha os reflexos do corpo.
 296.0	item_name		Aspis	Áspide
 296.1	item_desc		A round shield with a\\@cone-shaped protuberance.	Escudo redondo com uma\\@saliência em forma de cone.
-297.0	item_name		Flame Shield	Escudo Flamejante
+297.0	item_name		Flame Shield	Escudo Chamas
 297.1	item_desc		A shield tempered to withstand\\@slash attacks and magic.	Escudo temperado para barrar\\@ataques de corte e magia.
 298.0	item_name		Silver Shield	Escudo de Prata
 298.1	item_desc		The silver in this shield gives\\@it a slight edge against magic.	A prata deste escudo oferece\\@leve vantagem contra magia.
@@ -602,7 +602,7 @@ id	context	max_bytes	original	translation
 300.1	item_desc		Soldiers prefer this big shield\\@for its thrust resistance.	Preferido por soldados pela\\@resistência a perfuração.
 301.0	item_name		Hoplon	Hoplon
 301.1	item_desc		A large, circular shield that\\@provides resistance to magic.	Escudo grande e circular que\\@dá resistência à magia.
-302.0	item_name		Warrior's Shield	Escudo de Guerreiro
+302.0	item_name		Warrior's Shield	Escudo Guerreiro
 302.1	item_desc		The shield of choice for\\@discriminating men-at-arms.	O escudo favorito de soldados\\@exigentes.
 303.0	item_name		Scutum	Scutum
 303.1	item_desc		Despite its leather surface,\\@this large shield is durable.	Apesar da face de couro,\\@este grande escudo é durável.
@@ -618,29 +618,29 @@ id	context	max_bytes	original	translation
 308.1	item_desc		A wooden shield covered with\\@tanned leather.	Escudo de madeira revestido\\@com couro curtido.
 309.0	item_name		Mariner's Shield	Escudo de Marujo
 309.1	item_desc		A ship captain's shield, worn\\@from years at sea.	Escudo de capitão, gasto\\@por anos no mar.
-310.0	item_name		Trainee's Shield	Escudo de Recruta
+310.0	item_name		Trainee's Shield	Escudo Recruta
 310.1	item_desc		A shield novice soldiers\\@wear during training.	Escudo que soldados novatos\\@usam durante o treino.
 311.0	item_name		Scaly Shield	Escudo Escamoso
 311.1	item_desc		A shield crafted from the\\@scale of a giant fish.	Escudo feito com a escama\\@de um peixe gigante.
-312.0	item_name		Oaken Shield	Escudo de Carvalho
+312.0	item_name		Oaken Shield	Escudo Carvalho
 312.1	item_desc		A shield of sturdy oak.	Escudo de carvalho resistente.
-313.0	item_name		Wooden Shield	Escudo de Madeira
+313.0	item_name		Wooden Shield	Escudo Madeira
 313.1	item_desc		Little more than a hunk of\\@wood with an arm strap.	Pouco mais que um pedaço de\\@madeira com alça de braço.
-314.0	item_name		Toy Shield	Escudo de Brinquedo
+314.0	item_name		Toy Shield	Escudo Brinquedo
 314.1	item_desc		A barrel lid would provide more\\@protection than this plaything.	Uma tampa de barril protegeria\\@mais do que este brinquedo.
 315.0	item_name		Aegis	Aegis
 315.1	item_desc		Zeus gave this shield to\\@Athena, although it looks weak.	Zeus deu este escudo a Athena,\\@embora ele pareça fraco.
-316.0	item_name		Rusty Shield	Escudo Enferrujado
+316.0	item_name		Rusty Shield	Escudo Ferrugem
 316.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
-317.0	item_name		Rusty Shield	Escudo Enferrujado
+317.0	item_name		Rusty Shield	Escudo Ferrugem
 317.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
-318.0	item_name		Rusty Shield	Escudo Enferrujado
+318.0	item_name		Rusty Shield	Escudo Ferrugem
 318.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
-319.0	item_name		Rusty Shield	Escudo Enferrujado
+319.0	item_name		Rusty Shield	Escudo Ferrugem
 319.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
-320.0	item_name		Rusty Shield	Escudo Enferrujado
+320.0	item_name		Rusty Shield	Escudo Ferrugem
 320.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
-321.0	item_name		Rusty Shield	Escudo Enferrujado
+321.0	item_name		Rusty Shield	Escudo Ferrugem
 321.1	item_desc		A shield...maybe? Some polish\\@will reveal its true potential.	Um escudo... talvez? Polir\\@revelará seu real potencial.
 322.0	item_name		Oceanus's Helm	Elmo de Oceanus
 322.1	item_desc		The legendary helm Oceanus wore\\@into combat during the old war.	Elmo lendário que Oceanus usou\\@em batalha na antiga guerra.
@@ -656,13 +656,13 @@ id	context	max_bytes	original	translation
 327.1	item_desc		A helm favored by Ares, god of\\@war. It may sharpen the mind.	Elmo favorito de Ares, deus da\\@guerra. Pode aguçar a mente.
 328.0	item_name		Helmet	Capacete
 328.1	item_desc		A helm dropped by monsters and\\@made of unidentifiable material.	Elmo deixado por monstros,\\@feito de material desconhecido.
-329.0	item_name		Celestial Diadem	Diadema Celestial
+329.0	item_name		Celestial Diadem	Diadema Celeste
 329.1	item_desc		The gods gave a just king this\\@crown as a sign of trust.	Os deuses deram esta coroa a\\@um rei justo por confiança.
 330.0	item_name		Hermes's Helm	Elmo de Hermes
 330.1	item_desc		Don this helm of Hermes, god of\\@travel, and become fleet-footed.	Use o elmo de Hermes, deus\\@das viagens, e ganhe rapidez.
 331.0	item_name		Damascus Helm	Elmo de Damasco
 331.1	item_desc		A helm of expertly refined\\@steel.	Elmo de aço refinado com\\@maestria.
-332.0	item_name		Cap of Good Hope	Gorro da Esperança
+332.0	item_name		Cap of Good Hope	Gorro Esperança
 332.1	item_desc		This mysterious cap symbolizes\\@hope in the old gods' return.	Gorro misterioso que simboliza\\@fé na volta dos deuses antigos.
 333.0	item_name		Iron Mask	Máscara de Ferro
 333.1	item_desc		The mask worn by an executioner\\@who killed 1,299 prisoners. 	Máscara de um carrasco que\\@executou 1.299 prisioneiros.
@@ -702,7 +702,7 @@ id	context	max_bytes	original	translation
 350.1	item_desc		A helm worn by gatekeepers and\\@others in the sentry trade.	Elmo usado por vigias e\\@outros sentinelas.
 351.0	item_name		Guard's Cap	Gorro de Guarda
 351.1	item_desc		Padded with fur, this helm is\\@made for long hours on duty.	Forrado com pele, feito para\\@longas horas de guarda.
-352.0	item_name		Warrior's Helm	Elmo de Guerreiro
+352.0	item_name		Warrior's Helm	Elmo Guerreiro
 352.1	item_desc		A run-of-the-mill soldier's\\@helm offering modest defense.	Elmo comum de soldado que\\@oferece defesa modesta.
 353.0	item_name		Circlet	Diadema
 353.1	item_desc		An ostentatious crown said\\@to help focus the mind.	Coroa ostentosa que dizem\\@ajudar a focar a mente.
@@ -716,7 +716,7 @@ id	context	max_bytes	original	translation
 357.1	item_desc		A cap that covers the ears\\@and insulates the head.	Gorro que cobre as orelhas\\@e protege do frio.
 358.0	item_name		Oxhide Cap	Gorro de Couro
 358.1	item_desc		A cap of tanned leather.	Um gorro de couro curtido.
-359.0	item_name		Toy Helm	Elmo de Brinquedo
+359.0	item_name		Toy Helm	Elmo Brinquedo
 359.1	item_desc		A full-grown warrior wouldn't\\@be caught dead in this helm.	Nenhum guerreiro adulto seria\\@visto morto usando isto.
 360.0	item_name		Rusty Helm	Elmo Enferrujado
 360.1	item_desc		A helm...maybe? A little polish\\@will reveal its true potential.	Um elmo... talvez? Polir\\@revelará seu real potencial.
@@ -732,27 +732,27 @@ id	context	max_bytes	original	translation
 365.1	item_desc		A helm...maybe? A little polish\\@will reveal its true potential.	Um elmo... talvez? Polir\\@revelará seu real potencial.
 366.0	item_name		Rusty Helm	Elmo Enferrujado
 366.1	item_desc		A helm...maybe? A little polish\\@will reveal its true potential.	Um elmo... talvez? Polir\\@revelará seu real potencial.
-367.0	item_name		Oceanus's Armor	Armadura de Oceanus
+367.0	item_name		Oceanus's Armor	Armad. Oceanus
 367.1	item_desc		Oceanus's treasured armor. It\\@protected him from all attacks.	Preciosa armadura de Oceanus.\\@Protegia-o de todo ataque.
 368.0	item_name		Gaia's Raiment	Veste de Gaia
 368.1	item_desc		The goddess of earth's robe.\\@Angry gods fall quiet before it.	Manto da deusa da terra. Até\\@deuses irados se calam ante ele.
-369.0	item_name		Priceless Armor	Armadura Inestimável
+369.0	item_name		Priceless Armor	Armad. Preciosa
 369.1	item_desc		Smart soldiers who don this\\@armor grow smarter, some say.	Dizem que soldados espertos\\@ficam mais sábios com ela.
-370.0	item_name		Drakish Armor	Armadura Dracônica
+370.0	item_name		Drakish Armor	Armad. Dracônica
 370.1	item_desc		Light and sturdy armor made\\@from dragon scales.	Armadura leve e resistente\\@feita de escamas de dragão.
 371.0	item_name		Nemean Pelt	Pele de Nemeia
 371.1	item_desc		The tough pelt of the\\@monster Nemea.	A pele resistente do\\@monstro Nemeia.
 372.0	item_name		Ancient Armor	Armadura Antiga
 372.1	item_desc		Extremely light, nimble armor\\@crafted by the gods of eld.	Armadura levíssima e ágil\\@feita pelos deuses antigos.
-373.0	item_name		Savior's Armor	Armadura Salvadora
+373.0	item_name		Savior's Armor	Armad. Salvadora
 373.1	item_desc		Armor made for valiant deeds.\\@Said to contain the gods' power.	Feita para feitos heroicos.\\@Dizem conter poder divino.
 374.0	item_name		Heavensent Garb	Traje Celestial
 374.1	item_desc		Stones from the sky were used\\@to make portions of this robe.	Pedras vindas do céu foram\\@usadas em partes desta veste.
 375.0	item_name		Goddess Raiment	Veste da Deusa
 375.1	item_desc		Aphrodite's clothes, far\\@too beautiful for words.	Traje de Aphrodite, belo\\@demais para descrever.
-376.0	item_name		Pinnacle Armor	Armadura do Ápice
+376.0	item_name		Pinnacle Armor	Armad. do Ápice
 376.1	item_desc		When combat experts order the\\@best armor, they get this.	Quando peritos pedem a melhor\\@armadura, recebem esta.
-377.0	item_name		Damascus Armor	Armadura de Damasco
+377.0	item_name		Damascus Armor	Armad. Damasco
 377.1	item_desc		Armor of expertly refined steel\\@that affords excellent defense.	Armadura de aço refinado que\\@garante excelente defesa.
 378.0	item_name		Radiant Robe	Manto Radiante
 378.1	item_desc		A splendid robe the gods\\@blessed to ward off calamity.	Manto esplêndido abençoado\\@para afastar calamidades.
@@ -764,11 +764,11 @@ id	context	max_bytes	original	translation
 381.1	item_desc		Magically fortified iron armor\\@that shines like precious metal.	Armadura de ferro mágica que\\@brilha como metal precioso.
 382.0	item_name		Priest's Attire	Traje Sacerdotal
 382.1	item_desc		Imbued with faith, these fibers\\@protect the pious from peril.	Imbuídas de fé, estas fibras\\@protegem os devotos do perigo.
-383.0	item_name		Athenian Armor	Armadura Ateniense
+383.0	item_name		Athenian Armor	Armad. Ateniense
 383.1	item_desc		Quality armor crafted by an\\@Athenian blacksmith.	Armadura de qualidade feita\\@por um ferreiro ateniense.
 384.0	item_name		Shapely Garb	Traje Elegante
 384.1	item_desc		Women's clothes that hug the\\@body and turn men's heads.	Roupa feminina justa que faz\\@os homens virarem o pescoço.
-385.0	item_name		Elite Armor	Armadura de Elite
+385.0	item_name		Elite Armor	Armad. de Elite
 385.1	item_desc		Armor that only those chosen\\@to guard the king may wear.	Armadura restrita aos eleitos\\@para guardar o rei.
 386.0	item_name		Courtesan Garb	Traje da Corte
 386.1	item_desc		Court mystics don this attire\\@to wield more powerful magic.	Místicos da corte vestem isto\\@para conjurar magias fortes.
@@ -778,29 +778,29 @@ id	context	max_bytes	original	translation
 388.1	item_desc		Armor made of steel as tough as\\@the soldiers who don it.	Armadura de aço tão firme\\@quanto quem a veste.
 389.0	item_name		Noble's Garb	Traje de Nobre
 389.1	item_desc		Clothing of exquisite fabric\\@that protects quite well, too.	Roupa de tecido requintado\\@que também protege muito bem.
-390.0	item_name		Earth Armor	Armadura da Terra
+390.0	item_name		Earth Armor	Armad. da Terra
 390.1	item_desc		Armor light in design but\\@connected to the earth below.	Armadura leve no formato,\\@mas ligada à terra firme.
-391.0	item_name		Battle Armor	Armadura de Batalha
+391.0	item_name		Battle Armor	Armad. Batalha
 391.1	item_desc		A soldier's armor made for\\@grueling, far-flung campaigns.	Armadura feita para campanhas\\@longas e exaustivas.
-392.0	item_name		Silverweave Robe	Manto Fio de Prata
+392.0	item_name		Silverweave Robe	Manto Prateado
 392.1	item_desc		A holy robe woven from links of\\@silver to ward off impurity.	Manto sagrado tecido com elos\\@de prata contra impurezas.
-393.0	item_name		Guard's Armor	Armadura de Guarda
+393.0	item_name		Guard's Armor	Armad. de Guarda
 393.1	item_desc		Armor of choice for sentries\\@on their feet for long hours.	Favorita de sentinelas que\\@ficam horas de pé.
 394.0	item_name		Beast Pelt	Pele de Fera
 394.1	item_desc		This Stone Age armor actually\\@affords good protection. 	Esta armadura da Idade da\\@Pedra até protege muito bem.
-395.0	item_name		Iron Armor	Armadura de Ferro
+395.0	item_name		Iron Armor	Armad. de Ferro
 395.1	item_desc		Armor of iron, cheap and\\@therefore common.	Armadura de ferro, barata e,\\@portanto, comum.
 396.0	item_name		Combat Garb	Traje de Combate
 396.1	item_desc		Dark and lightweight, this garb\\@is ideal for covert missions.	Escuro e leve, ideal para\\@missões furtivas.
-397.0	item_name		Niello Armor	Armadura de Nielo
+397.0	item_name		Niello Armor	Armad. de Nielo
 397.1	item_desc		Armor forged from a hard alloy\\@for soldiers on the front lines.	Feita de liga dura para\\@soldados na linha de frente.
-398.0	item_name		Iron Breastplate	Peitoral de Ferro
+398.0	item_name		Iron Breastplate	Peitoral Ferro
 398.1	item_desc		Chest armor especially made to\\@protect archers.	Armadura peitoral feita para\\@proteger arqueiros.
-399.0	item_name		Trainee's Armor	Armadura de Recruta
+399.0	item_name		Trainee's Armor	Armad. Recruta
 399.1	item_desc		Armor that novice soldiers don\\@during training.	Armadura que soldados novatos\\@vestem durante o treino.
 400.0	item_name		Winter Garb	Traje de Inverno
 400.1	item_desc		Thick, bulky clothing for\\@bundling up against the cold.	Roupa grossa e volumosa para\\@se proteger contra o frio.
-401.0	item_name		Scaly Armor	Armadura Escamosa
+401.0	item_name		Scaly Armor	Armad. Escamosa
 401.1	item_desc		Armor made from the scales of a\\@giant fish.	Armadura feita com escamas\\@de um peixe gigante.
 402.0	item_name		Leather Garb	Traje de Couro
 402.1	item_desc		Clothing made from tanned\\@leather.	Roupa feita de couro\\@curtido.
@@ -808,19 +808,19 @@ id	context	max_bytes	original	translation
 403.1	item_desc		Plain clothing made from\\@thin fabric.	Roupa simples feita de\\@tecido fino.
 404.0	item_name		Stage Garb	Traje de Palco
 404.1	item_desc		Clothing worn by traveling\\@showmen and snake-oil salesmen.	Roupa de artistas viajantes\\@e vendedores charlatões.
-405.0	item_name		Rusty Armor	Armadura Enferrujada
+405.0	item_name		Rusty Armor	Armad. Ferrugem
 405.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-406.0	item_name		Rusty Armor	Armadura Enferrujada
+406.0	item_name		Rusty Armor	Armad. Ferrugem
 406.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-407.0	item_name		Rusty Armor	Armadura Enferrujada
+407.0	item_name		Rusty Armor	Armad. Ferrugem
 407.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-408.0	item_name		Rusty Armor	Armadura Enferrujada
+408.0	item_name		Rusty Armor	Armad. Ferrugem
 408.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-409.0	item_name		Rusty Armor	Armadura Enferrujada
+409.0	item_name		Rusty Armor	Armad. Ferrugem
 409.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-410.0	item_name		Rusty Armor	Armadura Enferrujada
+410.0	item_name		Rusty Armor	Armad. Ferrugem
 410.1	item_desc		Armor...maybe? A little polish\\@will reveal its true potential.	Armadura... talvez? Polir\\@revelará seu real potencial.
-411.0	item_name		Paragon's Badge	Insígnia de Mestre
+411.0	item_name		Paragon's Badge	Insígnia Mestre
 411.1	item_desc		A mark given only to those who\\@have mastered the art of combat.	Marca dada só a quem dominou\\@a arte do combate.
 412.0	item_name		Acme Badge	Insígnia do Auge
 412.1	item_desc		A scroll containing the \\@secret to Peak performance. 	Pergaminho com o segredo do\\@desempenho no Ápice.
@@ -850,7 +850,7 @@ id	context	max_bytes	original	translation
 424.1	item_desc		A curious seashell said to heal\\@the wounds of whoever holds it.	Concha curiosa que dizem curar\\@as feridas de quem a segura.
 425.0	item_name		Silver Ring	Anel de Prata
 425.1	item_desc		A mass-produced ring of silver.\\@	Anel de prata produzido em\\@larga escala.
-426.0	item_name		Battle Charm	Amuleto de Batalha
+426.0	item_name		Battle Charm	Amuleto Batalha
 426.1	item_desc		A talisman for returning safe\\@from combat.	Talismã para voltar a salvo\\@do campo de batalha.
 427.0	item_name		Luck Charm	Amuleto da Sorte
 427.1	item_desc		One of Crete's most popular\\@items, but does this charm work?	Famoso em Creta, mas será\\@que este amuleto funciona?
@@ -890,13 +890,13 @@ id	context	max_bytes	original	translation
 444.1	item_desc		Found in the Tower of Eld, this\\@cloak exudes a strange power.	Achada na Torre Ancestral,\\@emana um poder estranho.
 445.0	item_name		Spirit Cloak	Capa do Espírito
 445.1	item_desc		A cloak of bloodstained fleece.\\@It elevates one's will to fight.	Capa de lã manchada de sangue.\\@Eleva a vontade de lutar.
-446.0	item_name		Warrior's Cloak	Capa de Guerreiro
+446.0	item_name		Warrior's Cloak	Capa Guerreiro
 446.1	item_desc		A cloak for lesser fighters who\\@want to at least look the part.	Para lutadores fracos que ao\\@menos querem parecer fortes.
 447.0	item_name		Red Cloak	Capa Vermelha
 447.1	item_desc		A tattered cloak for keeping\\@out of the wind and rain.	Capa rasgada para se proteger\\@do vento e da chuva.
 448.0	item_name		Diminutive Cloak	Capa Diminuta
 448.1	item_desc		A small cloak tailored for a\\@woman posing as a man.	Capa pequena feita para uma\\@mulher disfarçada de homem.
-449.0	item_name		Knitted Scarf	Cachecol Tricotado
+449.0	item_name		Knitted Scarf	Cachecol Tricô
 449.1	item_desc		A hand-knit scarf full of\\@sentimental value for someone.	Cachecol feito à mão cheio de\\@valor sentimental para alguém.
 450.0	item_name		Herb	Erva
 450.1	item_desc		Restores HP. Automatic if\\@equipped in your pouch.	Restaura HP. Uso automático\\@se estiver na bolsa.
@@ -934,7 +934,7 @@ id	context	max_bytes	original	translation
 466.1	item_desc		Fully revives a fallen fighter.\\@Automatic if equipped in pouch.	Revive um aliado caído com\\@tudo. Automático se na bolsa.
 467.0	item_name		Rel'roc Root	Raiz Rel'roc
 467.1	item_desc		Lifts the Petrification effect.\\@Automatic if equipped in pouch.	Remove o efeito Petrificado.\\@Automático se estiver na bolsa.
-468.0	item_name		Sibyl's Balm	Bálsamo da Sibila
+468.0	item_name		Sibyl's Balm	Bálsamo Sibila
 468.1	item_desc		A scent monsters loathe. \\@Reduces enemy encounters.	Aroma que monstros detestam.\\@Reduz encontros com inimigos.
 469.0	item_name		Chthonic Balm	Bálsamo Ctônico
 469.1	item_desc		A nostalgic scent for monsters.\\@Increases enemy encounters.	Aroma nostálgico a monstros.\\@Aumenta encontros com inimigos.
@@ -946,13 +946,13 @@ id	context	max_bytes	original	translation
 472.1	item_desc		A sturdy monster bone you could\\@probably sell at a shop.	Osso firme de monstro que\\@você pode vender em uma loja.
 473.0	item_name		Hard Shell	Casco Duro
 473.1	item_desc		A tough, versatile shell you\\@could probably sell at a shop.	Casco resistente e versátil\\@que dá para vender na loja.
-474.0	item_name		Crystal Shard	Fragmento Cristal
+474.0	item_name		Crystal Shard	Caco de Cristal
 474.1	item_desc		A giant crystal shard that\\@might sell for a nice price.	Grande caco de cristal que\\@pode render um bom preço.
 475.0	item_name		Fine Pelt	Pele Fina
 475.1	item_desc		A pelt used to make clothing.\\@Why not sell it at a shop?	Pele usada para fazer roupas.\\@Que tal vender em uma loja?
 476.0	item_name		Pointed Horn	Chifre Pontudo
 476.1	item_desc		A dangerously sharp monster\\@horn. Why not sell it at a shop?	Chifre bem afiado de monstro.\\@Que tal vender em uma loja?
-477.0	item_name		Quality Oil	Óleo de Qualidade
+477.0	item_name		Quality Oil	Óleo Fino
 477.1	item_desc		Quality oil used in ceremonies.\\@It could fetch a good price.	Óleo fino usado em cerimônias.\\@Pode render um bom dinheiro.
 478.0	item_name		Gemstone	Gema Preciosa
 478.1	item_desc		A rare and stunning jewel that\\@fetches a high price at market.	Joia rara e deslumbrante que\\@vale muito no mercado.
@@ -974,7 +974,7 @@ id	context	max_bytes	original	translation
 486.1	item_desc		A missile packing Poison magic.\\@Poisons an enemy.	Projétil com magia Veneno.\\@Envenena um inimigo.
 487.0	item_name		Thrall Dart	Dardo Thrall
 487.1	item_desc		A missile packing Thrall magic.\\@Confuses an enemy.	Projétil com magia Thrall.\\@Confunde um inimigo.
-488.0	item_name		Paralyze Dart	Dardo Paralisante
+488.0	item_name		Paralyze Dart	Dardo Paralisia
 488.1	item_desc		A missile packing Paralyze\\@magic. Stuns an enemy.	Projétil com magia Paralisar.\\@Atordoa um inimigo.
 489.0	item_name		Byrn Dart	Dardo Byrn
 489.1	item_desc		A missile packing Byrn magic.\\@Hit an enemy with flame.	Projétil com magia Byrn.\\@Atinge um inimigo com fogo.
@@ -1002,17 +1002,17 @@ id	context	max_bytes	original	translation
 500.1	item_desc		A missile of Isellam magic. Hit\\@enemies with an icy onslaught.	Projétil de magia Isellam.\\@Atinge com vendaval gélido.
 501.0	item_name		Bomb	Bomba
 501.1	item_desc		A bomb that explodes on impact.\\@Leucos can put it in her pouch.	Bomba que explode ao atingir.\\@Leucos pode guardar na bolsa.
-502.0	item_name		Binding Arrow	Flecha Prendedora
+502.0	item_name		Binding Arrow	Flecha Aprision.
 502.1	item_desc		Immobilizes a stricken enemy.\\@Leucos can put it in her pouch.	Imobiliza o inimigo atingido.\\@Leucos pode guardar na bolsa.
 503.0	item_name		Poison Arrow	Flecha Venenosa
 503.1	item_desc		An arrow laced with poison.\\@Leucos can put it in her pouch.	Flecha embebida em veneno.\\@Leucos pode guardar na bolsa.
 504.0	item_name		Icebomb	Bomba de Gelo
 504.1	item_desc		Freezes on impact. Axios can\\@put it in his pouch.	Congela ao impactar. Axios\\@pode guardar na bolsa.
-505.0	item_name		Stun Arrow	Flecha Atordoante
+505.0	item_name		Stun Arrow	Flecha Atordoar
 505.1	item_desc		Stuns an enemy if it hits.\\@Axios can put it in his pouch.	Atordoa o inimigo ao acertar.\\@Axios pode guardar na bolsa.
 506.0	item_name		Sleep Arrow	Flecha do Sono
 506.1	item_desc		Induces a deep sleep. Axios can\\@put it in his pouch.	Induz sono profundo. Axios\\@pode guardar na bolsa.
-507.0	item_name		Oblivion Arrow	Flecha Esquecimento
+507.0	item_name		Oblivion Arrow	Flecha Amnésia
 507.1	item_desc		Causes forgetfulness. Axios can\\@put it in his pouch.	Causa esquecimento. Axios\\@pode guardar na bolsa.
 508.0	item_name		Confusion Arrow	Flecha Confusão
 508.1	item_desc		Knocks an enemy senseless.\\@Axios can put it in his pouch.	Deixa o inimigo confuso.\\@Axios pode guardar na bolsa.
@@ -1042,7 +1042,7 @@ id	context	max_bytes	original	translation
 520.1	item_desc		Protein! Restores a lot of HP/\\@MP. In combat: large AGI boost.	Proteína! Cura muito HP/MP.\\@Em combate: grande bônus AGI.
 521.0	item_name		Tasty Jelly	Geleia Saborosa
 521.1	item_desc		A jiggly treat! Restores a\\@little MP. In combat: Vigor.	Doce macio! Cura pouco MP.\\@Em combate: dá Vigor.
-522.0	item_name		Greenglow Jelly	Geleia Verdejante
+522.0	item_name		Greenglow Jelly	Geleia Verde
 522.1	item_desc		An eerie snack. Restores a\\@little HP/MP. In combat: Vigor.	Lanche estranho. Cura pouco\\@HP/MP. Em combate: dá Vigor.
 523.0	item_name		Firm Fruit	Fruta Firme
 523.1	item_desc		Restores minor MP. In combat:\\@Slash res.<B:81><B:AA>, Thrust res.<B:81>Í.	Cura pouco MP. Em combate:\\@Res. Corte<B:81><B:AA>, Perfuração<B:81>Í.
@@ -1060,11 +1060,11 @@ id	context	max_bytes	original	translation
 529.1	item_desc		Boosts magic. Restores a little\\@MP. In combat: Mindshield.	Reforça magia. Cura pouco MP.\\@Em combate: Escudo Mental.
 530.0	item_name		Half Nectar	Meio Néctar
 530.1	item_desc		Source of magic. Restores all\\@MP. In combat: Half MP ability.	Fonte mágica. Cura todo MP.\\@Em combate: habilidade Meio MP.
-531.0	item_name		Ginseng Nectar	Néctar de Ginseng
+531.0	item_name		Ginseng Nectar	Néctar Ginseng
 531.1	item_desc		Anti-stun. Restores HP/MP. In\\@combat: Null Stun ability.	Antiatordoamento. Cura HP/MP.\\@Em combate: Anula Atordoar.
-532.0	item_name		Purifying Nectar	Néctar Purificador
+532.0	item_name		Purifying Nectar	Néctar Puro
 532.1	item_desc		Anti-poison. Restores a lot of\\@MP. In combat: Null Poison.	Antiveneno. Cura muito MP.\\@Em combate: Anula Veneno.
-533.0	item_name		Brinkback Nectar	Néctar Reviravolta
+533.0	item_name		Brinkback Nectar	Néctar Revés
 533.1	item_desc		Ups tenacity. Restores a lot of\\@MP. In combat: Brinkback.	Eleva tenacidade. Cura muito\\@MP. Em combate: Reviravolta.
 534.0	item_name		Waking Nectar	Néctar Despertar
 534.1	item_desc		Keeps you awake. Restores a lot\\@of MP. In combat: Null Sleep.	Mantém acordado. Cura muito\\@MP. Em combate: Anula Sono.
@@ -1074,7 +1074,7 @@ id	context	max_bytes	original	translation
 536.1	item_desc		Fresh from the cow. Restores a\\@lot of HP. In combat: HP boost.	Fresco da vaca. Cura muito\\@HP. Em combate: eleva HP.
 537.0	item_name		Sacred Milk	Leite Sagrado
 537.1	item_desc		Restores all HP. In combat:\\@large HP boost.	Restaura todo o HP.\\@Em combate: grande bônus HP.
-538.0	item_name		Crab Butter	Manteiga Caranguejo
+538.0	item_name		Crab Butter	Manteiga Siri
 538.1	item_desc		A rich flavor. Restores a little\\@HP/MP. In combat: AGI boost.	Sabor rico. Cura pouco HP/MP.\\@Em combate: eleva AGI.
 539.0	item_name		Earth Stone	Pedra da Terra
 539.1	item_desc		Equip this and it will restore\\@HP if you are near death.	Equipada, restaura seu HP\\@quando estiver à beira da morte.
@@ -1088,7 +1088,7 @@ id	context	max_bytes	original	translation
 543.1	item_desc		Equip this ore to reduce water\\@ether reflux.	Equipada, reduz o refluxo\\@de éter de água.
 544.0	item_name		Earth Etherstone	Pedra Éter Terra
 544.1	item_desc		Equip this ore to reduce earth\\@ether reflux.	Equipada, reduz o refluxo\\@de éter de terra.
-545.0	item_name		Dark Etherstone	Pedra Éter Trevas
+545.0	item_name		Dark Etherstone	Pedra Éter Negra
 545.1	item_desc		Equip this ore to reduce dark\\@ether reflux.	Equipada, reduz o refluxo\\@de éter das trevas.
 546.0	item_name		Star Stone	Pedra Estelar
 546.1	item_desc		Equip this ore and it will\\@fully revive you when KO'd.	Equipada, revive você com\\@HP total ao ser nocauteado.
@@ -1096,7 +1096,7 @@ id	context	max_bytes	original	translation
 547.1	item_desc		Equip this and it will fully\\@restore HP when near death.	Equipada, cura todo o seu HP\\@quando estiver à beira da morte.
 548.0	item_name		Arcane Stone	Pedra Arcana
 548.1	item_desc		Equip this and it will fully\\@restore MP when near 0.	Equipada, restaura todo o MP\\@quando estiver quase em 0.
-549.0	item_name		White Etherstone	Pedra Éter Branca
+549.0	item_name		White Etherstone	Pedra Éter Clara
 549.1	item_desc		Equip this to reduce all ether\\@refluxes except dark ether.	Equipada, reduz todo refluxo\\@de éter, exceto o de trevas.
 550.0	item_name		Sturdy Branch	Galho Firme
 550.1	item_desc		A tree branch used in the \\@making of weapons and armor.	Galho de árvore usado para\\@fazer armas e armaduras.
@@ -1110,25 +1110,25 @@ id	context	max_bytes	original	translation
 554.1	item_desc		Increases max MP. Equip it in\\@your pouch to boost MP.	Aumenta MP máximo. Equipe na\\@bolsa para elevar o MP.
 555.0	item_name		Seed of Power	Semente da Força
 555.1	item_desc		Increases base STR. Equipping\\@it boosts STR and lowers AGI.	Aumenta STR base. Equipada,\\@sobe STR e reduz AGI.
-556.0	item_name		Seed of Wisdom	Semente Sabedoria
+556.0	item_name		Seed of Wisdom	Semente Sabed.
 556.1	item_desc		Increases base INT. Equipping\\@it boosts INT and lowers DEF.	Aumenta INT base. Equipada,\\@sobe INT e reduz DEF.
 557.0	item_name		Seed of Vigor	Semente do Vigor
 557.1	item_desc		Increases base DEF. Equipping\\@it boosts DEF and lowers INT.	Aumenta DEF base. Equipada,\\@sobe DEF e reduz INT.
-558.0	item_name		Seed of Agility	Semente Agilidade
+558.0	item_name		Seed of Agility	Semente Agil.
 558.1	item_desc		Increases base AGI. Equipping\\@it boosts AGI and lowers STR.	Aumenta AGI base. Equipada,\\@sobe AGI e reduz STR.
 559.0	item_name		Bone Axe	Machado de Osso
 559.1	item_desc		An axe crafted from the bone of\\@some formidable beast.	Machado feito com o osso de\\@uma fera formidável.
-560.0	item_name		Drakebone Axe	Machado Osso-Dragão
+560.0	item_name		Drakebone Axe	Mach. Osso-Drag.
 560.1	item_desc		An axe crafted from a sea\\@serpent that ruled the abyss.	Feito de uma serpente marinha\\@que reinava no abismo.
 561.0	item_name		<B:8A>C<B:91>Ó<B:82><B:CC><B:8C><B:95>	<B:8A>C<B:91>Ó<B:82><B:CC><B:8C><B:95>
 561.1	item_desc		<B:83>f<B:83>N<B:83><B:8C><B:83>I<B:83>X<B:82><B:AA><B:8C><B:EC><B:90>g<B:97>p<B:82><B:C9><B:81><B:97><B:8E><B:9D><B:82><B:BF><B:95><B:E0><B:82>À<B:82><B:C4><B:82>À<B:82><B:E9><B:8F><B:AC><B:90>U<B:82><B:E8><B:82><B:C8><B:8C><B:95>	<B:83>f<B:83>N<B:83><B:8C><B:83>I<B:83>X<B:82><B:AA><B:8C><B:EC><B:90>g<B:97>p<B:82><B:C9><B:81><B:97><B:8E><B:9D><B:82><B:BF><B:95><B:E0><B:82>À<B:82><B:C4><B:82>À<B:82><B:E9><B:8F><B:AC><B:90>U<B:82><B:E8><B:82><B:C8><B:8C><B:95>
 562.0	item_name		<B:8B><B:E2><B:82><B:CC><B:8B><B:C8><B:93><B:81>	<B:8B><B:E2><B:82><B:CC><B:8B><B:C8><B:93><B:81>
 562.1	item_desc		<B:93><B:DD><B:82>Ô<B:8B>P<B:82>Ô<B:8C><B:A4><B:82><B:AC><B:90><B:9F><B:82><B:DC><B:82>Ú<B:82><B:EA><B:82><B:BD><B:81><B:97><B:83>f<B:83>N<B:83><B:8C><B:83>I<B:83>X<B:8E><B:A9><B:96><B:9D><B:82><B:CC><B:8B><B:C8><B:93><B:81>	<B:93><B:DD><B:82>Ô<B:8B>P<B:82>Ô<B:8C><B:A4><B:82><B:AC><B:90><B:9F><B:82><B:DC><B:82>Ú<B:82><B:EA><B:82><B:BD><B:81><B:97><B:83>f<B:83>N<B:83><B:8C><B:83>I<B:83>X<B:8E><B:A9><B:96><B:9D><B:82><B:CC><B:8B><B:C8><B:93><B:81>
-563.0	item_name		Sea God's Saber	Sabre do Deus-Mar
+563.0	item_name		Sea God's Saber	Sabre Deus-Mar
 563.1	item_desc		A curved sword blessed by\\@Poseidon for marine combat.	Espada curva abençoada por\\@Poseidon para combate naval.
 564.0	item_name		Nymph's Aura	Aura de Ninfa
 564.1	item_desc		An eerie power that blows\\@enemies away.	Poder místico que arremessa\\@inimigos para longe.
-565.0	item_name		Gale Sword	Espada da Ventania
+565.0	item_name		Gale Sword	Espada Ventania
 565.1	item_desc		A light longsword that carves\\@into foes like the wind.	Espada longa e leve que corta\\@inimigos como o vento.
 566.0	item_name		Hero's Sword	Espada de Herói
 566.1	item_desc		A divine sword for Achilles.	Uma espada divina de Achilles.

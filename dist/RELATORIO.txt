@@ -1,5 +1,5 @@
 ==============================================================
-  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v2.0]
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v3.0]
   Traduções: TheNobre
 ==============================================================
 
@@ -75,10 +75,20 @@
   - Banner DS (rom.iconBanner): ícone original 32x32 + título nos 6 idiomas
     ("Glory of Heracles / Tradução: PT-BR / Traduções: TheNobre", CRC-16 0x59DF).
 
-  Menus de Campo/Mapa embutidos no ARM9 [NOVO v2.0]:
+  Menus de Campo/Mapa e Histórico de Batalha embutidos no ARM9 [v2.0 / v3.0]:
   - ARM9 @ 0x13203C (10 botões): Voltar, Acampar, Formação, Preparar,
     Sistema, Sair, Glossário, Salvar/Ler, Opções, Suspender.
-  - ARM9 @ 0x123DA8: botão Voltar secundário.
+  - ARM9 @ 0x123DA8 (5 elementos): Voltar, Histórico (botão "View Log"),
+    Dica (botão "Advice"), cabeçalho metálico "HISTORICO" ("BATTLE LOG")
+    e cabeçalho metálico "DICA BATALHA" ("BATTLE ADVICE").
+
+  Ajustes de Qualidade de Texto [NOVO v3.0]:
+  - 147 nomes de itens em itemdata.tsv ajustados para <= 16 caracteres
+    (zero cortes nos slots da tela de Preparação/Equipamento).
+  - 231 entradas de DataDictionary.eng re-quebradas para <= 35 caracteres
+    por linha (zero palavras cortadas nas Dicas de Batalha e Glossário).
+  - Referências de botões nos tutoriais de SCEDIC.eng alinhadas com os
+    botões traduzidos ("Preparar").
 
   Menus e Telas de data/flash/EOS_DATA.arc [NOVO v2.0]:
   - sub[13]: Salvar Dados, Carregar, Copiar, Apagar.

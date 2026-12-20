@@ -1,6 +1,6 @@
 ==============================================================
   GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
-  Versão: 2.0 (PT-BR)
+  Versão: 3.0 (PT-BR)
   Traduções: TheNobre
 ==============================================================
 
@@ -19,8 +19,23 @@ ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
 apenas as diferenças da tradução e só funciona sobre a ROM exata
 com o CRC32/MD5 acima.
 
-2. NOVIDADES DA VERSÃO 2.0
+2. NOVIDADES DA VERSÃO 3.0 (E v2.0)
 --------------------------------------------------------------
+  Versão 3.0:
+  - Redesenhados os botões e cabeçalhos do Registro/Dicas de Batalha
+    embutidos no ARM9:
+    * "View Log" -> "Histórico" | "Advice" -> "Dica"
+    * "BATTLE LOG" -> "HISTORICO" | "BATTLE ADVICE" -> "DICA BATALHA"
+  - Encurtados 147 nomes de itens em itemdata.tsv (> 16 caracteres)
+    para caberem perfeitamente na tela de Equipamento sem corte
+    (ex.: "Escudo Madeira", "Armad. Recruta", "Espada Ferrugem").
+  - Reajustada a quebra de linha de 231 verbetes em DataDictionary.eng
+    para <= 35 caracteres por linha, eliminando palavras quebradas
+    no meio na tela de Dicas de Batalha e no Glossário.
+  - Atualizadas referências de tutorial em SCEDIC.eng ("Setup" ->
+    "Preparar") para coincidir com os novos botões traduzidos.
+
+  Versão 2.0:
   - +509 textos ocultos traduzidos (17.038 entradas no total, 100%):
     * Mapa-múndi no ARM9 (ex.: "Ilha de Creta", "Arredores de...")
     * Mensagens de interface, opções, lojas, batalha e coleção

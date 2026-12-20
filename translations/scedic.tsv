@@ -371,9 +371,9 @@ id	context	max_bytes	original	translation
 369	SCEDIC		\\7Hint: Movement\\@\\FUse the stylus to touch the direction\\@in which you want to go.\\k\\*	\7Dica: Movimento\@\FUse a stylus para tocar na direção\@para a qual você quer ir.\k\*
 370	SCEDIC		\\7Leucos\\F\\@Blech! What's that smell? Either\\@someone's burning skunks or we're\\@about to run into some monsters!\\k\\*	\7Leucos\F\@Eca! Que cheiro é esse? Ou alguém está\@queimando gambás ou estamos prestes\@a encontrar alguns monstros!\k\*
 371	SCEDIC		\\7Leucos\\F\\@Have you gotten ready for battle yet?\\k\\*	\7Leucos\F\@Você já se preparou para a batalha?\k\*
-372	SCEDIC		\\7Hint: Combat Setup\\@\\FLet's get ready for combat. Select\\@"Setup" from the menu.\\k\\*	\7Dica: Preparar Combate\@\FVamos nos preparar para o combate.\@Selecione "Setup" no menu.\k\*
+372	SCEDIC		\\7Hint: Combat Setup\\@\\FLet's get ready for combat. Select\\@"Setup" from the menu.\\k\\*	\7Dica: Preparar Combate\@\FVamos nos preparar para o combate.\@Selecione "Preparar" no menu.\k\*
 373	SCEDIC		\\7Hint: Combat Setup\\F\\@Tap "Menu" with the stylus.	\7Dica: Preparar Combate\F\@Toque em "Menu" com a stylus.
-374	SCEDIC		\\7Hint: Combat Setup\\@\\FNow, touch "Setup."	\7Dica: Preparar Combate\@\FAgora, toque em "Setup."
+374	SCEDIC		\\7Hint: Combat Setup\\@\\FNow, touch "Setup."	\7Dica: Preparar Combate\@\FAgora, toque em "Preparar."
 375	SCEDIC		\\7Leucos\\F\\@All right--we're ready! Those monsters\\@are about to have a very bad day.\\k\\*	\7Leucos\F\@Certo--estamos prontos! Esses monstros\@vão ter um dia péssimo.\k\*
 376	SCEDIC		\\7Leucos\\F\\@Ah, and here they are, right on cue!\\k\\*	\7Leucos\F\@Ah, e lá vêm eles, na hora certa!\k\*
 377	SCEDIC		\\7Leucos\\F\\@Let's see how these monsters like being\\@tickled by my father's sword!\\k\\*	\7Leucos\F\@Vamos ver se esses monstros gostam das\@cócegas da espada do meu pai!\k\*

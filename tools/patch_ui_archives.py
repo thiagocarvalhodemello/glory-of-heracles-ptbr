@@ -192,8 +192,7 @@ def patch_arm9_ui_graphics(arm9: bytearray, preview_dir: str | None = None):
         write_tile_grid(arm9, trows, aft, base)
         pairs.append((label, bef, aft))
 
-    # Also patch ARM9 @ 0x123da8 ("Back" 32x16 pair: top=[0,1,2,3,8,9,10,11], bot=[4,5,6,7,12,13,14,15])
-    # Verify tiles at 0x123da8 match Back ("Back" starts at 0x123de8 = tile 2 -> base = 0x123da8!)
+    # Also patch ARM9 @ 0x123da8 ("Back", "BATTLE LOG", "BATTLE ADVICE", "View Log", "Advice")
     back2_base = 0x123DA8
     back2_rows = [[0, 1, 2, 3, 8, 9, 10, 11], [4, 5, 6, 7, 12, 13, 14, 15]]
     b2_bef = read_tile_grid(arm9, back2_rows, back2_base)
@@ -202,6 +201,75 @@ def patch_arm9_ui_graphics(arm9: bytearray, preview_dir: str | None = None):
     draw_text_on_grid(b2_aft, "Voltar", fill_idx=0xF, outline_idx=0x3, x0=11, x1=56, y0=1, y1=15, max_font_sz=13)
     write_tile_grid(arm9, back2_rows, b2_aft, back2_base)
     pairs.append(("Voltar (reg1)", b2_bef, b2_aft))
+
+    # BATTLE LOG (tiles 32..39 = 64x8) & BATTLE ADVICE (tiles 40..47 = 64x8) with crisp 4x5 pixel font & original gold gradient!
+    GOLD_FONT_4X5 = {
+        "A": [".##.", "#..#", "####", "#..#", "#..#"],
+        "B": ["###.", "#..#", "###.", "#..#", "###."],
+        "C": [".###", "#...", "#...", "#...", ".###"],
+        "D": ["###.", "#..#", "#..#", "#..#", "###."],
+        "H": ["#..#", "#..#", "####", "#..#", "#..#"],
+        "I": ["###", ".#.", ".#.", ".#.", "###"],
+        "L": ["#...", "#...", "#...", "#...", "####"],
+        "O": [".##.", "#..#", "#..#", "#..#", ".##."],
+        "R": ["###.", "#..#", "###.", "#.#.", "#..#"],
+        "S": [".###", "#...", ".##.", "...#", "###."],
+        "T": ["###", ".#.", ".#.", ".#.", ".#."],
+        " ": ["..", "..", "..", "..", ".."],
+    }
+
+    def draw_gold_header(tile_list: list[int], label: str):
+        bef = read_tile_grid(arm9, [tile_list], back2_base)
+        w = len(tile_list) * 8
+        aft = [[0] * w for _ in range(8)]
+        glyphs = [GOLD_FONT_4X5[ch] for ch in label]
+        total_w = sum(len(g[0]) + 1 for g in glyphs) - 1
+        cx = (w - total_w) // 2
+        fg = set()
+        for g in glyphs:
+            gw = len(g[0])
+            for ry, row in enumerate(g):
+                for rx, ch in enumerate(row):
+                    if ch == "#":
+                        px, py = cx + rx, 2 + ry
+                        if 0 <= px < w and 0 <= py < 8:
+                            fg.add((px, py))
+            cx += gw + 1
+        for (px, py) in fg:
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    nx, ny = px + dx, py + dy
+                    if 0 <= nx < w and 0 <= ny < 8 and (nx, ny) not in fg:
+                        aft[ny][nx] = 0x4
+        grad = {2: 0x2, 3: 0x3, 4: 0xF, 5: 0x3, 6: 0x2}
+        for (px, py) in fg:
+            aft[py][px] = grad.get(py, 0x3)
+        write_tile_grid(arm9, [tile_list], aft, back2_base)
+        return bef, aft
+
+    bl_bef, bl_aft = draw_gold_header(list(range(32, 40)), "HISTORICO")
+    pairs.append(("HISTORICO", bl_bef, bl_aft))
+    ba_bef, ba_aft = draw_gold_header(list(range(40, 48)), "DICA BATALHA")
+    pairs.append(("DICA BATALHA", ba_bef, ba_aft))
+
+    # View Log (blue button: top=[59..63, 88..92], bot=[67..71, 96..100], 80x16px, keep side borders x=0..7 and x=72..79)
+    vl_rows = [list(range(59, 64)) + list(range(88, 93)), list(range(67, 72)) + list(range(96, 101))]
+    vl_bef = read_tile_grid(arm9, vl_rows, back2_base)
+    vl_aft = [row[:] for row in vl_bef]
+    # Sample clean interior column at x=9 (top/bot blue fill=0x8)
+    wipe_from_col(vl_aft, sample_x=10, x0=10, x1=70, y0=0, y1=16)
+    draw_text_on_grid(vl_aft, "Histórico", fill_idx=0xF, outline_idx=0xC, x0=9, x1=71, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(arm9, vl_rows, vl_aft, back2_base)
+    pairs.append(("Histórico (btn)", vl_bef, vl_aft))
+
+    # Advice (red button: top=[152..159], bot=[160..167], 64x16px, keep side borders x=0..6 and x=57..63)
+    ad_rows = [list(range(152, 160)), list(range(160, 168))]
+    ad_bef = read_tile_grid(arm9, ad_rows, back2_base)
+    ad_aft = [row[:] for row in ad_bef]
+    wipe_from_col(ad_aft, sample_x=8, x0=8, x1=56, y0=0, y1=16)
+    draw_text_on_grid(ad_aft, "Dica", fill_idx=0xF, outline_idx=0x9, x0=8, x1=56, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(arm9, ad_rows, ad_aft, back2_base)
+    pairs.append(("Dica (btn)", ad_bef, ad_aft))
 
     if preview_dir:
         save_before_after(os.path.join(preview_dir, "ARM9_field_menu.png"), pairs)
