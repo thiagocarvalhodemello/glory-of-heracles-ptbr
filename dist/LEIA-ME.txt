@@ -1,6 +1,6 @@
 ==============================================================
   GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
-  Versão: 4.0 (PT-BR)
+  Versão: 5.0 (PT-BR)
   Traduções: TheNobre
 ==============================================================
 
@@ -19,8 +19,37 @@ ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
 apenas as diferenças da tradução e só funciona sobre a ROM exata
 com o CRC32/MD5 acima.
 
-2. NOVIDADES DA VERSÃO 4.0 (E v3.0 / v2.0)
+2. NOVIDADES DA VERSÃO 5.0 (E v4.0 / v3.0 / v2.0)
 --------------------------------------------------------------
+  Versão 5.0:
+  - Correção completa de tilemaps compartilhados e espelhados em
+    BUI_DATA.arc sub[98] (173 entradas de tilemap dedicadas),
+    eliminando 100% dos artefatos visuais nos menus de Batalha,
+    Ajuste de IA e Preparo de Combate:
+    * Ajuste IA (BUI[88]): redesenhados em altura total (24px) e alta
+      legibilidade "Audaz", "Cautela" e o botão verde "(Y) Ajuste IA"
+      (removido lixo gráfico à direita); corrigidos "Cura" (sem
+      pixels espelhados ou sobras à esquerda), "Magia" (sem resto de
+      letra à direita), "Técnicas" (expandido para fonte completa) e
+      bordas originais de "Normal" 100% preservadas.
+    * Cabeçalhos de Ajuste IA (BUI[89]): traduzido "Role" -> "Papel"
+      e redesenhados "Tipo IA", "Papel", "Estilo" e "Foco" (estados
+      claro e escuro) perfeitamente alinhados e sem pixels soltos.
+    * Comandos de Batalha (BUI[119]): corrigidos "Itens" (removido
+      "]" à esquerda), "Fugir" (removido "e" à direita), "Magia"
+      (removido traço à esquerda), e expandidos "Técnicas" e "Esperar"
+      para o mesmo porte e nitidez de "Atacar", "Recuar" e "Auto".
+    * Barra de Equipamento/Itens (BUI[134]): corrigido "(A) Equipar"
+      (removida sobra branca de "E" atrás do ícone (A) e restauradas
+      bordas limpas) e limpos "Detalhado" e "Limpar".
+  - Ajustes de texto em UI_Mess.arc (translations/ui_mess.tsv):
+    * Cabeçalho "Preparo de Combate" (cortado como "Preparo de Comb")
+      ajustado para "Prep. Combate" (cabe integralmente); também
+      enxugados cabeçalhos longos ("Reparar Itens", "Itens: Armad.",
+      "Itens: Cura", "Magia: Cura").
+    * Descrições do Ajuste de IA re-quebradas para <= 30 caracteres
+      por linha, eliminando sobreposição de texto na caixa inferior.
+
   Versão 4.0:
   - Redesenhados os botões de confirmação de diálogo "(B) No / (A) Yes"
     embutidos no ARM9 (@ 0x12A2A0) para "(B) Não / (A) Sim", mantendo
@@ -98,7 +127,7 @@ Opção C — Linha de comando (xdelta3):
 
 5. CONTEÚDO DESTE PACOTE (.ZIP)
 --------------------------------------------------------------
-  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução v2.0
+  - Glory_of_Heracles_USA_PTBR.xdelta : patch da tradução v5.0
   - LEIA-ME.txt                       : este guia de aplicação
   - RELATORIO.txt                     : relatório completo da tradução
   - translations/                     : 11 tabelas TSV com todos os textos

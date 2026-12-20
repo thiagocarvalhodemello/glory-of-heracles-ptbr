@@ -1,5 +1,5 @@
 ==============================================================
-  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v4.0]
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v5.0]
   Traduções: TheNobre
 ==============================================================
 
@@ -21,7 +21,7 @@
 
   data/serene/itemdata.eng       translations/itemdata.tsv          1.143   100,0%
     (Nomes e descrições de todos os itens, armas, armaduras e
-     consumíveis; pool final = 39.266 bytes <= 65.535)
+     consumíveis; pool final = 38.782 bytes <= 65.535)
 
   ARM9 (tabela de ponteiros)     translations/arm9_ptrs.tsv         1.076   100,0%
     (Menus de batalha, comandos, descrições de magias/habilidades/
@@ -102,23 +102,33 @@
   - sub[109]: Sim, NÃO.
   - sub[112] (Sobrevivência): Salvar Recorde, Tentar Novo, Voltar ao Título.
 
-  Menus e Telas de data/bui/BUI_DATA.arc [NOVO v2.0]:
+  Menus e Telas de data/bui/BUI_DATA.arc [v2.0 / REFINADO v5.0]:
+  - sub[98]: 173 entradas de tilemap descompartilhadas para eliminar
+    sobreposição de tiles espelhados/reutilizados em BUI[88/89/119/134].
   - sub[65] (Opções): Auxílio Lig., Auxílio Desl., Zerar ao Desligar,
     Zerar Todo Turno, Zerar Toda Batalha, Longo, Normal, Curto.
   - sub[88] (Ajuste IA): Ataque, Cura, Apoio, Audaz, Cautela, Magia,
-    Técnicas, Físico, Ajuste IA (Auto, Manual e Normal mantidos).
-  - sub[89] (Cabeçalhos IA): Tipo IA, Estilo, Foco (claro e escuro).
+    Técnicas, Físico, Ajuste IA (botão verde (Y) e opções 3-linhas em
+    altura total 24px; Auto, Manual e Normal originais intactos).
+  - sub[89] (Cabeçalhos IA): Tipo IA, Papel, Estilo, Foco (claro e
+    escuro, perfeitamente alinhados e sem artefatos).
   - sub[107] (Forja/Alquimia): Materiais Nec., Possui, Precisa.
   - sub[110] e sub[122]: Sim, Não, Equipar, Cancelar (claro e escuro).
   - sub[119] (Batalha e Preparação): Voltar, Atirar, Esperar, Itens,
     Técnicas, Magia, Atacar, Fugir, Equipar, Passivas, Descartar,
     Avançar, Recuar, Afinidade, Ajuste IA, Simples, Detalhado.
-  - sub[134] (Itens e Equipamento): Voltar, Usar, Descartar, Equipar,
-    Limpar, Simples, Detalhado.
+  - sub[134] (Itens e Equipamento): Voltar, Usar, Descartar, Equipar
+    (ícone (A) limpo sem sobra de "E"), Limpar, Simples, Detalhado.
   - sub[141] (Lojas): Vender, Compr., Sair, Polir, Forjar, Melhorar,
     Equipado, Itens, Inventário.
   - sub[142] (Acampamento/Status): Equip., Magia, Itens, Passivas,
     Técnicas, Dormir, Pausa, Sair.
+
+  Ajustes de Texto e Quebra de Linha em UI_Mess.arc [NOVO v5.0]:
+  - Cabeçalho "Prep. Combate" (13 chars) e categorias ("Reparar Itens",
+    "Itens: Armad.", "Itens: Cura", "Magia: Cura") sem cortes.
+  - Descrições de Ajuste IA (0.1..0.11) re-quebradas para <= 30 chars
+    por linha, eliminando sobreposição de caracteres.
 
 5. O QUE PERMANECEU NO ORIGINAL (E POR QUÊ)
 --------------------------------------------------------------
@@ -131,8 +141,7 @@
   - Termos internacionais/siglas universais em gráficos pequenos (MENU, OK,
     HP, MP, LV, EXP, Auto, Manual, Normal, Status) e selos curtos de minigame
     (OK!/Miss!/Nice!/Good!/Bad!/LV.1..3/MAX/No Touch) onde a estética original
-    ou o compartilhamento de tiles (ex.: "Role" em BUI[89], que compartilha
-    tiles com "Style") recomenda preservação para evitar artefatos visuais.
+    recomenda preservação.
   - Strings internas de debug do desenvolvedor e registros japoneses
     não utilizados preservados por integridade estrutural.
 
@@ -143,8 +152,8 @@
   - Round-trip bit-a-bit idêntico provado para todos os 7 empacotadores
     (SCEDIC, itemdata, DataDictionary, staffroll, UI_Mess, EOS_DATA, BUI_DATA).
   - Verificação completa da ROM final (tools/verify_rom.py): 100% aprovada.
-  - Inspeção visual antes/depois de todas as folhas gráficas em
-    assets/translated/ e assets/translated/ui/.
+  - Inspeção visual antes/depois e simulação exata de tilemaps (com flips
+    H/V de sub[98]) de todas as folhas gráficas em assets/translated/ui/.
   - Teste real do patch .xdelta (aplicação sobre a ROM original e
     comparação SHA-256 byte a byte com a ROM compilada): 100% idêntico.
 ==============================================================

@@ -4,6 +4,7 @@ Preserves exact binary sizes, tile dimensions, 4bpp nibble palette indices, and 
 button borders/gradients. Generates before/after preview PNGs in assets/translated/ui/.
 """
 import os
+import struct
 import sys
 from PIL import Image, ImageDraw, ImageFont
 
@@ -119,11 +120,11 @@ def draw_text_on_grid(
     md.text((tx, ty), label, fill=255, font=font)
     mpx = mask.load()
 
-    # Use clean binary threshold so 4bpp pixel art stays sharp (no blurry halo)
+    # Use clean binary threshold so 4bpp pixel art stays sharp without thinning stems
     fg = set()
     for py in range(y0, y1):
         for px in range(x0, x1):
-            if mpx[px, py] >= 120:
+            if mpx[px, py] >= 105:
                 fg.add((px, py))
 
     if outline_idx is not None:
@@ -480,10 +481,63 @@ def patch_eos_ui_graphics(eos_entries: list[tuple[int, int, bytes]], preview_dir
 # ---------------------------------------------------------------------------
 # 3. BUI_DATA.arc UI Graphics
 # ---------------------------------------------------------------------------
-def patch_bui_ui_graphics(bui_entries: list[tuple[int, int, bytes]], preview_dir: str | None = None) -> dict[int, bytes]:
+def _alloc_tile(buf: bytearray) -> int:
+    """Append one blank 32-byte 4bpp tile to buf and return its new tile index."""
+    tid = len(buf) // 32
+    buf.extend(b"\x00" * 32)
+    return tid
+
+
+def _render_s98_block(tile_buf: bytes | bytearray, s98_buf: bytes | bytearray, off: int, w: int, h: int) -> list[list[int]]:
+    """Simulate NDS 4bpp BG rendering for a w x h tilemap block in s98 (with H/V flips!)."""
+    grid = [[0] * (w * 8) for _ in range(h * 8)]
+    for ty in range(h):
+        for tx in range(w):
+            val = struct.unpack_from("<H", s98_buf, off + (ty * w + tx) * 2)[0]
+            tid = val & 0x3FF
+            hf = bool(val & 0x400)
+            vf = bool(val & 0x800)
+            toff = tid * 32
+            for py in range(8):
+                sy = 7 - py if vf else py
+                for px in range(8):
+                    sx = 7 - px if hf else px
+                    b = tile_buf[toff + sy * 4 + sx // 2]
+                    grid[ty * 8 + py][tx * 8 + px] = ((b >> 4) & 0xF) if (sx & 1) else (b & 0xF)
+    return grid
+
+
+def _save_sim_sheet(path: str, tile_buf: bytes | bytearray, s98_buf: bytes | bytearray, blocks: list[tuple[str, int, int, int]], scale: int = 3):
+    """Save a simulated NDS tilemap render sheet (zoomed with nearest neighbor) for visual inspection."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    rendered = [(name, _render_s98_block(tile_buf, s98_buf, off, w, h)) for name, off, w, h in blocks]
+    max_w = max(len(g[0]) for _, g in rendered) * scale
+    total_h = sum(len(g) * scale + 6 for _, g in rendered) + 8
+    canvas = Image.new("RGB", (max_w + 180, total_h), (10, 10, 22))
+    dr = ImageDraw.Draw(canvas)
+    y = 4
+    for name, g in rendered:
+        im = grid_to_image(g).resize((len(g[0]) * scale, len(g) * scale), Image.NEAREST)
+        canvas.paste(im, (4, y))
+        dr.text((max_w + 14, y + 4), name, fill=(255, 225, 90))
+        y += len(g) * scale + 6
+    canvas.save(path)
+
+
+def patch_bui_ui_graphics(
+    bui_entries: list[tuple[int, int, bytes]], preview_dir: str | None = None
+) -> tuple[dict[int, bytes], dict[int, int]]:
     repls: dict[int, bytes] = {}
+    s98_patches: dict[int, int] = {}
     pairs_bui1 = []
     pairs_bui2 = []
+
+    def set_s98(off: int, val: int):
+        s98_patches[off] = val
+
+    def set_s98_row(row_off: int, vals: list[int]):
+        for i, v in enumerate(vals):
+            s98_patches[row_off + i * 2] = v
 
     def oam32x16_pair(start_t: int) -> list[list[int]]:
         return [
@@ -545,72 +599,189 @@ def patch_bui_ui_graphics(bui_entries: list[tuple[int, int, bytes]], preview_dir
         write_tile_grid(s65, [[tid]], g)
     repls[65] = bytes(s65)
 
-    # --- BUI[88]: AI Setup buttons ---
+    # --- BUI[88]: AI Setup buttons + green (Y) Ajuste IA button (exact s98 tilemap unsharing!) ---
     s88 = bytearray(bui_entries[88][2])
-    blank_88_dark = read_tile_grid(s88, [[26], [34]])
-    b88_2row = [
+    blank_88_dark = read_tile_grid(s88, [[125], [130]])
+    # 3-row dark button clean vertical interior slice: top=tile 77 (0x4D col 4), mid=tile 80 (0x50 col 4), bot=tile 88 (0x58 col 6 — pure clean bottom border!)
+    blank_88_3row_top = read_tile_grid(s88, [[77]])
+    blank_88_3row_mid = read_tile_grid(s88, [[80]])
+    blank_88_3row_bot = read_tile_grid(s88, [[88]])
+    blank_88_3row_col = (
+        [blank_88_3row_top[y][4] for y in range(8)]
+        + [blank_88_3row_mid[y][4] for y in range(8)]
+        + [blank_88_3row_bot[y][6] for y in range(8)]
+    )
+    # 3-row green AI Setup clean vertical interior slice: top=157 (0x9D), mid=164 (0xA4), bot=172 (0xAC)
+    blank_88_ai3 = read_tile_grid(s88, [[157], [164], [172]])
+
+    # 1) Ataque (Offense @ 0x44DE: 9x2, cols 1..7 = 27..33 / 35..41; clean, unshared once Magia drops 0x21)
+    # 2) Apoio (Support @ 0x454A: 9x2, cols 1..7 = 59..65 / 67..73)
+    # 3) Físico (Melee @ 0x467C: 9x2, cols 2..6 = 146..150 / 151..155)
+    for label, top_t, bot_t in [
         ("Ataque", list(range(27, 34)), list(range(35, 42))),
-        ("Cura", list(range(44, 50)), list(range(51, 57))),
         ("Apoio", list(range(59, 66)), list(range(67, 74))),
-        ("Magia", [126, 127, 128, 129], [131, 132, 133, 134]),
-        ("Técnicas", [136, 137, 138, 139, 140], [141, 142, 143, 144, 145]),
         ("Físico", [146, 147, 148, 149, 150], [151, 152, 153, 154, 155]),
-    ]
-    for label, top_t, bot_t in b88_2row:
+    ]:
         rows = [top_t, bot_t]
         bef = read_tile_grid(s88, rows)
         aft = [[blank_88_dark[y][4] for _ in range(len(top_t) * 8)] for y in range(16)]
-        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=0, x1=len(top_t) * 8, y0=1, y1=15, max_font_sz=12)
+        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=0, x1=len(top_t) * 8, y0=1, y1=15, max_font_sz=13)
         write_tile_grid(s88, rows, aft)
         pairs_bui1.append((f"BUI88 {label}", bef, aft))
-    # Clear trailing 'y' bottom tile 57 of Recovery to blank dark bottom
-    g57 = [[blank_88_dark[8 + y][4] for _ in range(8)] for y in range(8)]
-    write_tile_grid(s88, [[57]], g57)
-    for label, t_top, t_mid, t_bot, blank_mid_t, y0, y1 in [
-        ("Audaz", [75, 76, 77, 78, 79], [81, 82, 83, 84, 85, 86, 87], [89, 90, 91, 92, 93, 94, 95], 80, 6, 18),
-        ("Cautela", [109, 110, 111], [112, 113, 114, 115, 116, 117, 118], [120, 121, 122, 123, 124], 119, 6, 18),
-        ("Ajuste IA", list(range(157, 163)), list(range(165, 171)), list(range(172, 178)), 164, 6, 18),
-    ]:
-        bmid = read_tile_grid(s88, [[blank_mid_t]])
-        bef = read_tile_grid(s88, [t_mid])
-        aft = [[bmid[y][4] for _ in range(len(t_mid) * 8)] for y in range(8)]
-        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=0, x1=len(t_mid) * 8, y0=0, y1=8, max_font_sz=9)
-        write_tile_grid(s88, [t_mid], aft)
-        for tt in t_top:
-            g = read_tile_grid(s88, [[tt]])
-            wipe_from_col(g, sample_x=0, x0=0, x1=8, y0=6, y1=8)
-            write_tile_grid(s88, [[tt]], g)
-        for tb in t_bot:
-            g = read_tile_grid(s88, [[tb]])
-            wipe_from_col(g, sample_x=0, x0=0, x1=8, y0=0, y1=2)
-            write_tile_grid(s88, [[tb]], g)
-        pairs_bui1.append((f"BUI88 {label}", bef, aft))
+
+    # 4) Cura (Recovery @ 0x4514: replace dirty left cap 0x2B/0x32 with clean 0x1A/0x22, unshare flipped 0x042F -> 0x0030,
+    #    use freed tile 0x2B (43) at col 7 top so cols 1..7 = 7 full unshared tiles!)
+    cura_top = [44, 45, 46, 47, 48, 49, 43]
+    cura_bot = [51, 52, 53, 54, 55, 56, 57]
+    set_s98_row(0x4514, [0x001A] + cura_top + [0x041A])
+    set_s98_row(0x4526, [0x0022] + cura_bot + [0x002A])
+    bef = read_tile_grid(s88, [cura_top, cura_bot])
+    aft = [[blank_88_dark[y][4] for _ in range(7 * 8)] for y in range(16)]
+    draw_text_on_grid(aft, "Cura", fill_idx=0xF, outline_idx=0x3, x0=0, x1=56, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(s88, [cura_top, cura_bot], aft)
+    pairs_bui1.append(("BUI88 Cura", bef, aft))
+
+    # 5) Magia (Magic @ 0x4610: unshare col 6 top 0x21 (shared w/ Offense) -> freed tile 50 (0x32),
+    #    so cols 2..6 = [126..129, 50] / [131..134, 135] = 5 centered tiles (40px), zero stray 'c'!)
+    mag_top = [126, 127, 128, 129, 50]
+    mag_bot = [131, 132, 133, 134, 135]
+    set_s98(0x461C, 50)
+    bef = read_tile_grid(s88, [mag_top, mag_bot])
+    aft = [[blank_88_dark[y][4] for _ in range(5 * 8)] for y in range(16)]
+    draw_text_on_grid(aft, "Magia", fill_idx=0xF, outline_idx=0x3, x0=0, x1=40, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(s88, [mag_top, mag_bot], aft)
+    pairs_bui1.append(("BUI88 Magia", bef, aft))
+
+    # 6) Técnicas (Skills @ 0x4646: expand cols 1..7 from 5 to 7 dedicated tiles = 56px for full 13pt bold!)
+    tec_t1, tec_t7 = _alloc_tile(s88), _alloc_tile(s88)
+    tec_b1, tec_b7 = _alloc_tile(s88), _alloc_tile(s88)
+    tec_top = [tec_t1, 136, 137, 138, 139, 140, tec_t7]
+    tec_bot = [tec_b1, 141, 142, 143, 144, 145, tec_b7]
+    set_s98_row(0x4646, [0x001A] + tec_top + [0x041A])
+    set_s98_row(0x4658, [0x0022] + tec_bot + [0x002A])
+    bef = read_tile_grid(s88, [[136, 137, 138, 139, 140], [141, 142, 143, 144, 145]])
+    aft = [[blank_88_dark[y][4] for _ in range(7 * 8)] for y in range(16)]
+    draw_text_on_grid(aft, "Técnicas", fill_idx=0xF, outline_idx=0x3, x0=0, x1=56, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(s88, [tec_top, tec_bot], aft)
+    pairs_bui1.append(("BUI88 Técnicas", bef, aft))
+
+    # 7) Audaz (Fearless @ 0x456E: 9x3 full 24px render! Keep Normal's tiles 76..79 untouched!)
+    #    Cols 2..6 (40px centered in 72px) get dedicated row 0 tiles (reusing exclusive tile 75 + 4 new tiles),
+    #    and row 1/2 use Audaz's exclusive cols 1..7 (clear outer cols 1 & 7 to clean blank borders).
+    aud_r0 = [75, _alloc_tile(s88), _alloc_tile(s88), _alloc_tile(s88), _alloc_tile(s88)]
+    aud_r1 = [82, 83, 84, 85, 86]
+    aud_r2 = [90, 91, 92, 93, 94]
+    set_s98_row(0x456E, [0x004A, 0x004D] + aud_r0 + [0x004D, 0x044A])
+    # Clear Audaz outer interior cols 1 & 7 (tiles 81, 87 mid; 89, 95 bot) to pure clean blank
+    for tid, row_slice in [(81, 8), (87, 8), (89, 16), (95, 16)]:
+        g = [[blank_88_3row_col[row_slice + y] for _ in range(8)] for y in range(8)]
+        write_tile_grid(s88, [[tid]], g)
+    bef = read_tile_grid(s88, [aud_r1])
+    aft = [[blank_88_3row_col[y] for _ in range(5 * 8)] for y in range(24)]
+    draw_text_on_grid(aft, "Audaz", fill_idx=0xF, outline_idx=0x3, x0=0, x1=40, y0=5, y1=19, max_font_sz=13)
+    write_tile_grid(s88, [aud_r0, aud_r1, aud_r2], aft)
+    pairs_bui1.append(("BUI88 Audaz", bef, aft))
+
+    # 8) Cautela (Cautious @ 0x45DA: 9x3 full 24px render! Cols 1..7 = 56px, completely unshared from Normal & Audaz!)
+    #    Use clean right cap 0x0C50 (mid) and 0x0060 (bot) matching Audaz/Normal so zero old 's' artifact remains!
+    cau_r0 = [109, 110, 111, _alloc_tile(s88), _alloc_tile(s88), _alloc_tile(s88), _alloc_tile(s88)]
+    cau_r1 = [112, 113, 114, 115, 116, 117, 118]
+    cau_r2 = [120, 121, _alloc_tile(s88), _alloc_tile(s88), 122, 123, _alloc_tile(s88)]
+    set_s98_row(0x45DA, [0x004A] + cau_r0 + [0x044A])
+    set_s98(0x45FC, 0x0C50)
+    set_s98_row(0x45FE, [0x0058] + cau_r2 + [0x0060])
+    bef = read_tile_grid(s88, [cau_r1])
+    aft = [[blank_88_3row_col[y] for _ in range(7 * 8)] for y in range(24)]
+    draw_text_on_grid(aft, "Cautela", fill_idx=0xF, outline_idx=0x3, x0=0, x1=56, y0=5, y1=19, max_font_sz=13)
+    write_tile_grid(s88, [cau_r0, cau_r1, cau_r2], aft)
+    pairs_bui1.append(("BUI88 Cautela", bef, aft))
+
+    # 9) Ajuste IA (AI Setup @ 0x46B2: 11x3 green button under hero portrait!
+    #    Unshare col 7 mid 0x72 (114, shared w/ Cautela!) and give cols 2..8 = 7 full dedicated tiles = 56x24px!)
+    ai_r0 = [158, 159, 160, 161, 162, _alloc_tile(s88), _alloc_tile(s88)]
+    ai_r1 = [165, 166, 167, 168, 169, _alloc_tile(s88), 170]
+    ai_r2 = [173, 174, 175, 176, 177, 178, 179]
+    set_s98_row(0x46B2, [0x009C, 0x009D] + ai_r0 + [0x009D, 0x049C])
+    set_s98_row(0x46C8, [0x00A3, 0x00A4] + ai_r1 + [0x00A4, 0x04A3])
+    set_s98_row(0x46DE, [0x00AB, 0x00AC] + ai_r2 + [0x00AC, 0x04AB])
+    bef = read_tile_grid(s88, [ai_r2])
+    aft = [[blank_88_ai3[y][4] for _ in range(7 * 8)] for y in range(24)]
+    draw_text_on_grid(aft, "Ajuste IA", fill_idx=0xF, outline_idx=0x3, x0=0, x1=56, y0=5, y1=19, max_font_sz=13)
+    write_tile_grid(s88, [ai_r0, ai_r1, ai_r2], aft)
+    pairs_bui1.append(("BUI88 Ajuste IA", bef, aft))
     repls[88] = bytes(s88)
 
-    # --- BUI[89]: AI headers (AI Type, Style, Focus — safe standalone tile groups; Role shares 'le' with Style) ---
+    # --- BUI[89]: AI Setup left headers (Tipo IA, Papel, Estilo, Foco — both light & dark, zero shared tiles!) ---
     s89 = bytearray(bui_entries[89][2])
-    b89_specs = [
+    # BUI[89] already has 4 unused tiles [71, 72, 73, 74] we can recycle first!
+    free_89 = [71, 72, 73, 74]
+
+    def alloc_89() -> int:
+        return free_89.pop(0) if free_89 else _alloc_tile(s89)
+
+    # 1) Tipo IA (light @ 0x43A0: 8x2, cols 1..6 = 2..7 / 15..20; dark @ 0x43C0: cols 1..6 = 9..14 / 21..26)
+    for label, top_t, bot_t, fill_i, bg_i in [
         ("Tipo IA", [2, 3, 4, 5, 6, 7], [15, 16, 17, 18, 19, 20], 0xE, 0xD),
         ("Tipo IA", [9, 10, 11, 12, 13, 14], [21, 22, 23, 24, 25, 26], 0xF, 0x4),
-        ("Estilo", [41, 42, 43, 44, 45], None, 0xE, 0xD),
-        ("Estilo", [46, 47, 48, 49, 50], None, 0xF, 0x4),
-        ("Foco", [54, 55, 56], [64, 65, 66], 0xE, 0xD),
-        ("Foco", [59, 60, 61, 62], [67, 68, 69, 70], 0xF, 0x4),
-    ]
-    for label, top_t, bot_t, fill_i, bg_i in b89_specs:
-        if bot_t is not None:
-            rows = [top_t, bot_t]
-            bef = read_tile_grid(s89, rows)
-            aft = [[bg_i] * (len(top_t) * 8) for _ in range(16)]
-            draw_text_on_grid(aft, label, fill_idx=fill_i, outline_idx=None, x0=0, x1=len(top_t) * 8, y0=1, y1=13, max_font_sz=11)
-            write_tile_grid(s89, rows, aft)
-        else:
-            rows = [top_t]
-            bef = read_tile_grid(s89, rows)
-            aft = [[bg_i] * (len(top_t) * 8) for _ in range(8)]
-            draw_text_on_grid(aft, label, fill_idx=fill_i, outline_idx=None, x0=0, x1=len(top_t) * 8, y0=0, y1=8, max_font_sz=9)
-            write_tile_grid(s89, rows, aft)
+    ]:
+        rows = [top_t, bot_t]
+        bef = read_tile_grid(s89, rows)
+        aft = [[bg_i] * (6 * 8) for _ in range(16)]
+        draw_text_on_grid(aft, label, fill_idx=fill_i, outline_idx=None, x0=0, x1=48, y0=1, y1=14, max_font_sz=12)
+        write_tile_grid(s89, rows, aft)
         pairs_bui1.append((f"BUI89 {label}", bef, aft))
+
+    # 2) Papel (Role light @ 0x43E0 & dark @ 0x43F4: 5x2 = 40x16, unshare 0x07/0x14 & 0x0E/0x1A from AI Type!)
+    for tag, base_off, exist_t, exist_b, fill_i, bg_i in [
+        ("Papel L", 0x43E0, [0x1B, 0x1C], [0x1F, 0x20], 0xE, 0xD),
+        ("Papel D", 0x43F4, [0x1D, 0x1E], [0x21, 0x22], 0xF, 0x4),
+    ]:
+        r0 = [alloc_89(), exist_t[0], exist_t[1], alloc_89(), alloc_89()]
+        r1 = [alloc_89(), exist_b[0], exist_b[1], alloc_89(), alloc_89()]
+        set_s98_row(base_off, r0)
+        set_s98_row(base_off + 10, r1)
+        bef = read_tile_grid(s89, [exist_t, exist_b])
+        aft = [[bg_i] * 40 for _ in range(16)]
+        draw_text_on_grid(aft, "Papel", fill_idx=fill_i, outline_idx=None, x0=0, x1=40, y0=1, y1=14, max_font_sz=12)
+        write_tile_grid(s89, [r0, r1], aft)
+        pairs_bui1.append((f"BUI89 {tag}", bef, aft))
+
+    # 3) Estilo (Style light @ 0x4408 & dark @ 0x4426: 5x3 = 40x24, preserve top/bot dividers from 0x24/0x27,
+    #    render crisp full-height "Estilo" in y=5..16 across rows 0+1, leaving row 2 = clean 0x0C24/0x0C27!)
+    for tag, base_off, border_t, exist_r0, mid_t, fill_i, bg_i in [
+        ("Estilo L", 0x4408, 0x24, [0x23, 0x25], [41, 42, 43, 44, 45], 0xE, 0xD),
+        ("Estilo D", 0x4426, 0x27, [0x26, 0x28], [46, 47, 48, 49, 50], 0xF, 0x4),
+    ]:
+        top_clean = read_tile_grid(s89, [[border_t]])
+        r0 = [exist_r0[0], exist_r0[1], alloc_89(), alloc_89(), alloc_89()]
+        r1 = mid_t
+        r2_val = 0x0C00 | border_t  # V+H flipped clean border_t -> pure clean bottom divider!
+        set_s98_row(base_off, r0)
+        set_s98_row(base_off + 10, r1)
+        set_s98_row(base_off + 20, [r2_val] * 5)
+        bef = read_tile_grid(s89, [mid_t])
+        # Build 40x16 grid for Row 0 (top divider + bg) + Row 1 (solid bg)
+        aft = [[top_clean[y][0] for _ in range(40)] for y in range(8)] + [[bg_i] * 40 for _ in range(8)]
+        # Red box interior is y=4..19 (center y=11.5); draw 11px text at y=5..16 (zero descenders, never enters row 2!)
+        draw_text_on_grid(aft, "Estilo", fill_idx=fill_i, outline_idx=None, x0=0, x1=40, y0=5, y1=16, max_font_sz=12)
+        write_tile_grid(s89, [r0, r1], aft)
+        pairs_bui1.append((f"BUI89 {tag}", bef, aft))
+
+    # 4) Foco (Focus light @ 0x4444 & dark @ 0x4458: 5x2 = 40x16, unshare col 0 bot 0x11/0x17 from AI Type!)
+    for tag, base_off, top_t, bot_exist, solid_t, fill_i, bg_i in [
+        ("Foco L", 0x4444, [53, 54, 55, 56, 57], [63, 64, 65, 66], 0x01, 0xE, 0xD),
+        ("Foco D", 0x4458, [58, 59, 60, 61, 62], [67, 68, 69, 70], 0x08, 0xF, 0x4),
+    ]:
+        # Replace shared col 0 bot (0x11 / 0x17) with solid bg tile (0x01 / 0x08), clear col 0 top, center in cols 1..4 (x=8..32)!
+        set_s98(base_off + 10, solid_t)
+        write_tile_grid(s89, [[top_t[0]]], [[bg_i] * 8 for _ in range(8)])
+        rows = [top_t[1:], bot_exist]
+        bef = read_tile_grid(s89, rows)
+        aft = [[bg_i] * 32 for _ in range(16)]
+        # Center of 40px box is x=20, which is x=12 inside cols 1..4 (32px wide) -> draw in x0=0, x1=24!
+        draw_text_on_grid(aft, "Foco", fill_idx=fill_i, outline_idx=None, x0=0, x1=24, y0=1, y1=14, max_font_sz=12)
+        write_tile_grid(s89, rows, aft)
+        pairs_bui1.append((f"BUI89 {tag}", bef, aft))
     repls[89] = bytes(s89)
 
     # --- BUI[107]: Required Materials / Owned / Needed ---
@@ -681,91 +852,153 @@ def patch_bui_ui_graphics(bui_entries: list[tuple[int, int, bytes]], preview_dir
         pairs_bui1.append((f"BUI122 {label}", bef, aft))
     repls[122] = bytes(s122)
 
-    # --- BUI[119]: ALL Battle & Setup Command Buttons (286 tiles!) ---
+    # --- BUI[119]: ALL Battle & Setup Command Buttons (exact s98 tilemap 0x1AD8..0x1DD7, zero shared artifacts!) ---
     s119 = bytearray(bui_entries[119][2])
-    # Sample clean background columns from blank left tiles:
-    # Dark button: tile 17 (top), tile 24 (bot)
-    # Light button: tile 32 (top), tile 39 (bot) -> col 4 is clean interior!
     bg119_dark = read_tile_grid(s119, [[17], [24]])
     bg119_light = read_tile_grid(s119, [[33], [40]])
+    cap119_l_dark = read_tile_grid(s119, [[54], [24]])
+    cap119_r_dark = read_tile_grid(s119, [[17], [31]])  # note col 7 of dark top is 17 H-flipped
+    cap119_l_light = read_tile_grid(s119, [[32], [39]])
+    cap119_r_light = read_tile_grid(s119, [[38], [45]])
 
     # Back (1..8 top, 9..16 bot)
     r_b119 = [list(range(1, 9)), list(range(9, 17))]
     bef = read_tile_grid(s119, r_b119)
     aft = [row[:] for row in bef]
     wipe_from_col(aft, sample_x=11, x0=12, x1=54, y0=1, y1=15)
-    draw_text_on_grid(aft, "Voltar", fill_idx=0xF, outline_idx=0x3, x0=11, x1=56, y0=1, y1=15, max_font_sz=13)
+    draw_text_on_grid(aft, "Voltar", fill_idx=0xF, outline_idx=0x3, x0=12, x1=55, y0=1, y1=15, max_font_sz=13)
     write_tile_grid(s119, r_b119, aft)
     pairs_bui2.append(("BUI119 Voltar", bef, aft))
 
-    # Every 2-row button in BUI[119] (exact tile indices verified against grid_BUI_119.png!)
+    # Unshare & expand colliding BUI[119] buttons in s98:
+    # - Wait (Esperar @ 0x1B38): expand from 4 to 6 tiles (cols 1..6 = 48px!) so it matches Atacar/Recuar/Auto!
+    esp_t1, esp_t6 = _alloc_tile(s119), _alloc_tile(s119)
+    esp_b1, esp_b6 = _alloc_tile(s119), _alloc_tile(s119)
+    esp_top = [esp_t1, 46, 47, 48, 49, esp_t6]
+    esp_bot = [esp_b1, 50, 51, 52, 53, esp_b6]
+    set_s98_row(0x1B38, [0x0020] + esp_top + [0x0026])
+    set_s98_row(0x1B48, [0x0027] + esp_bot + [0x002D])
+
+    # - Skills dark (Técnicas @ 0x1B78): unshare col 6 (0x3C/0x42 shared w/ Items!) -> 6 full exclusive tiles (48px)!
+    skd_t6, skd_b6 = _alloc_tile(s119), _alloc_tile(s119)
+    skd_top = [67, 68, 69, 70, 71, skd_t6]
+    skd_bot = [72, 73, 74, 75, 76, skd_b6]
+    set_s98(0x1B84, skd_t6)
+    set_s98(0x1B94, skd_b6)
+
+    # - Escape (Fugir @ 0x1BD8): unshare col 6 top (0x25 shared w/ Auto!) -> 1 new tile, reuse tile 111 (0x6F) on bot ->
+    #   6 full exclusive tiles (48px), zero stray 'e', positioned cleanly to the right of the (B) icon!
+    fug_t6 = _alloc_tile(s119)
+    fug_top = [101, 102, 103, 104, 105, fug_t6]
+    fug_bot = [106, 107, 108, 109, 110, 111]
+    set_s98(0x1BE4, fug_t6)
+
+    # - Affinity (Afinidade @ 0x1D18): unshare col 4 bot (0x04A5 shared w/ Skills light!)
+    af_b4 = _alloc_tile(s119)
+    set_s98(0x1D30, af_b4)
+
+    # - Simple (Simples @ 0x1D98): unshare col 5 bot (0x050B H-flipped)
+    sim119_b5 = _alloc_tile(s119)
+    set_s98(0x1DB2, sim119_b5)
+
+    # Every 2-row button in BUI[119] (EXACT tile indices from s98[0x1AF8..0x1DD7]!)
+    # Format: (label, top_tiles, bot_tiles, bg_template, mode, x_pad_l, x_pad_r, max_sz)
+    # mode: "inner" (fill all tiles with bg interior), "caps_light" / "caps_dark" (keep clean outer 3px borders),
+    #       "rcap_light" (keep clean right 3px border only, e.g. Advance cols 1..7)
     b119_specs = [
-        # (label, top_tiles, bot_tiles, bg_template, keep_edge_caps)
-        ("Atirar", list(range(18, 24)), list(range(25, 31)), bg119_dark, False),
-        ("Esperar", list(range(46, 50)), list(range(50, 54)), bg119_light, False),
-        ("Itens", list(range(56, 61)), list(range(62, 67)), bg119_dark, False),
-        ("Técnicas", list(range(68, 72)), list(range(73, 77)), bg119_dark, False),
-        ("Magia", list(range(78, 83)), list(range(84, 89)), bg119_dark, False),
-        ("Atacar", list(range(89, 95)), list(range(95, 101)), bg119_dark, False),
-        ("Fugir", list(range(101, 106)), list(range(106, 111)), bg119_light, False),
-        ("Equipar", list(range(112, 120)), list(range(120, 128)), bg119_light, True),
-        ("Magia", list(range(129, 134)), list(range(135, 140)), bg119_light, False),
-        ("Passivas", list(range(141, 147)), list(range(149, 155)), bg119_light, False),
-        ("Técnicas", list(range(157, 161)), list(range(163, 167)), bg119_light, False),
-        ("Descartar", list(range(178, 184)), list(range(184, 190)), bg119_dark, False),
-        ("Avançar", list(range(190, 197)), list(range(197, 204)), bg119_light, False),
-        ("Recuar", list(range(204, 210)), list(range(210, 216)), bg119_light, False),
-        ("Afinidade", list(range(216, 221)), list(range(222, 227)), bg119_light, False),
-        ("Ajuste IA", list(range(242, 248)), list(range(250, 256)), bg119_light, False),
-        ("Simples", list(range(258, 263)), list(range(266, 271)), bg119_dark, False),
-        ("Detalhado", list(range(273, 279)), list(range(280, 286)), bg119_light, False),
+        ("Atirar", list(range(18, 24)), list(range(25, 31)), bg119_dark, "inner", 0, 0, 13),
+        ("Esperar", esp_top, esp_bot, bg119_light, "inner", 0, 0, 13),
+        ("Itens", list(range(55, 61)), list(range(61, 67)), bg119_dark, "inner", 0, 0, 13),
+        ("Técnicas", skd_top, skd_bot, bg119_dark, "inner", 0, 0, 13),
+        ("Magia", list(range(77, 83)), list(range(83, 89)), bg119_dark, "inner", 0, 0, 13),
+        ("Atacar", list(range(89, 95)), list(range(95, 101)), bg119_dark, "inner", 5, 0, 13),
+        ("Fugir", fug_top, fug_bot, bg119_light, "inner", 5, 0, 13),
+        ("Equipar", list(range(112, 120)), list(range(120, 128)), bg119_light, "caps_light", 11, 3, 13),
+        ("Magia", list(range(128, 134)), list(range(134, 140)), bg119_light, "inner", 0, 0, 13),
+        ("Passivas", list(range(140, 148)), list(range(148, 156)), bg119_light, "caps_light", 4, 4, 13),
+        ("Técnicas", list(range(156, 162)), list(range(162, 168)), bg119_light, "inner", 0, 0, 13),
+        ("Descartar", list(range(178, 184)), list(range(184, 190)), bg119_dark, "inner", 0, 0, 13),
+        ("Avançar", list(range(190, 197)), list(range(197, 204)), bg119_light, "rcap_light", 0, 4, 13),
+        ("Recuar", list(range(204, 210)), list(range(210, 216)), bg119_light, "inner", 0, 0, 13),
+        ("Afinidade", list(range(216, 222)), [222, 223, 224, af_b4, 225, 226], bg119_light, "inner", 0, 0, 12),
+        ("Ajuste IA", list(range(241, 249)), list(range(249, 257)), bg119_light, "caps_light", 4, 4, 13),
+        ("Simples", list(range(257, 265)), [265, 266, 267, 268, 269, sim119_b5, 270, 271], bg119_dark, "caps_dark", 4, 4, 13),
+        ("Detalhado", list(range(273, 279)), list(range(280, 286)), bg119_light, "inner", 0, 0, 12),
     ]
-    for label, top_t, bot_t, bg_t, keep_caps in b119_specs:
+    for label, top_t, bot_t, bg_t, mode, xl, xr, msz in b119_specs:
         rows = [top_t, bot_t]
+        w = len(top_t) * 8
         bef = read_tile_grid(s119, rows)
-        if keep_caps:
-            aft = [row[:] for row in bef]
+        aft = [[bg_t[y][4] for _ in range(w)] for y in range(16)]
+        if mode == "caps_light":
             for y in range(16):
-                for x in range(4, len(top_t) * 8 - 4):
-                    aft[y][x] = bg_t[y][4]
-            draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=4, x1=len(top_t) * 8 - 4, y0=1, y1=15, max_font_sz=12)
-        else:
-            aft = [[bg_t[y][4] for _ in range(len(top_t) * 8)] for y in range(16)]
-            draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=0, x1=len(top_t) * 8, y0=1, y1=15, max_font_sz=12)
+                for x in range(4):
+                    aft[y][x] = cap119_l_light[y][x]
+                    aft[y][w - 4 + x] = cap119_r_light[y][4 + x]
+        elif mode == "caps_dark":
+            for y in range(16):
+                for x in range(4):
+                    aft[y][x] = cap119_l_dark[y][x]
+                    aft[y][w - 4 + x] = cap119_r_dark[y][3 - x] if y < 8 else cap119_r_dark[y][4 + x]
+        elif mode == "rcap_light":
+            for y in range(16):
+                for x in range(4):
+                    aft[y][w - 4 + x] = cap119_r_light[y][4 + x]
+        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=xl, x1=w - xr, y0=1, y1=15, max_font_sz=msz)
         write_tile_grid(s119, rows, aft)
         pairs_bui2.append((f"BUI119 {label}", bef, aft))
-    # Clear trailing unused overhang tiles (221 of Affinity, 263 of Simple)
-    for tid, bg_src in [(221, bg119_light), (263, bg119_dark)]:
-        g = [[bg_src[y][4] for _ in range(8)] for y in range(8)]
-        write_tile_grid(s119, [[tid]], g)
+    # Ensure Detailed's shared cap tiles (272=0x110, 279=0x117) are clean left border caps (mirror cleanly on right!)
+    g_det_cap = [[cap119_l_light[y][x] if x < 4 else bg119_light[y][4] for x in range(8)] for y in range(16)]
+    write_tile_grid(s119, [[272], [279]], g_det_cap)
     repls[119] = bytes(s119)
 
-    # --- BUI[134]: Item/Equip Menu Buttons (117 tiles) ---
+    # --- BUI[134]: Item/Equip Menu Buttons (exact s98 tilemap 0x1978..0x1AB7, zero leftover 'E' behind (A)!) ---
     s134 = bytearray(bui_entries[134][2])
     bg134_dark = read_tile_grid(s134, [[18], [25]])
-    bg134_light = read_tile_grid(s134, [[87], [94]])
+    bg134_light = read_tile_grid(s134, [[103], [110]])
+    cap134_l_dark = read_tile_grid(s134, [[17], [24]])
+    cap134_r_dark = read_tile_grid(s134, [[23], [30]])
+
     # Back (1..8 top, 9..16 bot)
     r_b134 = [list(range(1, 9)), list(range(9, 17))]
     bef = read_tile_grid(s134, r_b134)
     aft = [row[:] for row in bef]
     wipe_from_col(aft, sample_x=11, x0=12, x1=54, y0=1, y1=15)
-    draw_text_on_grid(aft, "Voltar", fill_idx=0xF, outline_idx=0x3, x0=11, x1=56, y0=1, y1=15, max_font_sz=13)
+    draw_text_on_grid(aft, "Voltar", fill_idx=0xF, outline_idx=0x3, x0=12, x1=55, y0=1, y1=15, max_font_sz=13)
     write_tile_grid(s134, r_b134, aft)
     pairs_bui2.append(("BUI134 Voltar", bef, aft))
 
+    # Unshare Simples col 5 bot (0x0460 @ 0x1A72) and give Limpar col 6 bot a dedicated tile so Limpar centers cleanly!
+    sim134_b5 = _alloc_tile(s134)
+    set_s98(0x1A72, sim134_b5)
+    limp_b6 = _alloc_tile(s134)
+    set_s98(0x1A54, limp_b6)
+
+    # Clean Detailed's shared cap tiles (103=0x67, 110=0x6E) so old 'D' bar disappears on both left and right caps!
+    cap134_l_light = read_tile_grid(s134, [[103], [110]])
+    clean_det134_cap = [[cap134_l_light[y][x] if x < 4 else bg134_light[y][4] for x in range(8)] for y in range(16)]
+    write_tile_grid(s134, [[103], [110]], clean_det134_cap)
+
     b134_specs = [
-        ("Usar", [19, 20, 21, 22], [26, 27, 28, 29], bg134_dark),
-        ("Descartar", list(range(31, 37)), list(range(37, 43)), bg134_dark),
-        ("Equipar", list(range(44, 51)), list(range(52, 59)), bg134_dark),
-        ("Limpar", list(range(76, 80)), list(range(82, 86)), bg134_dark),
-        ("Simples", list(range(88, 93)), list(range(95, 100)), bg134_dark),
-        ("Detalhado", list(range(104, 110)), list(range(111, 117)), bg134_light),
+        ("Usar", [19, 20, 21, 22], [26, 27, 28, 29], bg134_dark, False, 0, 0, 13),
+        ("Descartar", list(range(31, 37)), list(range(37, 43)), bg134_dark, False, 0, 0, 13),
+        # Equipar: ALL 8 tiles 43..50 / 51..58! Wipes old 'E' in tiles 43 & 51 behind (A) and preserves clean caps!
+        ("Equipar", list(range(43, 51)), list(range(51, 59)), bg134_dark, True, 13, 4, 13),
+        ("Limpar", [75, 76, 77, 78, 79, 80], [81, 82, 83, 84, 85, limp_b6], bg134_dark, False, 0, 0, 13),
+        ("Simples", list(range(86, 94)), [94, 95, 96, 97, 98, sim134_b5, 99, 100], bg134_dark, True, 4, 4, 13),
+        ("Detalhado", list(range(104, 110)), list(range(111, 117)), bg134_light, False, 0, 0, 12),
     ]
-    for label, top_t, bot_t, bg_t in b134_specs:
+    for label, top_t, bot_t, bg_t, keep_caps, xl, xr, msz in b134_specs:
         rows = [top_t, bot_t]
+        w = len(top_t) * 8
         bef = read_tile_grid(s134, rows)
-        aft = [[bg_t[y][4] for _ in range(len(top_t) * 8)] for y in range(16)]
-        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=0, x1=len(top_t) * 8, y0=1, y1=15, max_font_sz=12)
+        aft = [[bg_t[y][4] for _ in range(w)] for y in range(16)]
+        if keep_caps:
+            for y in range(16):
+                for x in range(4):
+                    aft[y][x] = cap134_l_dark[y][x]
+                    aft[y][w - 4 + x] = cap134_r_dark[y][4 + x]
+        draw_text_on_grid(aft, label, fill_idx=0xF, outline_idx=0x3, x0=xl, x1=w - xr, y0=1, y1=15, max_font_sz=msz)
         write_tile_grid(s134, rows, aft)
         pairs_bui2.append((f"BUI134 {label}", bef, aft))
     repls[134] = bytes(s134)
@@ -816,8 +1049,87 @@ def patch_bui_ui_graphics(bui_entries: list[tuple[int, int, bytes]], preview_dir
     if preview_dir:
         save_before_after(os.path.join(preview_dir, "BUI_ui_part1.png"), pairs_bui1)
         save_before_after(os.path.join(preview_dir, "BUI_ui_part2.png"), pairs_bui2)
+        # Generate EXACT hardware-simulated tilemap previews using patched s98 (with H/V flips!)
+        s98_sim = bytearray(bui_entries[98][2])
+        for off, val in s98_patches.items():
+            struct.pack_into("<H", s98_sim, off, val)
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI88_AI_Setup.png"),
+            repls[88],
+            s98_sim,
+            [
+                ("Auto", 0x446C, 12, 2),
+                ("Manual", 0x449C, 12, 2),
+                ("Ataque", 0x44DE, 9, 2),
+                ("Cura", 0x4514, 9, 2),
+                ("Apoio", 0x454A, 9, 2),
+                ("Audaz", 0x456E, 9, 3),
+                ("Normal (orig)", 0x45A4, 9, 3),
+                ("Cautela", 0x45DA, 9, 3),
+                ("Magia", 0x4610, 9, 2),
+                ("Técnicas", 0x4646, 9, 2),
+                ("Físico", 0x467C, 9, 2),
+                ("Ajuste IA (Y)", 0x46B2, 11, 3),
+            ],
+        )
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI89_AI_Labels.png"),
+            repls[89],
+            s98_sim,
+            [
+                ("Tipo IA (L)", 0x43A0, 8, 2),
+                ("Tipo IA (D)", 0x43C0, 8, 2),
+                ("Papel (L)", 0x43E0, 5, 2),
+                ("Papel (D)", 0x43F4, 5, 2),
+                ("Estilo (L)", 0x4408, 5, 3),
+                ("Estilo (D)", 0x4426, 5, 3),
+                ("Foco (L)", 0x4444, 5, 2),
+                ("Foco (D)", 0x4458, 5, 2),
+            ],
+        )
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI119_Battle_Cmds.png"),
+            repls[119],
+            s98_sim,
+            [
+                ("Voltar", 0x1AD8, 8, 2),
+                ("Atirar", 0x1AF8, 8, 2),
+                ("Auto (orig)", 0x1B18, 8, 2),
+                ("Esperar", 0x1B38, 8, 2),
+                ("Itens", 0x1B58, 8, 2),
+                ("Técnicas (D)", 0x1B78, 8, 2),
+                ("Magia (D)", 0x1B98, 8, 2),
+                ("Atacar", 0x1BB8, 8, 2),
+                ("Fugir", 0x1BD8, 8, 2),
+                ("Equipar", 0x1BF8, 8, 2),
+                ("Magia (L)", 0x1C18, 8, 2),
+                ("Passivas", 0x1C38, 8, 2),
+                ("Técnicas (L)", 0x1C58, 8, 2),
+                ("Descartar", 0x1CB8, 8, 2),
+                ("Avançar", 0x1CD8, 8, 2),
+                ("Recuar", 0x1CF8, 8, 2),
+                ("Afinidade", 0x1D18, 8, 2),
+                ("Ajuste IA", 0x1D78, 8, 2),
+                ("Simples", 0x1D98, 8, 2),
+                ("Detalhado", 0x1DB8, 8, 2),
+            ],
+        )
+        _save_sim_sheet(
+            os.path.join(preview_dir, "sim_BUI134_Equip_Bar.png"),
+            repls[134],
+            s98_sim,
+            [
+                ("Voltar", 0x1978, 8, 2),
+                ("Usar", 0x1998, 8, 2),
+                ("Descartar", 0x19B8, 8, 2),
+                ("Equipar", 0x19D8, 8, 2),
+                ("Limpar", 0x1A38, 8, 2),
+                ("Simples", 0x1A58, 8, 2),
+                ("Detalhado", 0x1A98, 8, 2),
+            ],
+        )
 
-    return repls
+    return repls, s98_patches
 
 
 if __name__ == "__main__":
@@ -832,5 +1144,5 @@ if __name__ == "__main__":
     _, ee = parse_arc(bytes(rom.getFileByName("data/flash/EOS_DATA.arc")), 0x20)
     eos_r = patch_eos_ui_graphics(ee, preview_dir=pdir)
     _, be = parse_arc(bytes(rom.getFileByName("data/bui/BUI_DATA.arc")), 0x28)
-    bui_r = patch_bui_ui_graphics(be, preview_dir=pdir)
-    print(f"Patched ARM9 + {len(eos_r)} EOS graphic subfiles + {len(bui_r)} BUI graphic subfiles -> {pdir}/")
+    bui_r, s98_p = patch_bui_ui_graphics(be, preview_dir=pdir)
+    print(f"Patched ARM9 + {len(eos_r)} EOS + {len(bui_r)} BUI graphic subfiles ({len(s98_p)} s98 tilemap entries) -> {pdir}/")

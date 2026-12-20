@@ -1,14 +1,14 @@
 id	context	max_bytes	original	translation
-0.1	uimess@0x948		Let each fighter do their thing\\@when you choose Auto combat.	Deixa cada lutador agir livremente\\@ao escolher combate Automático.
+0.1	uimess@0x948		Let each fighter do their thing\\@when you choose Auto combat.	Cada lutador age livremente\\@no modo combate Automático.
 0.2	uimess@0x986		Set up a role, style, and focus\\@for when you choose Auto combat.	Define papel, estilo e foco\\@para o combate Automático.
 0.3	uimess@0x9c8		Make attacks a priority and lay\\@the hurt on enemies.	Prioriza ataques para causar\\@bastante dano nos inimigos.
-0.4	uimess@0x9fe		Prioritize HP and MP recovery\\@to keep companions healthy.	Prioriza recuperar HP e MP para\\@manter os aliados saudáveis.
-0.5	uimess@0xa3a		Watch your companions' backs by\\@casting support magic.	Protege os companheiros lançando\\@magias de apoio.
+0.4	uimess@0x9fe		Prioritize HP and MP recovery\\@to keep companions healthy.	Prioriza recuperar HP e MP\\@para manter aliados saudáveis.
+0.5	uimess@0xa3a		Watch your companions' backs by\\@casting support magic.	Protege os aliados lançando\\@magias de apoio.
 0.6	uimess@0xa72		Go in swinging; worry about\\@bleeding later.	Ataca com tudo e se preocupa\\@com os ferimentos depois.
 0.7	uimess@0xaa0		Stay on steady offense but also\\@heal when it's called for.	Mantém o ataque constante, mas\\@cura quando for necessário.
-0.8	uimess@0xadc		Heal early before the battle\\@turns sour and you get KO'd.	Cura cedo, antes que a batalha\\@piore e alguém seja nocauteado.
+0.8	uimess@0xadc		Heal early before the battle\\@turns sour and you get KO'd.	Cura cedo, antes que a luta\\@piore e alguém desmaie.
 0.9	uimess@0xb18		Use mostly magic. Careful: This\\@eats up MP and ether.	Usa mais magia. Cuidado: isso\\@consome bastante MP e éter.
-0.10	uimess@0xb50		Use mostly skills. Careful: This\\@will drain your MP faster.	Usa mais técnicas. Cuidado: isso\\@drena seu MP mais rápido.
+0.10	uimess@0xb50		Use mostly skills. Careful: This\\@will drain your MP faster.	Usa mais técnicas. Cuidado:\\@isso drena seu MP mais rápido.
 0.11	uimess@0xb8e		Use mostly standard melee\\@attacks and conserve MP.	Usa mais ataques comuns para\\@economizar MP.
 0.21	uimess@0xbc2		Not learned yet.	Ainda não aprendido.
 0.22	uimess@0xbd4		Status normal.	Status normal.
@@ -47,7 +47,7 @@ id	context	max_bytes	original	translation
 0.62	uimess@0xf6c		Not enough MP!	MP insuficiente!
 0.66	uimess@0xf7c		None	Nenhum
 0.67	uimess@0xf82		View status changes above.	Veja alterações de status acima.
-0.68	uimess@0xf9e		This skill's effect is active.	O efeito desta técnica está ativo.
+0.68	uimess@0xf9e		This skill's effect is active.	Efeito desta técnica ativo.
 0.69	uimess@0xfbe		Casting this skill on a companion.	Usando esta técnica em um aliado.
 0.70	uimess@0xfe2		The effect of a companion's skill.	Efeito da técnica de um aliado.
 0.71	uimess@0x1006		This stat is lowered.	Este atributo está reduzido.
@@ -77,10 +77,10 @@ id	context	max_bytes	original	translation
 0.108	uimess@0x11e4		Battle magic effects	Efeitos de magia em batalha
 0.109	uimess@0x11fa		Change	Alterar
 0.110	uimess@0x1202		Not equipped	Não equipado
-0.111	uimess@0x1210		Choose the placement location.	Escolha o local de posicionamento.
-0.112	uimess@0x1230		Choose the placement location.	Escolha o local de posicionamento.
-0.113	uimess@0x1250		Touch square to change formation.	Toque uma casa para mudar formação.
-0.114	uimess@0x1272		Placement complete. Press OK.	Posicionamento pronto. Toque em OK.
+0.111	uimess@0x1210		Choose the placement location.	Escolha onde posicionar.
+0.112	uimess@0x1230		Choose the placement location.	Escolha onde posicionar.
+0.113	uimess@0x1250		Touch square to change formation.	Toque um espaço para mudar.
+0.114	uimess@0x1272		Placement complete. Press OK.	Pronto! Pressione OK.
 0.115	uimess@0x1290		Formation change complete.	Formação alterada com sucesso.
 0.116	uimess@0x12ac		Returning to field.	Voltando ao campo.
 0.120	uimess@0x12c0		 Boy	 Garoto
@@ -94,7 +94,7 @@ id	context	max_bytes	original	translation
 0.128	uimess@0x1312		 Polisher	 Polidor
 0.129	uimess@0x131c		 Blacksmith	 Ferreiro
 0.130	uimess@0x1328		 Alchemist	 Alquimista
-0.131	uimess@0x1334		Combat Setup	Preparo de Combate
+0.131	uimess@0x1334		Combat Setup	Prep. Combate
 0.132	uimess@0x1342		 Buy	 Comprar
 0.133	uimess@0x1348		 Sell	 Vender
 0.134	uimess@0x134e		 Items	 Itens
@@ -103,14 +103,14 @@ id	context	max_bytes	original	translation
 0.137	uimess@0x1366		 Formation	 Formação
 0.138	uimess@0x1372		 Skills	 Técnicas
 0.139	uimess@0x137a		 Abilities	 Habilidades
-0.140	uimess@0x1386		 Item Repair	 Reparo de Itens
+0.140	uimess@0x1386		 Item Repair	 Reparar Itens
 0.141	uimess@0x1394		 Items: All	 Itens: Todos
 0.142	uimess@0x13a0		 Items: Weapons	 Itens: Armas
-0.143	uimess@0x13b0		 Items: Armor	 Itens: Armaduras
-0.144	uimess@0x13be		 Items: Recovery	 Itens: Recuperação
+0.143	uimess@0x13b0		 Items: Armor	 Itens: Armad.
+0.144	uimess@0x13be		 Items: Recovery	 Itens: Cura
 0.145	uimess@0x13d0		 Items: Other	 Itens: Outros
 0.146	uimess@0x13de		 Magic: All	 Magia: Todas
-0.147	uimess@0x13ea		 Magic: Recovery	 Magia: Recuperação
+0.147	uimess@0x13ea		 Magic: Recovery	 Magia: Cura
 0.148	uimess@0x13fc		Unequip	Desequipar
 0.149	uimess@0x1404		Unequip the currently equipped item.	Desequipa o item em uso no momento.
 0.150	uimess@0x142a		x00	x00

@@ -343,15 +343,21 @@ def build():
     # 9d. BUI_DATA.arc (tutorials & external texts sub[38..40,98] + UI graphics sub[65,88,89,107,110,119,122,134,141,142])
     bui_orig = bytes(rom.getFileByName("data/bui/BUI_DATA.arc"))
     _, bui_entries = parse_arc(bui_orig, 0x28)
-    bui_repls = patch_bui_ui_graphics(bui_entries, preview_dir="assets/translated/ui")
+    bui_repls, s98_tilemap_patches = patch_bui_ui_graphics(bui_entries, preview_dir="assets/translated/ui")
     bui_trans_by_sub = group_sub_translations(load_tsv_map("translations/bui_texts.tsv"))
     for sub_idx, ptrs, ps, pe, tail_ptrs, extra_nul in get_bui_sub_specs(bui_entries):
+        sub_src = bui_entries[sub_idx][2]
+        if sub_idx == 98 and s98_tilemap_patches:
+            sub_mod = bytearray(sub_src)
+            for off, val in s98_tilemap_patches.items():
+                struct.pack_into("<H", sub_mod, off, val)
+            sub_src = bytes(sub_mod)
         bui_repls[sub_idx] = rebuild_word_table_subfile(
-            bui_entries[sub_idx][2], ptrs, ps, pe, bui_trans_by_sub[sub_idx], tail_ptrs, extra_nul=extra_nul
+            sub_src, ptrs, ps, pe, bui_trans_by_sub[sub_idx], tail_ptrs, extra_nul=extra_nul
         )
     bui_new = rebuild_arc(bui_orig, 0x28, bui_repls)
     rom.setFileByName("data/bui/BUI_DATA.arc", bui_new)
-    print(f"  [OK] Rebuilt data/bui/BUI_DATA.arc ({len(bui_orig)} -> {len(bui_new)} bytes, 4 text + 10 UI graphic subfiles)")
+    print(f"  [OK] Rebuilt data/bui/BUI_DATA.arc ({len(bui_orig)} -> {len(bui_new)} bytes, 4 text + 10 UI graphic subfiles + {len(s98_tilemap_patches)} s98 tilemap patches)")
 
     # 10. NDS Icon/Banner (translated title & credits + recalculated CRC-16)
     rom.iconBanner = patch_icon_banner(bytes(rom.iconBanner))
