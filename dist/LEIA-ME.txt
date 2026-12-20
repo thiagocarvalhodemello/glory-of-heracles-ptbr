@@ -1,6 +1,6 @@
 ==============================================================
   GLORY OF HERACLES (USA) — TRADUÇÃO PARA PORTUGUÊS DO BRASIL
-  Versão: 3.0 (PT-BR)
+  Versão: 4.0 (PT-BR)
   Traduções: TheNobre
 ==============================================================
 
@@ -19,8 +19,19 @@ ATENÇÃO: Não distribuímos a ROM original. O patch .xdelta contém
 apenas as diferenças da tradução e só funciona sobre a ROM exata
 com o CRC32/MD5 acima.
 
-2. NOVIDADES DA VERSÃO 3.0 (E v2.0)
+2. NOVIDADES DA VERSÃO 4.0 (E v3.0 / v2.0)
 --------------------------------------------------------------
+  Versão 4.0:
+  - Redesenhados os botões de confirmação de diálogo "(B) No / (A) Yes"
+    embutidos no ARM9 (@ 0x12A2A0) para "(B) Não / (A) Sim", mantendo
+    bordas, gradientes e ícones originais.
+  - Traduzidos 29 nomes da tabela de Recordes/Treino e Grupo no ARM9
+    (@ 0x135220..0x135A20): minigames (Arrastar, Numerais, Na Mosca,
+    Batedor, Trava Mental, Roleta, Traçador, Imitador, Tiro Certeiro,
+    Linha de Força, Soltura Precisa, Impacto Máximo, Dose Dupla/Tripla,
+    Gota de Éter, Esferas Velozes) e Ninfas/personagens (Eris Adulta,
+    Axios Fundido, Ninfa da Terra/Água/Vento).
+
   Versão 3.0:
   - Redesenhados os botões e cabeçalhos do Registro/Dicas de Batalha
     embutidos no ARM9:

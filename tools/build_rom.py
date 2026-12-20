@@ -188,6 +188,49 @@ def group_sub_translations(tsv_map: dict[str, tuple[str, str, str]]) -> dict[int
     return grouped
 
 
+ARM9_RECORDS_PTBR: dict[int, str] = {
+    0x135220: "Arrastar 1",
+    0x135240: "Arrastar 2",
+    0x135260: "Arrastar 3",
+    0x135280: "Numerais 1",
+    0x1352A0: "Numerais 2",
+    0x1352C0: "Numerais 3",
+    0x135340: "Na Mosca 1",
+    0x135360: "Na Mosca 2",
+    0x135380: "Na Mosca 3",
+    0x1353A0: "Batedor 1",
+    0x1353C0: "Batedor 2",
+    0x1353E0: "Batedor 3",
+    0x135460: "Trava Mental 1",
+    0x135480: "Roleta 1",
+    0x1354A0: "Traçador 1",
+    0x1354C0: "Imitador 1",
+    0x135580: "Tiro Certeiro 1",
+    0x1355A0: "Linha de Força 1",
+    0x1355C0: "Soltura Precisa 1",
+    0x1356A0: "Impacto Máximo 1",
+    0x1356C0: "Dose Dupla 1",
+    0x1356E0: "Dose Tripla 1",
+    0x1357E0: "Gota de Éter 1",
+    0x135800: "Esferas Velozes 1",
+    0x1359A0: "Eris (Adulta)",
+    0x1359C0: "Axios (Fundido)",
+    0x1359E0: "Ninfa da Terra",
+    0x135A00: "Ninfa da Água",
+    0x135A20: "Ninfa do Vento",
+}
+
+
+def patch_arm9_records(arm9: bytearray) -> int:
+    """Patch fixed 28-byte Records/Practice minigame & party strings at ARM9 0x135220..0x135a20."""
+    for off, trans in ARM9_RECORDS_PTBR.items():
+        enc = encode_ptbr_string(trans)
+        if len(enc) > 27:
+            raise ValueError(f"arm9_record {off:#x}: {len(enc)} bytes > 27")
+        arm9[off : off + 28] = enc + b"\x00" * (28 - len(enc))
+    return len(ARM9_RECORDS_PTBR)
+
+
 def patch_arm9_ptrs(arm9: bytearray, tsv_map: dict[str, tuple[str, str, str]]):
     patched = 0
     for rid, (ctx, maxb, trans) in tsv_map.items():
@@ -220,14 +263,17 @@ def build():
     n_wm = patch_arm9_worldmap(arm9, wm_map)
     print(f"  [OK] Patched {n_wm} ARM9 world map region names")
 
-    # 3. ARM9 pointer strings
+    # 3. ARM9 pointer strings & records/practice table
     ptr_map = load_tsv_map("translations/arm9_ptrs.tsv")
     n_ptr = patch_arm9_ptrs(arm9, ptr_map)
     print(f"  [OK] Patched {n_ptr} ARM9 pointer strings")
 
-    # 3b. ARM9 embedded field pause menu graphics
+    n_rec = patch_arm9_records(arm9)
+    print(f"  [OK] Patched {n_rec} ARM9 Records/Practice minigame & party names")
+
+    # 3b. ARM9 embedded field pause menu, battle log & dialogue Yes/No graphics
     patch_arm9_ui_graphics(arm9, preview_dir="assets/translated/ui")
-    print("  [OK] Patched ARM9 embedded field pause menu UI buttons")
+    print("  [OK] Patched ARM9 embedded UI buttons (Field Menu, Battle Log/Advice, Dialogue Sim/Não)")
 
     rom.arm9 = bytes(arm9)
 

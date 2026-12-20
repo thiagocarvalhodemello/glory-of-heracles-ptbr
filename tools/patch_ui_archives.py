@@ -271,6 +271,26 @@ def patch_arm9_ui_graphics(arm9: bytearray, preview_dir: str | None = None):
     write_tile_grid(arm9, ad_rows, ad_aft, back2_base)
     pairs.append(("Dica (btn)", ad_bef, ad_aft))
 
+    # Dialogue prompt Yes / No buttons (ARM9 @ 0x12a2a0: Yes = 0..15 gold, No = 16..31 pink)
+    yn_base = 0x12A2A0
+    # Yes (gold: fill=0x5, outline=0x1, clean interior col x=8)
+    yes_rows = [list(range(0, 8)), list(range(8, 16))]
+    yes_bef = read_tile_grid(arm9, yes_rows, yn_base)
+    yes_aft = [row[:] for row in yes_bef]
+    wipe_from_col(yes_aft, sample_x=8, x0=6, x1=58, y0=2, y1=14)
+    draw_text_on_grid(yes_aft, "Sim", fill_idx=0x5, outline_idx=0x1, x0=6, x1=58, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(arm9, yes_rows, yes_aft, yn_base)
+    pairs.append(("Sim (diálogo)", yes_bef, yes_aft))
+
+    # No (pink: fill=0xF, outline=0xB, clean interior col x=8)
+    no_rows = [list(range(16, 24)), list(range(24, 32))]
+    no_bef = read_tile_grid(arm9, no_rows, yn_base)
+    no_aft = [row[:] for row in no_bef]
+    wipe_from_col(no_aft, sample_x=8, x0=6, x1=58, y0=2, y1=14)
+    draw_text_on_grid(no_aft, "Não", fill_idx=0xF, outline_idx=0xB, x0=6, x1=58, y0=1, y1=15, max_font_sz=13)
+    write_tile_grid(arm9, no_rows, no_aft, yn_base)
+    pairs.append(("Não (diálogo)", no_bef, no_aft))
+
     if preview_dir:
         save_before_after(os.path.join(preview_dir, "ARM9_field_menu.png"), pairs)
 

@@ -162,7 +162,7 @@ def verify():
         assert txt == BANNER_TITLE_PTBR, f"Banner lang {lang_idx}: got {txt!r} != {BANNER_TITLE_PTBR!r}"
     print(f"  [PASS] NDS icon/banner (6/6 language slots, CRC16={stored_crc:#06x})")
 
-    # 10. Verify ARM9 world map regions (@ 0xf12d0, stride 36)
+    # 10. Verify ARM9 world map regions (@ 0xf12d0, stride 36) & Records/Practice names (@ 0x135220)
     exp_wm = load_expected("translations/arm9_worldmap.tsv")
     for rid, val in exp_wm.items():
         off = 0xF12D0 + int(rid) * 36
@@ -172,6 +172,15 @@ def verify():
         got = decode_game_bytes(chunk[:end])
         assert got == normalize_expected(val), f"arm9_worldmap {rid}: got {got!r} != {val!r}"
     print(f"  [PASS] ARM9 world map regions ({len(exp_wm)}/{len(exp_wm)})")
+
+    from build_rom import ARM9_RECORDS_PTBR
+    for off, val in ARM9_RECORDS_PTBR.items():
+        chunk = arm9[off : off + 28]
+        end = chunk.find(b"\x00")
+        assert end != -1, f"arm9_record {off:#x} missing NUL!"
+        got = decode_game_bytes(chunk[:end])
+        assert got == normalize_expected(val), f"arm9_record {off:#x}: got {got!r} != {val!r}"
+    print(f"  [PASS] ARM9 Records/Practice names ({len(ARM9_RECORDS_PTBR)}/{len(ARM9_RECORDS_PTBR)})")
 
     # 11. Verify UI_Mess.arc, EOS_DATA.arc, and BUI_DATA.arc round-trip text tables & graphic subfile sizes
     from arc_tools import extract_word_table_strings, find_tutorial_ptr_indices, parse_arc

@@ -1,13 +1,13 @@
 ==============================================================
-  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v3.0]
+  RELATÓRIO DE TRADUÇÃO — GLORY OF HERACLES (USA) [PT-BR v4.0]
   Traduções: TheNobre
 ==============================================================
 
 1. RESUMO GERAL
 --------------------------------------------------------------
-  Total de entradas de texto : 17.038 / 17.038 (100,0%)
+  Total de entradas de texto : 17.067 / 17.067 (100,0%)
   Erros de validação TSV     : 0
-  Folhas gráficas traduzidas : 21 arquivos/subarquivos
+  Folhas gráficas traduzidas : 22 arquivos/subarquivos
   Verificação de integridade : 100% aprovada (round-trip exato)
   Patch .xdelta              : gerado e verificado byte a byte
 
@@ -75,12 +75,16 @@
   - Banner DS (rom.iconBanner): ícone original 32x32 + título nos 6 idiomas
     ("Glory of Heracles / Tradução: PT-BR / Traduções: TheNobre", CRC-16 0x59DF).
 
-  Menus de Campo/Mapa e Histórico de Batalha embutidos no ARM9 [v2.0 / v3.0]:
+  Menus de Campo/Mapa, Histórico e Diálogo embutidos no ARM9 [v2.0 / v3.0 / v4.0]:
   - ARM9 @ 0x13203C (10 botões): Voltar, Acampar, Formação, Preparar,
     Sistema, Sair, Glossário, Salvar/Ler, Opções, Suspender.
   - ARM9 @ 0x123DA8 (5 elementos): Voltar, Histórico (botão "View Log"),
     Dica (botão "Advice"), cabeçalho metálico "HISTORICO" ("BATTLE LOG")
     e cabeçalho metálico "DICA BATALHA" ("BATTLE ADVICE").
+  - ARM9 @ 0x12A2A0 (2 botões) [NOVO v4.0]: botões de diálogo "Sim"
+    (dourado) e "Não" (rosa) exibidos junto aos ícones (A) e (B).
+  - ARM9 @ 0x135220..0x135A20 (29 entradas) [NOVO v4.0]: nomes dos
+    minigames de Recordes/Treino e personagens/Ninfas traduzidos.
 
   Ajustes de Qualidade de Texto [NOVO v3.0]:
   - 147 nomes de itens em itemdata.tsv ajustados para <= 16 caracteres
